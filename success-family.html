@@ -60,6 +60,7 @@
             .nav-dropdown-menu a { padding: 0.4rem 0; text-align: center; font-size: 0.8rem; }
         }
 
+        .date-badge { position: absolute; top: 0; left: 0; background: #0A192F; color: white; padding: 0.45rem 0.85rem; border-bottom-right-radius: 1rem; font-weight: 800; font-size: 0.78rem; z-index: 10; letter-spacing: 0.02em; }
         .result-badge { position: absolute; top: 0; right: 0; color: white; padding: 0.45rem 0.85rem; border-bottom-left-radius: 1rem; font-weight: 900; font-size: 0.8rem; z-index: 10; }
         .swiper-container { padding: 10px 5px 60px 5px; cursor: grab; }
         .swiper-container:active { cursor: grabbing; }
@@ -448,15 +449,15 @@ function cb_naverLead(label) {
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 <script>
     const cases = [
-        { id: '77', badge: '70% 승소', isNew: true, link: 'https://blog.naver.com/cheong_byeon/224476724814', title: "상간 위자료 단독 부담 — 구상금 70% 반환 승소", desc: "위자료를 홀로 부담한 의뢰인을 대리, 배우자 일방에 대한 구상금 청구 70% 비율 전부승소" },
-        { id: '78', badge: '전부승소', isNew: true, link: 'https://blog.naver.com/cheong_byeon/224461957926', title: "사망 직전 제3자 계좌이체 — 상속인 손해배상 전부승소", desc: "부모님 사망 직전 빼돌려진 예금에 대해 상속인 대리 손해배상 청구 전액 인용" },
-        { id: '79', badge: '이혼 판결', link: 'https://blog.naver.com/cheong_byeon/224429618138', title: "연락 두절 배우자 상대 3개월 만에 이혼 판결", desc: "수억 원 채무를 남기고 사라진 배우자를 상대로 3개월 만에 신속한 이혼 판결" },
-        { id: '85', badge: '증거보전 인용', link: 'https://blog.naver.com/cheong_byeon/224341683506', title: "숙박업소 CCTV — 수임 당일 신청, 하루 만에 증거보전 인용", desc: "삭제 임박한 호텔 CCTV에 대해 수임 당일 증거보전 신청, 단 하루 만에 인용 결정과 영상 확보" },
-        { id: '80', badge: '8억 분할', link: 'https://blog.naver.com/cheong_byeon/224323764141', title: "10년 별거 이혼 — 재산분할 0원 위기에서 8억 원 확보", desc: "장기 별거 사안에서 혼인 중 재산 형성 기여를 입증, 8억 원이 넘는 재산분할 승소" },
-        { id: '81', badge: '혼인무효', link: 'https://blog.naver.com/cheong_byeon/224300036696', title: "혼인무효 소송 승소", desc: "혼인 의사 합치가 없었음을 입증하여 이혼이 아닌 혼인무효 판결 확보" },
-        { id: '82', badge: '재산분할', link: 'https://blog.naver.com/cheong_byeon/224268305965', title: "혼인 1년 미만 단기 이혼 — 재산분할 승소", desc: "단기 혼인 재산분할 법리에 따라 특유재산을 지키고 합리적 분할 비율을 이끌어낸 사례" },
-        { id: '83', badge: '감액 성공', link: 'https://blog.naver.com/cheong_byeon/224234824090', title: "양육비 월 250만 원 청구 → 월 90만 원으로 감액", desc: "과도한 양육비 청구에 소득과 양육 환경 자료로 대응하여 적정 수준 감액" },
-        { id: '84', badge: '증거보전 인용', link: 'https://blog.naver.com/cheong_byeon/224140679442', title: "호텔 CCTV 증거보전 — 신청 2일 만에 강제 확보", desc: "삭제 직전의 호텔 CCTV에 대해 증거보전 신청 2일 만에 인용 결정, 상간 소송 핵심 증거 확보" },
+        { id: '77', date: '2026년 11월', badge: '70% 승소', link: 'https://blog.naver.com/cheong_byeon/224476724814', title: "상간 위자료 단독 부담 — 구상금 70% 반환 승소", desc: "위자료를 홀로 부담한 의뢰인을 대리, 배우자 일방에 대한 구상금 청구 70% 비율 전부승소" },
+        { id: '78', date: '2026년 11월', badge: '전부승소', link: 'https://blog.naver.com/cheong_byeon/224461957926', title: "사망 직전 제3자 계좌이체 — 상속인 손해배상 전부승소", desc: "부모님 사망 직전 빼돌려진 예금에 대해 상속인 대리 손해배상 청구 전액 인용" },
+        { id: '79', date: '2026년 10월', badge: '이혼 판결', link: 'https://blog.naver.com/cheong_byeon/224429618138', title: "연락 두절 배우자 상대 3개월 만에 이혼 판결", desc: "수억 원 채무를 남기고 사라진 배우자를 상대로 3개월 만에 신속한 이혼 판결" },
+        { id: '85', date: '2026년 7월', badge: '증거보전 인용', link: 'https://blog.naver.com/cheong_byeon/224341683506', title: "숙박업소 CCTV — 수임 당일 신청, 하루 만에 증거보전 인용", desc: "삭제 임박한 호텔 CCTV에 대해 수임 당일 증거보전 신청, 단 하루 만에 인용 결정과 영상 확보" },
+        { id: '80', date: '2026년 6월', badge: '8억 분할', link: 'https://blog.naver.com/cheong_byeon/224323764141', title: "10년 별거 이혼 — 재산분할 0원 위기에서 8억 원 확보", desc: "장기 별거 사안에서 혼인 중 재산 형성 기여를 입증, 8억 원이 넘는 재산분할 승소" },
+        { id: '81', date: '2026년 5월', badge: '혼인무효', link: 'https://blog.naver.com/cheong_byeon/224300036696', title: "혼인무효 소송 승소", desc: "혼인 의사 합치가 없었음을 입증하여 이혼이 아닌 혼인무효 판결 확보" },
+        { id: '82', date: '2026년 4월', badge: '재산분할', link: 'https://blog.naver.com/cheong_byeon/224268305965', title: "혼인 1년 미만 단기 이혼 — 재산분할 승소", desc: "단기 혼인 재산분할 법리에 따라 특유재산을 지키고 합리적 분할 비율을 이끌어낸 사례" },
+        { id: '83', date: '2026년 3월', badge: '감액 성공', link: 'https://blog.naver.com/cheong_byeon/224234824090', title: "양육비 월 250만 원 청구 → 월 90만 원으로 감액", desc: "과도한 양육비 청구에 소득과 양육 환경 자료로 대응하여 적정 수준 감액" },
+        { id: '84', date: '2026년 1월', badge: '증거보전 인용', link: 'https://blog.naver.com/cheong_byeon/224140679442', title: "호텔 CCTV 증거보전 — 신청 2일 만에 강제 확보", desc: "삭제 직전의 호텔 CCTV에 대해 증거보전 신청 2일 만에 인용 결정, 상간 소송 핵심 증거 확보" },
         { id: '57', badge: '전부 승소', title: "상간남 손해배상 청구 4,000만 원 승소", desc: "부정행위 입증으로 혼인 파탄 책임 규명 및 위자료 4,000만 원 확보" },
         { id: '34', badge: '조정 성립', title: "유류분반환 청구 9,000만 원 확보", desc: "상속 재산 제외 원고 대리하여 정당한 몫 확보 성공" },
         { id: '35', badge: '심판 수리', title: "특별한정승인 수리 (사망 1년 후 인지)", desc: "연락 끊긴 부모님의 억대 채무 상속으로부터 자녀 보호" },
@@ -479,6 +480,7 @@ function cb_naverLead(label) {
                     <div class="judgment-img-wrapper">
                         <img src="${numId}.jpg" alt="가사 상속 ${item.badge} 판결문: ${item.title}" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=${numId}.jpg'">
                         <div class="result-badge theme-family">${item.badge}</div>
+                        ${item.date ? '<div class="date-badge">'+item.date+'</div>' : ''}
                     </div>
                     <div class="p-6 flex-grow text-left">
                         <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #${item.id}</span>

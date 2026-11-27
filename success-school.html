@@ -60,6 +60,7 @@
             .nav-dropdown-menu a { padding: 0.4rem 0; text-align: center; font-size: 0.8rem; }
         }
 
+        .date-badge { position: absolute; top: 0; left: 0; background: #0A192F; color: white; padding: 0.45rem 0.85rem; border-bottom-right-radius: 1rem; font-weight: 800; font-size: 0.78rem; z-index: 10; letter-spacing: 0.02em; }
         .result-badge { position: absolute; top: 0; right: 0; color: white; padding: 0.45rem 0.85rem; border-bottom-left-radius: 1rem; font-weight: 900; font-size: 0.8rem; z-index: 10; }
         .new-badge { position: absolute; top: 0; left: 0; background: #ef4444; color: white; padding: 0.45rem 0.85rem; border-bottom-right-radius: 1rem; font-weight: 900; font-size: 0.8rem; z-index: 10; letter-spacing: 0.08em; animation: new-pulse 1.6s infinite ease-in-out; }
         @keyframes new-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
@@ -555,9 +556,9 @@ function cb_naverLead(label) {
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 <script>
     const cases = [
-        { id: '62', badge: '70% 감액', isNew: true, link: 'https://blog.naver.com/cheong_byeon/224493668033', title: "학폭 가해학생 민사 위자료 — 청구액 70% 기각 이끌어낸 방어", desc: "학폭위 처분 이후 이어진 민사 손해배상 청구에서 과도한 청구 금액을 다투어 법원이 청구액의 70%를 기각 — 가해학생 측 부담 최소화" },
-        { id: '63', badge: '위자료 인정', isNew: true, link: 'https://blog.naver.com/cheong_byeon/224480994654', title: "학교폭력 위자료 1,500만 원 — 가해학생 부모 책임까지 인정", desc: "피해학생 측 대리로 민사 조정에서 가해학생과 그 부모의 공동 책임을 물어 위자료 1,500만 원 조정 성립" },
-        { id: '61', badge: '증거보전 인용', link: 'https://blog.naver.com/cheong_byeon/224439290470', title: "학교가 CCTV 열람 거부 — 법원 증거보전으로 삭제 전 확보", desc: "CCTV 보존기간 30일이 임박한 상황에서 법원 증거보전 신청 인용 — 학폭위 심의 전 핵심 영상 증거 확보" },
+        { id: '62', date: '2026년 11월', badge: '70% 감액', link: 'https://blog.naver.com/cheong_byeon/224493668033', title: "학폭 가해학생 민사 위자료 — 청구액 70% 기각 이끌어낸 방어", desc: "학폭위 처분 이후 이어진 민사 손해배상 청구에서 과도한 청구 금액을 다투어 법원이 청구액의 70%를 기각 — 가해학생 측 부담 최소화" },
+        { id: '63', date: '2026년 11월', badge: '위자료 인정', link: 'https://blog.naver.com/cheong_byeon/224480994654', title: "학교폭력 위자료 1,500만 원 — 가해학생 부모 책임까지 인정", desc: "피해학생 측 대리로 민사 조정에서 가해학생과 그 부모의 공동 책임을 물어 위자료 1,500만 원 조정 성립" },
+        { id: '61', date: '2026년 10월', badge: '증거보전 인용', link: 'https://blog.naver.com/cheong_byeon/224439290470', title: "학교가 CCTV 열람 거부 — 법원 증거보전으로 삭제 전 확보", desc: "CCTV 보존기간 30일이 임박한 상황에서 법원 증거보전 신청 인용 — 학폭위 심의 전 핵심 영상 증거 확보" },
         { id: '60', badge: '3호 처분', link: 'https://blog.naver.com/cheong_byeon/224384763336', title: "초등학교 피해학생 측 대리 — 가해학생 3호(학교봉사) 처분", desc: "초등 신체폭력 사안에서 피해학생 측 대리 — 가해학생에 2호(접촉·협박·보복 금지)·3호(학교봉사)·특별교육 처분 도출, 상대방의 맞신고는 전부 '학교폭력 아님' 결정" },
         { id: '59', badge: '8호 강제전학', title: "피해학생 측 대리 — 가해학생 제8호 강제전학 처분 인용", desc: "장기간 다층적 학교폭력 사안에서 형사 고소 병행으로 객관적 증거를 확보하고 DM·녹취록·목격 학생 진술 등 다층 증거 제출 — 학폭위 가해학생 제8호 강제전학 처분 인용" },
         { id: '52', badge: '처분 도출', title: "사이버 따돌림·DM 소액 갈취 가해학생 4명 4호 처분 도출", desc: "단체방 폭언과 DM 갈취 사안에서 사전조사 단계부터 밀착 조력하여 가해학생 4명 전원에 사회봉사·학교봉사 처분 도출" },
@@ -578,7 +579,7 @@ function cb_naverLead(label) {
                     <div class="judgment-img-wrapper">
                         <img src="${numId}.jpg" alt="학폭 ${item.badge} 판결문: ${item.title}" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=${numId}.jpg'">
                         <div class="result-badge theme-school">${item.badge}</div>
-                        ${item.isNew ? '<div class="new-badge">NEW</div>' : ''}
+                        ${item.date ? '<div class="date-badge">'+item.date+'</div>' : ''}
                     </div>
                     <div class="p-6 flex-grow text-left">
                         <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #${item.id}</span>
