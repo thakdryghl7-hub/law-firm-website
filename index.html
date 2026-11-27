@@ -400,5 +400,39 @@ function cb_naverLead(label) {
   io.observe(el);
 })();
 </script>
+
+<!-- 사무실 이전 안내 팝업 -->
+<div id="cbMovePop" style="display:none;position:fixed;inset:0;z-index:9999;background:rgba(10,25,47,.6);padding:20px;overflow:auto">
+  <div style="max-width:430px;margin:5vh auto 0;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.4)">
+    <img src="popup-move.jpg" alt="사무실 이전 안내 — 벨라미센텀시티 2차 같은 건물 7층 741호로 이전했습니다" style="display:block;width:100%;height:auto">
+    <div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#F5F7FA;border-top:1px solid #E4E9F0">
+      <label style="display:flex;align-items:center;gap:7px;font-size:13.5px;color:#51637D;cursor:pointer;-webkit-tap-highlight-color:transparent">
+        <input type="checkbox" id="cbmpToday" style="width:16px;height:16px;accent-color:#0A192F"> 오늘 하루 보지 않기
+      </label>
+      <button onclick="cbmpClose()" style="border:0;background:#0A192F;color:#fff;font-weight:700;font-size:13.5px;padding:9px 20px;border-radius:8px;cursor:pointer">닫기</button>
+    </div>
+  </div>
+</div>
+<script>
+function cbmpClose(){
+  try{
+    if(document.getElementById('cbmpToday').checked){
+      localStorage.setItem('cbMovePopHide', new Date().toDateString());
+    }
+  }catch(e){}
+  document.getElementById('cbMovePop').style.display='none';
+  document.documentElement.style.overflow='';
+}
+(function(){
+  if(new Date() > new Date('2026-12-31T23:59:59+09:00')) return; // 게시 종료일
+  try{
+    if(localStorage.getItem('cbMovePopHide') === new Date().toDateString()) return;
+  }catch(e){}
+  var p=document.getElementById('cbMovePop');
+  p.style.display='block';
+  document.documentElement.style.overflow='hidden';
+  p.addEventListener('click',function(e){ if(e.target===p) cbmpClose(); });
+})();
+</script>
 </body>
 </html>
