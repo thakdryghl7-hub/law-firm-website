@@ -8,6 +8,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today().isoformat()
 SITE = 'https://cheongbyeon.co.kr'
 
+OK_STATUS = {'approved', 'copy_completed', 'copy_completed_source_limited'}
+
 FIELDS = {
     'family': {
         'json': 'content/success-family-cases.json',
@@ -16,6 +18,22 @@ FIELDS = {
         'eyebrow': 'Family & Inheritance',
         'pillar': {'url': '/family.html', 'label': '이혼 · 가사 업무분야'},
         'center': {'url': 'https://divorce.cheongbyeon.co.kr/', 'label': '이혼 · 가사 전담센터'},
+        'colors': {'c_badge': '#f9a8d4', 'c_dark': '#be185d',
+                   'btn_bg': 'bg-pink-600 hover:bg-pink-500',
+                   'tag_hover': 'hover:border-pink-400 hover:text-pink-700'},
+        'lead_label': 'case_detail_phone',
+    },
+    'school': {
+        'json': 'content/success-school-cases.json',
+        'list_page': 'success-school.html',
+        'list_label': '학교폭력 성공사례',
+        'eyebrow': 'School Violence',
+        'pillar': {'url': '/school.html', 'label': '학교폭력 업무분야'},
+        'center': {'url': 'https://school.cheongbyeon.co.kr/', 'label': '학교폭력 전담센터'},
+        'colors': {'c_badge': '#6ee7b7', 'c_dark': '#047857',
+                   'btn_bg': 'bg-emerald-600 hover:bg-emerald-500',
+                   'tag_hover': 'hover:border-emerald-400 hover:text-emerald-700'},
+        'lead_label': 'case_detail_school_phone',
     },
 }
 
@@ -132,7 +150,7 @@ DETAIL_TMPL = '''<!DOCTYPE html>
         .drow dd ul{{margin:0;padding-left:1.15rem;display:grid;gap:.4rem}}
         .drow dd li{{list-style:disc}}
         .ktag{{display:inline-block;border:1px solid #E2E8F0;background:#fff;color:#475569;font-size:.8rem;font-weight:700;padding:.3rem .8rem;border-radius:.5rem}}
-        .relrow a{{color:#be185d;font-weight:700;text-decoration:none}}
+        .relrow a{{color:{c_dark};font-weight:700;text-decoration:none}}
         .relrow a:hover{{text-decoration:underline}}
     </style>
 
@@ -204,7 +222,7 @@ function cb_naverLead(label) {{
             <a href="/success.html" class="hover:text-white">성공사례</a> <span class="mx-1">›</span>
             <a href="/{list_page}" class="hover:text-white">{list_label}</a>
         </nav>
-        <p class="font-extrabold text-[.72rem] tracking-[.18em] uppercase" style="color:#f9a8d4">Success Case {no}</p>
+        <p class="font-extrabold text-[.72rem] tracking-[.18em] uppercase" style="color:{c_badge}">Success Case {no}</p>
         <h1 class="text-[1.6rem] md:text-[2.1rem] font-extrabold leading-[1.35] text-white break-keep mt-2">{title}</h1>
         <div class="flex flex-wrap items-center gap-2 mt-5">
             <span class="ktag" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.22);color:#E2E8F0">{type_label}</span>
@@ -231,8 +249,8 @@ function cb_naverLead(label) {{
         <div class="drow relrow"><dt>관련 성공사례</dt><dd><ul>{related}</ul></dd></div>
         <div class="drow"><dt>관련 안내</dt><dd>
             <div class="flex flex-wrap gap-3">
-                <a href="{pillar_url}" class="ktag hover:border-pink-400 hover:text-pink-700 transition">{pillar_label}</a>
-                <a href="{center_url}" target="_blank" rel="noopener" class="ktag hover:border-pink-400 hover:text-pink-700 transition">{center_label}</a>
+                <a href="{pillar_url}" class="ktag {tag_hover} transition">{pillar_label}</a>
+                <a href="{center_url}" target="_blank" rel="noopener" class="ktag {tag_hover} transition">{center_label}</a>
             </div>
         </dd></div>
     </dl>
@@ -248,7 +266,7 @@ function cb_naverLead(label) {{
         <h2 class="text-xl md:text-2xl font-extrabold text-white break-keep">비슷한 상황으로 고민하고 계신가요?</h2>
         <p class="text-gray-400 text-sm mt-2 break-keep">변호사가 직접 상담하고, 사건의 쟁점과 진행 방향을 안내해 드립니다.</p>
         <div class="flex flex-wrap justify-center gap-3 mt-6">
-            <a href="tel:010-9911-2793" onclick="cb_naverLead('case_detail_phone')" class="inline-block px-7 py-3.5 bg-pink-600 text-white font-black rounded-full hover:bg-pink-500 transition text-sm md:text-base">전화 상담 010-9911-2793</a>
+            <a href="tel:010-9911-2793" onclick="cb_naverLead('{lead_label}')" class="inline-block px-7 py-3.5 {btn_bg} text-white font-black rounded-full transition text-sm md:text-base">전화 상담 010-9911-2793</a>
             <a href="/contact.html" class="inline-block px-7 py-3.5 border-2 border-white/40 text-white font-bold rounded-full hover:bg-white/10 transition text-sm md:text-base">온라인 상담 신청</a>
         </div>
     </div>
@@ -321,6 +339,7 @@ def build_detail(c, f, cases):
         kind=kind_of(c['badge']), img=img, img_alt=esc(img_alt), related=related,
         pillar_url=f['pillar']['url'], pillar_label=f['pillar']['label'],
         center_url=f['center']['url'], center_label=f['center']['label'],
+        lead_label=f['lead_label'], **f['colors']
     )
 
 # ──────────────────────────── 실행 ────────────────────────────
@@ -333,7 +352,7 @@ def main():
     field = sys.argv[1] if len(sys.argv) > 1 else 'family'
     f = FIELDS[field]
     doc = json.load(open(os.path.join(ROOT, f['json']), encoding='utf-8'))
-    cases = [c for c in doc['cases'] if c.get('review_status') == 'approved' and c.get('detail') and c.get('seo')]
+    cases = [c for c in doc['cases'] if c.get('review_status') in OK_STATUS and c.get('detail') and c.get('seo')]
     cases.sort(key=lambda c: c['display_order'])
     skipped = [c['id'] for c in doc['cases'] if c not in cases]
     if skipped:
@@ -342,6 +361,10 @@ def main():
     # ① 목록 페이지
     lp = os.path.join(ROOT, f['list_page'])
     page = io.open(lp, encoding='utf-8').read()
+    fb = ['      <button class="fbtn active" type="button" data-f="all">전체</button>']
+    for fl in doc['collection']['filters']:
+        fb.append('      <button class="fbtn" type="button" data-f="%s">%s</button>' % (fl['key'], esc(fl['label'])))
+    page = splice(page, '<!-- FILTERS:BEGIN -->', '<!-- FILTERS:END -->', '\n'.join(fb))
     page = splice(page, '<!-- SUCCESS-CASES:BEGIN -->', '<!-- SUCCESS-CASES:END -->', build_cards(cases))
     page = splice(page, '<!-- LD-CASES:BEGIN -->', '<!-- LD-CASES:END -->', build_list_ld(f, cases))
     io.open(lp, 'w', encoding='utf-8').write(page)
