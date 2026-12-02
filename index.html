@@ -122,13 +122,12 @@ html.cb-hold .cb-rv,html.cb-hold .cb-bar{animation-play-state:paused}
         /* 업무분야 4카드 */
         .agrid{display:grid;grid-template-columns:1fr;gap:1.25rem}
         @media(min-width:768px){.agrid{grid-template-columns:1fr 1fr;gap:1.5rem}}
-        .acard{display:block;position:relative;border:1px solid rgba(127,180,255,.22);background:rgba(255,255,255,.03);padding:2.1rem 2.1rem 1.8rem;text-decoration:none;transition:background .3s,border-color .3s,transform .3s}
+        .acard{display:block;position:relative;overflow:hidden;border:1px solid rgba(127,180,255,.22);background:rgba(255,255,255,.03);padding:2.1rem 2.1rem 1.8rem;min-height:13.5rem;text-decoration:none;transition:background .3s,border-color .3s,transform .3s}
         .acard:hover{background:rgba(127,180,255,.08);border-color:rgba(127,180,255,.5);transform:translateY(-4px)}
         .acard h3{color:#FFF;font-size:1.7rem;font-weight:800;letter-spacing:-.01em}
         .acard .atags{color:#94A3B8;font-size:.9rem;font-weight:500;margin-top:.55rem;letter-spacing:.01em}
-        .acard .adiv{height:1px;background:rgba(255,255,255,.16);margin:1.25rem 0 1.1rem}
-        .acard .adesc{color:#F1F5F9;font-size:1.0625rem;line-height:1.75;word-break:keep-all}
-        .acard .amore{display:inline-flex;align-items:center;gap:.45rem;margin-top:1.25rem;color:#7FB4FF;font-weight:700;font-size:.95rem}
+        .acard .agnum{position:absolute;right:.7rem;bottom:-1.9rem;font-size:9rem;font-weight:900;line-height:1;letter-spacing:-.06em;color:rgba(127,180,255,.09);pointer-events:none;user-select:none;z-index:0}
+        .acard .amore{display:inline-flex;align-items:center;gap:.45rem;margin-top:2.6rem;color:#7FB4FF;font-weight:700;font-size:.95rem;position:relative;z-index:1}
         .acard .amore i{transition:transform .3s}
         .acard:hover .amore i{transform:translateX(4px)}
         .acard .aeng{position:absolute;top:2.1rem;right:2.1rem;color:rgba(127,180,255,.38);font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
@@ -262,38 +261,34 @@ function cb_naverLead(label) {
         </div>
         <div class="agrid">
             <a class="acard" href="school.html">
+                <span class="agnum" aria-hidden="true">01</span>
                 <span class="aeng">School Violence</span>
                 <h3>학교폭력</h3>
                 <p class="atags">#학폭위 대응 #행정심판·소송 #피해·가해 양측</p>
-                <div class="adiv"></div>
-                <p class="adesc">사안 정리부터 학폭위, 불복 절차까지<br>학생의 일상 회복을 최우선으로 대응합니다.</p>
                 <span class="amore">학교폭력 자세히 보기 <i class="fas fa-arrow-right"></i></span>
                 <span class="aover" aria-hidden="true"><span class="aplus">+</span><span class="atxt">학교폭력 자세히 보기</span></span>
             </a>
             <a class="acard" href="family.html">
+                <span class="agnum" aria-hidden="true">02</span>
                 <span class="aeng">Divorce · Family</span>
                 <h3>이혼</h3>
                 <p class="atags">#이혼·상간 #재산분할 #양육권·상속</p>
-                <div class="adiv"></div>
-                <p class="adesc">감정이 아닌 전략으로<br>재산분할과 양육까지 의뢰인의 실익을 지켜냅니다.</p>
                 <span class="amore">이혼·가사 자세히 보기 <i class="fas fa-arrow-right"></i></span>
                 <span class="aover" aria-hidden="true"><span class="aplus">+</span><span class="atxt">이혼·가사 자세히 보기</span></span>
             </a>
             <a class="acard" href="criminal.html">
+                <span class="agnum" aria-hidden="true">03</span>
                 <span class="aeng">Criminal</span>
                 <h3>형사</h3>
                 <p class="atags">#피의자 방어 #고소대리 #영장·구속 대응</p>
-                <div class="adiv"></div>
-                <p class="adesc">경찰 조사 동석부터 공판 변론까지<br>초기 대응의 골든타임을 놓치지 않습니다.</p>
                 <span class="amore">형사 자세히 보기 <i class="fas fa-arrow-right"></i></span>
                 <span class="aover" aria-hidden="true"><span class="aplus">+</span><span class="atxt">형사 자세히 보기</span></span>
             </a>
             <a class="acard" href="civil.html">
+                <span class="agnum" aria-hidden="true">04</span>
                 <span class="aeng">Civil · Real Estate</span>
                 <h3>민사 / 부동산</h3>
                 <p class="atags">#전세사기 #부동산 분쟁 #대여금·손해배상</p>
-                <div class="adiv"></div>
-                <p class="adesc">승소 가능성 진단부터 판결 후 회수·집행까지<br>결과로 증명합니다.</p>
                 <span class="amore">민사·부동산 자세히 보기 <i class="fas fa-arrow-right"></i></span>
                 <span class="aover" aria-hidden="true"><span class="aplus">+</span><span class="atxt">민사·부동산 자세히 보기</span></span>
             </a>
