@@ -1,0 +1,1573 @@
+{
+  "_설명": "사건별 원고 작성본. 기존 ID 및 순서 유지. 증빙 이미지 독립 검증 미실시. civil-13 당사자 지위 불일치 확인 필요.",
+  "collection": {
+    "field": "criminal",
+    "field_label": "형사",
+    "list_page": "success-criminal.html",
+    "filters": [
+      {
+        "key": "invest",
+        "label": "수사 단계 · 불송치/불기소",
+        "count": 9
+      },
+      {
+        "key": "leniency",
+        "label": "기소유예",
+        "count": 5
+      },
+      {
+        "key": "trial",
+        "label": "재판 · 집행유예/감형",
+        "count": 10
+      },
+      {
+        "key": "victim",
+        "label": "형사 고소 대리",
+        "count": 5
+      },
+      {
+        "key": "sex",
+        "label": "성범죄 대응",
+        "count": 7
+      },
+      {
+        "key": "traffic",
+        "label": "음주 · 교통",
+        "count": 3
+      }
+    ]
+  },
+  "numbering_rule": "SUCCESS CASE 번호는 전체 목록 순서(display_order) 기준으로 고정 부여, 필터 적용 시에도 번호 유지",
+  "cases": [
+    {
+      "success_case_no": 1,
+      "display_order": 1,
+      "legacy_case_id": "Case #64",
+      "id": "criminal-01",
+      "title": "아동복지법위반(아동학대) 혐의없음 불송치",
+      "title_existing": "아동복지법위반(아동학대) 혐의없음 불송치",
+      "badge": "불송치",
+      "type_label": "아동학대 · 불송치",
+      "filter_categories": [
+        "invest"
+      ],
+      "filter_category_labels": [
+        "수사 단계 · 불송치/불기소"
+      ],
+      "image": {
+        "file": "64.jpg",
+        "path": "https://cheongbyeon.co.kr/64.jpg",
+        "alt_existing": "형사사건 불송치 판결문: 아동복지법위반(아동학대) 혐의없음 불송치"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224494983347",
+      "hover_summary_existing": "훈육 과정이 아동학대로 신고된 사안에서 행위 경위와 정서적 학대 고의 부재를 소명하여 경찰 단계 혐의없음 종결",
+      "summary": {
+        "overview": "훈육 과정에서의 언행을 이유로 아동복지법위반 혐의로 신고된 사건입니다.",
+        "assistance": "청변은 문제된 행위의 경위와 정서적 학대의 고의가 인정되는지를 중심으로 소명하였습니다.",
+        "result": "경찰은 혐의없음으로 불송치 결정하였습니다."
+      },
+      "detail": {
+        "summary_line": "훈육 과정에서의 언행을 이유로 아동복지법위반 혐의로 신고된 사건입니다. 경찰은 혐의없음으로 불송치 결정하였습니다.",
+        "issues": [
+          "정서적 학대의 성립 여부",
+          "행위 경위와 고의"
+        ],
+        "overview": "훈육 과정에서의 언행을 이유로 아동복지법위반 혐의로 신고된 사건입니다.",
+        "assistance": "청변은 문제된 행위의 경위와 정서적 학대의 고의가 인정되는지를 중심으로 소명하였습니다.",
+        "result": "경찰은 혐의없음으로 불송치 결정하였습니다.",
+        "implications": "부적절한 언행과 형사처벌 대상인 정서적 학대는 구분하여 검토해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "아동학대로 고소를 당했다면?_아동복지법위반의 성립 기준과 대응 방법(불송치 성공사례)_인천 형사변호사",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "아동복지법위반(아동학대) 혐의없음 불송치 | 법률사무소 청변",
+        "description": "훈육 과정에서의 언행을 이유로 아동복지법위반 혐의로 신고된 사건입니다. 경찰은 혐의없음으로 불송치 결정하였습니다.",
+        "image_alt": "아동복지법위반(아동학대) 혐의없음 불송치 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 2,
+      "display_order": 2,
+      "legacy_case_id": "Case #65",
+      "id": "criminal-02",
+      "title": "X(트위터) 게시글 모욕죄 고소 — 혐의없음 불송치",
+      "title_existing": "X(트위터) 게시글 모욕죄 고소 — 혐의없음 불송치",
+      "badge": "불송치",
+      "type_label": "모욕죄 · 불송치",
+      "filter_categories": [
+        "invest"
+      ],
+      "filter_category_labels": [
+        "수사 단계 · 불송치/불기소"
+      ],
+      "image": {
+        "file": "65.jpg",
+        "path": "https://cheongbyeon.co.kr/65.jpg",
+        "alt_existing": "형사사건 불송치 판결문: X(트위터) 게시글 모욕죄 고소 — 혐의없음 불송치"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224494967186",
+      "hover_summary_existing": "SNS 악플 모욕죄 고소 사건에서 특정성과 모욕성 결여를 법리적으로 다투어 경찰 단계 혐의없음 종결",
+      "summary": {
+        "overview": "의뢰인이 익명 질문 서비스를 통해 상대방에게 보낸 비공개 메시지를 상대방이 공개한 뒤 모욕죄로 고소한 사건입니다.",
+        "assistance": "청변은 서비스 화면과 전송 구조를 분석하여 메시지가 처음에는 수신자에게만 전달되었음을 소명하였습니다. 조사에 동석하여 공개 주체와 전파가능성에 관한 법리를 설명하였습니다.",
+        "result": "경찰은 증거불충분을 이유로 혐의없음 불송치 결정하였습니다."
+      },
+      "detail": {
+        "summary_line": "의뢰인이 익명 질문 서비스를 통해 상대방에게 보낸 비공개 메시지를 상대방이 공개한 뒤 모욕죄로 고소한 사건입니다. 경찰은 증거불충분을 이유로 혐의없음 불송치 결정하였습니다.",
+        "issues": [
+          "공연성",
+          "전파가능성에 대한 고의"
+        ],
+        "overview": "의뢰인이 익명 질문 서비스를 통해 상대방에게 보낸 비공개 메시지를 상대방이 공개한 뒤 모욕죄로 고소한 사건입니다.",
+        "assistance": "청변은 서비스 화면과 전송 구조를 분석하여 메시지가 처음에는 수신자에게만 전달되었음을 소명하였습니다. 조사에 동석하여 공개 주체와 전파가능성에 관한 법리를 설명하였습니다.",
+        "result": "경찰은 증거불충분을 이유로 혐의없음 불송치 결정하였습니다.",
+        "implications": "메시지의 표현뿐 아니라 전송 당시 공개 범위와 공개 경위가 중요합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "X(트위터)에 쓴 글 때문에 모욕죄로 고소당하셨나요?_ SNS 악플 모욕죄 불송치 성공사례_인천 형사변호사",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "X(트위터) 게시글 모욕죄 고소 — 혐의없음 불송치 | 법률사무소 청변",
+        "description": "의뢰인이 익명 질문 서비스를 통해 상대방에게 보낸 비공개 메시지를 상대방이 공개한 뒤 모욕죄로 고소한 사건입니다. 경찰은 증거불충분을 이유로 혐의없음 불송치 결정하였습니다.",
+        "image_alt": "X(트위터) 게시글 모욕죄 고소 — 혐의없음 불송치 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 3,
+      "display_order": 3,
+      "legacy_case_id": "Case #66",
+      "id": "criminal-03",
+      "title": "직장 내 명예훼손·모욕·협박 고소 전부 불송치",
+      "title_existing": "직장 내 명예훼손·모욕·협박 고소 전부 불송치",
+      "badge": "불송치",
+      "type_label": "명예훼손·모욕·협박 · 불송치",
+      "filter_categories": [
+        "invest"
+      ],
+      "filter_category_labels": [
+        "수사 단계 · 불송치/불기소"
+      ],
+      "image": {
+        "file": "66.jpg",
+        "path": "https://cheongbyeon.co.kr/66.jpg",
+        "alt_existing": "형사사건 불송치 판결문: 직장 내 명예훼손·모욕·협박 고소 전부 불송치"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224490412751",
+      "hover_summary_existing": "사내 갈등에서 비롯된 3개 혐의 고소 건을 진술 모순과 법리 공백을 짚어 전부 혐의없음으로 방어",
+      "summary": {
+        "overview": "직장 내 문제 제기 과정에서 명예훼손·모욕·협박 혐의로 고소된 사건입니다.",
+        "assistance": "청변은 문제 제기부터 고소까지의 경위를 재구성하고 20여 개의 증거를 제시하였습니다. 메시지를 문장별로 분석하여 사실과 의견을 구분하고 관련 규정 확인 과정과 메시지 전문을 근거로 비방 목적 및 해악 고지 여부를 다투었습니다.",
+        "result": "세 혐의 모두 혐의없음 불송치 결정되었습니다."
+      },
+      "detail": {
+        "summary_line": "직장 내 문제 제기 과정에서 명예훼손·모욕·협박 혐의로 고소된 사건입니다. 세 혐의 모두 혐의없음 불송치 결정되었습니다.",
+        "issues": [
+          "사실 적시와 의견 표명",
+          "비방 목적",
+          "협박의 성립"
+        ],
+        "overview": "직장 내 문제 제기 과정에서 명예훼손·모욕·협박 혐의로 고소된 사건입니다.",
+        "assistance": "청변은 문제 제기부터 고소까지의 경위를 재구성하고 20여 개의 증거를 제시하였습니다. 메시지를 문장별로 분석하여 사실과 의견을 구분하고 관련 규정 확인 과정과 메시지 전문을 근거로 비방 목적 및 해악 고지 여부를 다투었습니다.",
+        "result": "세 혐의 모두 혐의없음 불송치 결정되었습니다.",
+        "implications": "조직 내부의 문제 제기는 표현의 전체 맥락과 근거를 함께 검토해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "직장 내에서 명예훼손 고소를 당했다면?_사내 명예훼손, 모욕, 협박 불송치 성공 사례_인천 형사변호사",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "직장 내 명예훼손·모욕·협박 고소 전부 불송치 | 법률사무소 청변",
+        "description": "직장 내 문제 제기 과정에서 명예훼손·모욕·협박 혐의로 고소된 사건입니다. 세 혐의 모두 혐의없음 불송치 결정되었습니다.",
+        "image_alt": "직장 내 명예훼손·모욕·협박 고소 전부 불송치 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 4,
+      "display_order": 4,
+      "legacy_case_id": "Case #67",
+      "id": "criminal-04",
+      "title": "해외 도박사이트 고액 이용 — 기소유예 처분",
+      "title_existing": "해외 도박사이트 고액 이용 — 기소유예 처분",
+      "badge": "기소유예",
+      "type_label": "도박 · 기소유예",
+      "filter_categories": [
+        "leniency"
+      ],
+      "filter_category_labels": [
+        "기소유예"
+      ],
+      "image": {
+        "file": "67.jpg",
+        "path": "https://cheongbyeon.co.kr/67.jpg",
+        "alt_existing": "형사사건 기소유예 판결문: 해외 도박사이트 고액 이용 — 기소유예 처분"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224476742960",
+      "hover_summary_existing": "고액 도박 혐의에서 재범 방지 노력과 생활 정비를 소명하여 재판 없이 기소유예로 종결",
+      "summary": {
+        "overview": "의뢰인은 약 2개월간 약 8,000만 원 상당의 온라인 도박을 한 혐의로 검찰에 송치되었습니다.",
+        "assistance": "청변은 계좌 거래 내역을 정리하고 동종전력이 없으며 도박을 중단한 점을 소명하였습니다. 상담 이수와 재범 방지 서약 등 객관적인 자료를 제출하였습니다.",
+        "result": "검찰은 기소유예 처분을 하였습니다."
+      },
+      "detail": {
+        "summary_line": "의뢰인은 약 2개월간 약 8,000만 원 상당의 온라인 도박을 한 혐의로 검찰에 송치되었습니다. 검찰은 기소유예 처분을 하였습니다.",
+        "issues": [
+          "도박의 상습성",
+          "재범 방지 노력"
+        ],
+        "overview": "의뢰인은 약 2개월간 약 8,000만 원 상당의 온라인 도박을 한 혐의로 검찰에 송치되었습니다.",
+        "assistance": "청변은 계좌 거래 내역을 정리하고 동종전력이 없으며 도박을 중단한 점을 소명하였습니다. 상담 이수와 재범 방지 서약 등 객관적인 자료를 제출하였습니다.",
+        "result": "검찰은 기소유예 처분을 하였습니다.",
+        "implications": "혐의를 인정하는 사건에서도 구체적인 재범 방지 자료가 처분 판단에 중요할 수 있습니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "해외 도박사이트 사용으로 경찰에게 연락을 받았다면? 고액 도박 범죄 '기소유예 처분'으로 마무리_인천 형사 변호사",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "해외 도박사이트 고액 이용 — 기소유예 처분 | 법률사무소 청변",
+        "description": "의뢰인은 약 2개월간 약 8,000만 원 상당의 온라인 도박을 한 혐의로 검찰에 송치되었습니다. 검찰은 기소유예 처분을 하였습니다.",
+        "image_alt": "해외 도박사이트 고액 이용 — 기소유예 처분 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 5,
+      "display_order": 5,
+      "legacy_case_id": "Case #68",
+      "id": "criminal-05",
+      "title": "성인 콘텐츠 무단 유포자 고소 — 검찰 송치",
+      "title_existing": "성인 콘텐츠 무단 유포자 고소 — 검찰 송치",
+      "badge": "송치",
+      "type_label": "고소 대리 · 송치",
+      "filter_categories": [
+        "victim"
+      ],
+      "filter_category_labels": [
+        "형사 고소 대리"
+      ],
+      "image": {
+        "file": "68.jpg",
+        "path": "https://cheongbyeon.co.kr/68.jpg",
+        "alt_existing": "형사사건 송치 판결문: 성인 콘텐츠 무단 유포자 고소 — 검찰 송치"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224440846904",
+      "hover_summary_existing": "크리에이터 측을 대리해 성폭력처벌법·저작권법 위반으로 고소, 유포자 특정과 증거 정리로 송치 이끌어냄",
+      "summary": {
+        "overview": "의뢰인이 제작한 유료 콘텐츠가 동의 없이 외부 사이트와 SNS에 유포된 사건입니다.",
+        "assistance": "청변은 제한된 구독자에게 제공한 콘텐츠가 외부 유포에 대한 동의를 의미하지 않는다는 점을 고소장에 정리하였습니다. 성명불상 유포자를 특정할 수 있는 단서를 수사기관에 제시하였습니다.",
+        "result": "유포자들이 특정되어 성폭력처벌법 및 저작권법 위반 혐의로 검찰에 송치되었습니다."
+      },
+      "detail": {
+        "summary_line": "의뢰인이 제작한 유료 콘텐츠가 동의 없이 외부 사이트와 SNS에 유포된 사건입니다. 유포자들이 특정되어 성폭력처벌법 및 저작권법 위반 혐의로 검찰에 송치되었습니다.",
+        "issues": [
+          "유포 동의의 범위",
+          "유포자 특정"
+        ],
+        "overview": "의뢰인이 제작한 유료 콘텐츠가 동의 없이 외부 사이트와 SNS에 유포된 사건입니다.",
+        "assistance": "청변은 제한된 구독자에게 제공한 콘텐츠가 외부 유포에 대한 동의를 의미하지 않는다는 점을 고소장에 정리하였습니다. 성명불상 유포자를 특정할 수 있는 단서를 수사기관에 제시하였습니다.",
+        "result": "유포자들이 특정되어 성폭력처벌법 및 저작권법 위반 혐의로 검찰에 송치되었습니다.",
+        "implications": "무단 유포 사건에서는 게시물과 계정 등 관련 증거의 신속한 보전이 중요합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "성인 콘텐츠를 X(구 트위터)에 유포한 사람, 신고하면 잡힙니다_ 크리에이터 고소 사례_인천 형사변호사",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "성인 콘텐츠 무단 유포자 고소 — 검찰 송치 | 법률사무소 청변",
+        "description": "의뢰인이 제작한 유료 콘텐츠가 동의 없이 외부 사이트와 SNS에 유포된 사건입니다. 유포자들이 특정되어 성폭력처벌법 및 저작권법 위반 혐의로 검찰에 송치되었습니다.",
+        "image_alt": "성인 콘텐츠 무단 유포자 고소 — 검찰 송치 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 6,
+      "display_order": 6,
+      "legacy_case_id": "Case #69",
+      "id": "criminal-06",
+      "title": "피해자 합의 거부 사기 사건 — 형사공탁으로 집행유예",
+      "title_existing": "피해자 합의 거부 사기 사건 — 형사공탁으로 집행유예",
+      "badge": "집행유예",
+      "type_label": "사기 · 집행유예",
+      "filter_categories": [
+        "trial"
+      ],
+      "filter_category_labels": [
+        "재판 · 집행유예/감형"
+      ],
+      "image": {
+        "file": "69.jpg",
+        "path": "https://cheongbyeon.co.kr/69.jpg",
+        "alt_existing": "형사사건 집행유예 판결문: 피해자 합의 거부 사기 사건 — 형사공탁으로 집행유예"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224391047967",
+      "hover_summary_existing": "합의가 불가능한 상황에서 형사공탁과 양형자료로 피해 회복 의사를 소명, 실형 위기에서 집행유예 선고",
+      "summary": {
+        "overview": "사기 혐의로 재판을 받는 과정에서 피해자와 합의가 이루어지지 않은 사건입니다.",
+        "assistance": "청변은 형사공탁과 양형자료를 통해 피해 회복 의사를 소명하였습니다.",
+        "result": "법원은 집행유예를 선고하였습니다."
+      },
+      "detail": {
+        "summary_line": "사기 혐의로 재판을 받는 과정에서 피해자와 합의가 이루어지지 않은 사건입니다. 법원은 집행유예를 선고하였습니다.",
+        "issues": [
+          "피해 회복",
+          "공탁과 양형"
+        ],
+        "overview": "사기 혐의로 재판을 받는 과정에서 피해자와 합의가 이루어지지 않은 사건입니다.",
+        "assistance": "청변은 형사공탁과 양형자료를 통해 피해 회복 의사를 소명하였습니다.",
+        "result": "법원은 집행유예를 선고하였습니다.",
+        "implications": "공탁은 합의와 동일하지 않으며 피해자의 의사 등 다른 양형사유도 함께 고려됩니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "형사 사건 피해자가 합의를 거부할 땐?_형사공탁의 중요성_사기 집행 유예 성공사례_인천 형사변호사",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "피해자 합의 거부 사기 사건 — 형사공탁으로 집행유예 | 법률사무소 청변",
+        "description": "사기 혐의로 재판을 받는 과정에서 피해자와 합의가 이루어지지 않은 사건입니다. 법원은 집행유예를 선고하였습니다.",
+        "image_alt": "피해자 합의 거부 사기 사건 — 형사공탁으로 집행유예 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 7,
+      "display_order": 7,
+      "legacy_case_id": "Case #70",
+      "id": "criminal-07",
+      "title": "중고차 매매 사기 고소 — 혐의없음 불송치",
+      "title_existing": "중고차 매매 사기 고소 — 혐의없음 불송치",
+      "badge": "불송치",
+      "type_label": "사기 · 불송치",
+      "filter_categories": [
+        "invest"
+      ],
+      "filter_category_labels": [
+        "수사 단계 · 불송치/불기소"
+      ],
+      "image": {
+        "file": "70.jpg",
+        "path": "https://cheongbyeon.co.kr/70.jpg",
+        "alt_existing": "형사사건 불송치 판결문: 중고차 매매 사기 고소 — 혐의없음 불송치"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224376552569",
+      "hover_summary_existing": "차량 하자 분쟁이 사기 고소로 비화된 사안에서 기망 고의 부재를 입증하여 경찰 단계 종결",
+      "summary": {
+        "overview": "중고차 매매 후 차량 하자에 관한 분쟁이 사기 고소로 이어진 사건입니다.",
+        "assistance": "청변은 거래 경위와 기망의 고의가 있었는지를 중심으로 방어하였습니다.",
+        "result": "경찰은 혐의없음 불송치 결정하였습니다."
+      },
+      "detail": {
+        "summary_line": "중고차 매매 후 차량 하자에 관한 분쟁이 사기 고소로 이어진 사건입니다. 경찰은 혐의없음 불송치 결정하였습니다.",
+        "issues": [
+          "매매 당시 기망 여부",
+          "민사 분쟁과 사기죄의 구별"
+        ],
+        "overview": "중고차 매매 후 차량 하자에 관한 분쟁이 사기 고소로 이어진 사건입니다.",
+        "assistance": "청변은 거래 경위와 기망의 고의가 있었는지를 중심으로 방어하였습니다.",
+        "result": "경찰은 혐의없음 불송치 결정하였습니다.",
+        "implications": "거래 이후 하자가 발견되었다는 사실만으로 사기죄가 성립하는 것은 아닙니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "중고차 사기 고소, 혐의없음 불송치로 끝낸 성공사례(중고차 매매사기)_인천 청라 형사변호사",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "중고차 매매 사기 고소 — 혐의없음 불송치 | 법률사무소 청변",
+        "description": "중고차 매매 후 차량 하자에 관한 분쟁이 사기 고소로 이어진 사건입니다. 경찰은 혐의없음 불송치 결정하였습니다.",
+        "image_alt": "중고차 매매 사기 고소 — 혐의없음 불송치 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 8,
+      "display_order": 8,
+      "legacy_case_id": "Case #71",
+      "id": "criminal-08",
+      "title": "권리금 사기 고소 대리 — 사기죄 검찰 송치",
+      "title_existing": "권리금 사기 고소 대리 — 사기죄 검찰 송치",
+      "badge": "송치",
+      "type_label": "사기 고소 대리 · 송치",
+      "filter_categories": [
+        "victim"
+      ],
+      "filter_category_labels": [
+        "형사 고소 대리"
+      ],
+      "image": {
+        "file": "71.jpg",
+        "path": "https://cheongbyeon.co.kr/71.jpg",
+        "alt_existing": "형사사건 송치 판결문: 권리금 사기 고소 대리 — 사기죄 검찰 송치"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224324811003",
+      "hover_summary_existing": "단순 채무불이행 주장에 맞서 처음부터 변제 의사·능력이 없었음을 입증, 사기죄 송치 이끌어냄",
+      "summary": {
+        "overview": "권리금 거래와 관련하여 상대방의 금전 지급 의사 및 능력이 문제된 사건입니다.",
+        "assistance": "청변은 단순한 채무불이행과 계약 당시의 기망을 구별하고 상대방의 변제 의사와 능력에 관한 사정을 소명하였습니다.",
+        "result": "사기 혐의로 검찰에 송치되었습니다."
+      },
+      "detail": {
+        "summary_line": "권리금 거래와 관련하여 상대방의 금전 지급 의사 및 능력이 문제된 사건입니다. 사기 혐의로 검찰에 송치되었습니다.",
+        "issues": [
+          "계약 당시 기망",
+          "변제 의사와 능력"
+        ],
+        "overview": "권리금 거래와 관련하여 상대방의 금전 지급 의사 및 능력이 문제된 사건입니다.",
+        "assistance": "청변은 단순한 채무불이행과 계약 당시의 기망을 구별하고 상대방의 변제 의사와 능력에 관한 사정을 소명하였습니다.",
+        "result": "사기 혐의로 검찰에 송치되었습니다.",
+        "implications": "사기 고소에서는 계약 체결 당시의 사정을 뒷받침하는 자료가 중요합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "권리금 사기 고소, 단순한 채무불이행과 다른점은?_사기죄 송치 성공사례_인천 형사변호사",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "권리금 사기 고소 대리 — 사기죄 검찰 송치 | 법률사무소 청변",
+        "description": "권리금 거래와 관련하여 상대방의 금전 지급 의사 및 능력이 문제된 사건입니다. 사기 혐의로 검찰에 송치되었습니다.",
+        "image_alt": "권리금 사기 고소 대리 — 사기죄 검찰 송치 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 9,
+      "display_order": 9,
+      "legacy_case_id": "Case #72",
+      "id": "criminal-09",
+      "title": "약식명령 불복 정식재판 — 벌금 감액·취업제한 면제",
+      "title_existing": "약식명령 불복 정식재판 — 벌금 감액·취업제한 면제",
+      "badge": "벌금 감액",
+      "type_label": "정식재판 · 벌금 감액",
+      "filter_categories": [
+        "trial"
+      ],
+      "filter_category_labels": [
+        "재판 · 집행유예/감형"
+      ],
+      "image": {
+        "file": "72.jpg",
+        "path": "https://cheongbyeon.co.kr/72.jpg",
+        "alt_existing": "형사사건 벌금 감액 판결문: 약식명령 불복 정식재판 — 벌금 감액·취업제한 면제"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224318988084",
+      "hover_summary_existing": "약식명령에 정식재판을 청구하여 벌금 감액과 취업제한명령 면제까지 이끌어낸 사례",
+      "summary": {
+        "overview": "약식명령을 받은 의뢰인이 벌금과 취업제한에 관한 판단을 다시 받고자 한 사건입니다.",
+        "assistance": "청변은 정식재판을 청구하여 벌금 및 취업제한명령에 관한 사정을 다투었습니다.",
+        "result": "벌금이 감액되고 취업제한명령이 면제되었습니다."
+      },
+      "detail": {
+        "summary_line": "약식명령을 받은 의뢰인이 벌금과 취업제한에 관한 판단을 다시 받고자 한 사건입니다. 벌금이 감액되고 취업제한명령이 면제되었습니다.",
+        "issues": [
+          "정식재판 청구",
+          "취업제한명령"
+        ],
+        "overview": "약식명령을 받은 의뢰인이 벌금과 취업제한에 관한 판단을 다시 받고자 한 사건입니다.",
+        "assistance": "청변은 정식재판을 청구하여 벌금 및 취업제한명령에 관한 사정을 다투었습니다.",
+        "result": "벌금이 감액되고 취업제한명령이 면제되었습니다.",
+        "implications": "약식명령에 불복할 때에는 청구기간과 부수처분도 함께 검토해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "약식명령 불복 정식재판청구 방법 및 성공사례 (벌금 감액, 취업제한명령 면제)_인천 서구 형사변호사",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "약식명령 불복 정식재판 — 벌금 감액·취업제한 면제 | 법률사무소 청변",
+        "description": "약식명령을 받은 의뢰인이 벌금과 취업제한에 관한 판단을 다시 받고자 한 사건입니다. 벌금이 감액되고 취업제한명령이 면제되었습니다.",
+        "image_alt": "약식명령 불복 정식재판 — 벌금 감액·취업제한 면제 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 10,
+      "display_order": 10,
+      "legacy_case_id": "Case #73",
+      "id": "criminal-10",
+      "title": "인천공항 세관 압수 현금 — 가환부로 신속 반환",
+      "title_existing": "인천공항 세관 압수 현금 — 가환부로 신속 반환",
+      "badge": "가환부",
+      "type_label": "압수물 가환부",
+      "filter_categories": [
+        "invest"
+      ],
+      "filter_category_labels": [
+        "수사 단계 · 불송치/불기소"
+      ],
+      "image": {
+        "file": "73.jpg",
+        "path": "https://cheongbyeon.co.kr/73.jpg",
+        "alt_existing": "형사사건 가환부 판결문: 인천공항 세관 압수 현금 — 가환부로 신속 반환"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224309780244",
+      "hover_summary_existing": "외국환거래법위반으로 압수된 현금에 대해 가환부 청구로 수사 종결 전 신속 반환",
+      "summary": {
+        "overview": "외국환거래법위반 수사 과정에서 현금이 압수된 사건입니다.",
+        "assistance": "청변은 압수물 가환부 절차를 통해 수사 종결 전에 현금을 반환받을 수 있도록 대응하였습니다.",
+        "result": "압수된 현금이 가환부되었습니다."
+      },
+      "detail": {
+        "summary_line": "외국환거래법위반 수사 과정에서 현금이 압수된 사건입니다. 압수된 현금이 가환부되었습니다.",
+        "issues": [
+          "압수물 가환부",
+          "압수 유지의 필요성"
+        ],
+        "overview": "외국환거래법위반 수사 과정에서 현금이 압수된 사건입니다.",
+        "assistance": "청변은 압수물 가환부 절차를 통해 수사 종결 전에 현금을 반환받을 수 있도록 대응하였습니다.",
+        "result": "압수된 현금이 가환부되었습니다.",
+        "implications": "가환부는 형사사건의 최종 처분과 구별되는 절차입니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "인천공항 세관에서 몰수된 현금 빠르게 되찾는법_외국환거래법위반 가환부_인천 형사변호사",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "인천공항 세관 압수 현금 — 가환부로 신속 반환 | 법률사무소 청변",
+        "description": "외국환거래법위반 수사 과정에서 현금이 압수된 사건입니다. 압수된 현금이 가환부되었습니다.",
+        "image_alt": "인천공항 세관 압수 현금 — 가환부로 신속 반환 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 11,
+      "display_order": 11,
+      "legacy_case_id": "Case #74",
+      "id": "criminal-11",
+      "title": "영장실질심사 — 구속영장 기각",
+      "title_existing": "영장실질심사 — 구속영장 기각",
+      "badge": "영장 기각",
+      "type_label": "구속영장 기각",
+      "filter_categories": [
+        "invest"
+      ],
+      "filter_category_labels": [
+        "수사 단계 · 불송치/불기소"
+      ],
+      "image": {
+        "file": "74.jpg",
+        "path": "https://cheongbyeon.co.kr/74.jpg",
+        "alt_existing": "형사사건 영장 기각 판결문: 영장실질심사 — 구속영장 기각"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224257745338",
+      "hover_summary_existing": "갑작스러운 체포 후 영장실질심사에서 주거 안정성과 증거인멸 우려 부재를 소명하여 구속영장 기각",
+      "summary": {
+        "overview": "체포 이후 구속영장 청구에 대응해야 했던 사건입니다.",
+        "assistance": "청변은 영장실질심사에서 주거의 안정성과 증거인멸 우려가 없다는 점을 소명하였습니다.",
+        "result": "구속영장이 기각되었습니다."
+      },
+      "detail": {
+        "summary_line": "체포 이후 구속영장 청구에 대응해야 했던 사건입니다. 구속영장이 기각되었습니다.",
+        "issues": [
+          "구속의 필요성",
+          "증거인멸 우려"
+        ],
+        "overview": "체포 이후 구속영장 청구에 대응해야 했던 사건입니다.",
+        "assistance": "청변은 영장실질심사에서 주거의 안정성과 증거인멸 우려가 없다는 점을 소명하였습니다.",
+        "result": "구속영장이 기각되었습니다.",
+        "implications": "영장심사는 본안의 유무죄 판단과 구별되며 구속 필요성에 대한 대응이 중요합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "가족의 갑작스러운 체포, 영장실질심사 구속영장기각 이끌어낸 성공사례_인천 형사 변호사",
+      "pillar_confirmed_text": "체포된 피의자의 영장실질심사에 대응하여 구속영장 기각 결정을 받은 사례",
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "영장실질심사 — 구속영장 기각 | 법률사무소 청변",
+        "description": "체포 이후 구속영장 청구에 대응해야 했던 사건입니다. 구속영장이 기각되었습니다.",
+        "image_alt": "영장실질심사 — 구속영장 기각 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 12,
+      "display_order": 12,
+      "legacy_case_id": "Case #75",
+      "id": "criminal-12",
+      "title": "음주 재범 0.2% 대인사고 — 위험운전치상 불기소·집행유예",
+      "title_existing": "음주 재범 0.2% 대인사고 — 위험운전치상 불기소·집행유예",
+      "badge": "불기소·집유",
+      "type_label": "위험운전치상 · 불기소/집유",
+      "filter_categories": [
+        "trial",
+        "traffic"
+      ],
+      "filter_category_labels": [
+        "재판 · 집행유예/감형",
+        "음주 · 교통"
+      ],
+      "image": {
+        "file": "75.jpg",
+        "path": "https://cheongbyeon.co.kr/75.jpg",
+        "alt_existing": "형사사건 불기소·집유 판결문: 음주 재범 0.2% 대인사고 — 위험운전치상 불기소·집행유예"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224250596275",
+      "hover_summary_existing": "특가법 위험운전치상 적용을 법리 방어로 막아 불기소 처분, 음주운전은 집행유예로 방어",
+      "summary": {
+        "overview": "음주운전 재범으로 대인사고가 발생하여 위험운전치상과 음주운전 혐의가 문제된 사건입니다.",
+        "assistance": "청변은 위험운전치상죄의 성립 요건을 다투고 음주운전 혐의에 대해서는 양형상 사정을 소명하였습니다.",
+        "result": "위험운전치상은 불기소 처분되었고 음주운전은 집행유예가 선고되었습니다."
+      },
+      "detail": {
+        "summary_line": "음주운전 재범으로 대인사고가 발생하여 위험운전치상과 음주운전 혐의가 문제된 사건입니다. 위험운전치상은 불기소 처분되었고 음주운전은 집행유예가 선고되었습니다.",
+        "issues": [
+          "위험운전치상 성립 요건",
+          "음주운전 양형"
+        ],
+        "overview": "음주운전 재범으로 대인사고가 발생하여 위험운전치상과 음주운전 혐의가 문제된 사건입니다.",
+        "assistance": "청변은 위험운전치상죄의 성립 요건을 다투고 음주운전 혐의에 대해서는 양형상 사정을 소명하였습니다.",
+        "result": "위험운전치상은 불기소 처분되었고 음주운전은 집행유예가 선고되었습니다.",
+        "implications": "복수 혐의가 문제되는 사건은 각 범죄의 성립 요건과 양형을 구분하여 대응해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "[성공사례] 음주만취 대인사고, 위험운전치상 불기소 및 음주운전 집행유예_인천 서구 청라 음주운전 변호사",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "음주 재범 0.2% 대인사고 — 위험운전치상 불기소·집행유예 | 법률사무소 청변",
+        "description": "음주운전 재범으로 대인사고가 발생하여 위험운전치상과 음주운전 혐의가 문제된 사건입니다. 위험운전치상은 불기소 처분되었고 음주운전은 집행유예가 선고되었습니다.",
+        "image_alt": "음주 재범 0.2% 대인사고 — 위험운전치상 불기소·집행유예 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 13,
+      "display_order": 13,
+      "legacy_case_id": "Case #76",
+      "id": "criminal-13",
+      "title": "헤어진 연인 스토킹 고소 — 송치 성공",
+      "title_existing": "헤어진 연인 스토킹 고소 — 송치 성공",
+      "badge": "송치",
+      "type_label": "스토킹 고소 대리 · 송치",
+      "filter_categories": [
+        "victim"
+      ],
+      "filter_category_labels": [
+        "형사 고소 대리"
+      ],
+      "image": {
+        "file": "76.jpg",
+        "path": "https://cheongbyeon.co.kr/76.jpg",
+        "alt_existing": "형사사건 송치 판결문: 헤어진 연인 스토킹 고소 — 송치 성공"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224200245753",
+      "hover_summary_existing": "반복된 연락과 접근을 스토킹처벌법 위반으로 구성하여 송치 이끌어낸 피해자 대리 사례",
+      "summary": {
+        "overview": "관계가 종료된 뒤에도 반복적인 연락과 접근이 이어진 사건입니다.",
+        "assistance": "청변은 반복된 연락과 접근의 경위를 정리하여 스토킹처벌법 위반 혐의로 고소하였습니다.",
+        "result": "사건이 검찰에 송치되었습니다."
+      },
+      "detail": {
+        "summary_line": "관계가 종료된 뒤에도 반복적인 연락과 접근이 이어진 사건입니다. 사건이 검찰에 송치되었습니다.",
+        "issues": [
+          "반복적 접근과 연락",
+          "스토킹 성립 여부"
+        ],
+        "overview": "관계가 종료된 뒤에도 반복적인 연락과 접근이 이어진 사건입니다.",
+        "assistance": "청변은 반복된 연락과 접근의 경위를 정리하여 스토킹처벌법 위반 혐의로 고소하였습니다.",
+        "result": "사건이 검찰에 송치되었습니다.",
+        "implications": "피해 사실을 시간순으로 정리하고 관련 자료를 보전하는 것이 중요합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "빌려준 돈 갚으라고 연락한 것도 스토킹일까요? 헤어진 연인 스토킹 송치 성공사례_인천 스토킹 변호사",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "헤어진 연인 스토킹 고소 — 송치 성공 | 법률사무소 청변",
+        "description": "관계가 종료된 뒤에도 반복적인 연락과 접근이 이어진 사건입니다. 사건이 검찰에 송치되었습니다.",
+        "image_alt": "헤어진 연인 스토킹 고소 — 송치 성공 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 14,
+      "display_order": 14,
+      "legacy_case_id": "Case #58",
+      "id": "criminal-14",
+      "title": "억울한 강제추행 혐의 불기소 처분",
+      "title_existing": "억울한 강제추행 혐의 불기소 처분",
+      "badge": "불기소",
+      "type_label": "강제추행 · 불기소",
+      "filter_categories": [
+        "invest",
+        "sex"
+      ],
+      "filter_category_labels": [
+        "수사 단계 · 불송치/불기소",
+        "성범죄 대응"
+      ],
+      "image": {
+        "file": "58.jpg",
+        "path": "https://cheongbyeon.co.kr/58.jpg",
+        "alt_existing": "형사사건 불기소 판결문: 억울한 강제추행 혐의 불기소 처분"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224183624350",
+      "hover_summary_existing": "고소인 주장의 허구성을 밝혀 검찰 단계에서 혐의없음 불기소 도출",
+      "summary": {
+        "overview": "강제추행 혐의로 수사를 받은 의뢰인의 방어 사건입니다.",
+        "assistance": "청변은 고소인 주장의 신빙성과 혐의를 뒷받침하는 자료를 다투었습니다.",
+        "result": "검찰은 혐의없음 불기소 처분하였습니다."
+      },
+      "detail": {
+        "summary_line": "강제추행 혐의로 수사를 받은 의뢰인의 방어 사건입니다. 검찰은 혐의없음 불기소 처분하였습니다.",
+        "issues": [
+          "진술의 신빙성",
+          "추행 사실의 증명"
+        ],
+        "overview": "강제추행 혐의로 수사를 받은 의뢰인의 방어 사건입니다.",
+        "assistance": "청변은 고소인 주장의 신빙성과 혐의를 뒷받침하는 자료를 다투었습니다.",
+        "result": "검찰은 혐의없음 불기소 처분하였습니다.",
+        "implications": "진술의 일관성과 객관적 정황을 함께 검토할 필요가 있습니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "경찰의 혐의없음 처분 후 고소인이 이의신청하면? (강제추행 불송치, 불기소 처분 성공사례)",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "억울한 강제추행 혐의 불기소 처분 | 법률사무소 청변",
+        "description": "강제추행 혐의로 수사를 받은 의뢰인의 방어 사건입니다. 검찰은 혐의없음 불기소 처분하였습니다.",
+        "image_alt": "억울한 강제추행 혐의 불기소 처분 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 15,
+      "display_order": 15,
+      "legacy_case_id": "Case #19",
+      "id": "criminal-15",
+      "title": "6억대 업무상배임 항소심 집유 선고",
+      "title_existing": "6억대 업무상배임 항소심 집유 선고",
+      "badge": "원심 파기",
+      "type_label": "업무상배임 · 항소심 집유",
+      "filter_categories": [
+        "trial"
+      ],
+      "filter_category_labels": [
+        "재판 · 집행유예/감형"
+      ],
+      "image": {
+        "file": "19.jpg",
+        "path": "https://cheongbyeon.co.kr/19.jpg",
+        "alt_existing": "형사사건 원심 파기 판결문: 6억대 업무상배임 항소심 집유 선고"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224189160001",
+      "hover_summary_existing": "1심 실형을 파기하고 피해 회사와 합의 유도하여 집유 확보",
+      "summary": {
+        "overview": "6억 원대 업무상배임 사건에서 1심 실형이 선고되어 항소심 대응이 필요했던 사건입니다.",
+        "assistance": "청변은 항소심에서 피해 회사와의 합의를 추진하고 양형상 사정을 소명하였습니다.",
+        "result": "항소심에서 원심 실형이 파기되고 집행유예가 선고되었습니다."
+      },
+      "detail": {
+        "summary_line": "6억 원대 업무상배임 사건에서 1심 실형이 선고되어 항소심 대응이 필요했던 사건입니다. 항소심에서 원심 실형이 파기되고 집행유예가 선고되었습니다.",
+        "issues": [
+          "항소심 양형",
+          "피해 회복"
+        ],
+        "overview": "6억 원대 업무상배임 사건에서 1심 실형이 선고되어 항소심 대응이 필요했던 사건입니다.",
+        "assistance": "청변은 항소심에서 피해 회사와의 합의를 추진하고 양형상 사정을 소명하였습니다.",
+        "result": "항소심에서 원심 실형이 파기되고 집행유예가 선고되었습니다.",
+        "implications": "항소심에서는 원심 판단과 이후 달라진 양형 사정을 구분하여 검토해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "사용자 동일 사건 확인 및 기존 추출본",
+      "source_post_title": "형사 항소심에서 원심 결과 뒤집는 법(사기,배임, 횡령 등 재산범죄 항소심 전략)_인천 청라 형사변호사",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "6억대 업무상배임 항소심 집유 선고 | 법률사무소 청변",
+        "description": "6억 원대 업무상배임 사건에서 1심 실형이 선고되어 항소심 대응이 필요했던 사건입니다. 항소심에서 원심 실형이 파기되고 집행유예가 선고되었습니다.",
+        "image_alt": "6억대 업무상배임 항소심 집유 선고 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 16,
+      "display_order": 16,
+      "legacy_case_id": "Case #20",
+      "id": "criminal-16",
+      "title": "강제추행 및 협박 혐의 경찰 단계 종결",
+      "title_existing": "강제추행 및 협박 혐의 경찰 단계 종결",
+      "badge": "불송치",
+      "type_label": "강제추행·협박 · 불송치",
+      "filter_categories": [
+        "invest",
+        "sex"
+      ],
+      "filter_category_labels": [
+        "수사 단계 · 불송치/불기소",
+        "성범죄 대응"
+      ],
+      "image": {
+        "file": "20.jpg",
+        "path": "https://cheongbyeon.co.kr/20.jpg",
+        "alt_existing": "형사사건 불송치 판결문: 강제추행 및 협박 혐의 경찰 단계 종결"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224153056576",
+      "hover_summary_existing": "고소인 주장의 허구성을 밝혀 혐의없음(불송치) 도출",
+      "summary": {
+        "overview": "강제추행 및 협박 혐의로 경찰 조사를 받게 된 사건입니다.",
+        "assistance": "청변은 카카오톡 대화와 사건 전후 정황을 분석하여 협박의 성립 및 고소인 진술의 신빙성을 다투었습니다. 변호인의견서로 이를 정리하여 제출하였습니다.",
+        "result": "의견서 제출 10일 만에 경찰의 혐의없음 불송치 결정이 내려졌습니다."
+      },
+      "detail": {
+        "summary_line": "강제추행 및 협박 혐의로 경찰 조사를 받게 된 사건입니다. 의견서 제출 10일 만에 경찰의 혐의없음 불송치 결정이 내려졌습니다.",
+        "issues": [
+          "협박의 성립",
+          "진술 신빙성"
+        ],
+        "overview": "강제추행 및 협박 혐의로 경찰 조사를 받게 된 사건입니다.",
+        "assistance": "청변은 카카오톡 대화와 사건 전후 정황을 분석하여 협박의 성립 및 고소인 진술의 신빙성을 다투었습니다. 변호인의견서로 이를 정리하여 제출하였습니다.",
+        "result": "의견서 제출 10일 만에 경찰의 혐의없음 불송치 결정이 내려졌습니다.",
+        "implications": "직접 증거가 부족한 경우에도 전후 대화와 객관적 정황을 검토할 필요가 있습니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "알바생에게 강제추행으로 신고 당한 사장님, 어떻게 하면 억울한 누명에서 벗어날 수 있을까? 빠르게 혐의없음 결과 받는 법",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "강제추행 및 협박 혐의 경찰 단계 종결 | 법률사무소 청변",
+        "description": "강제추행 및 협박 혐의로 경찰 조사를 받게 된 사건입니다. 의견서 제출 10일 만에 경찰의 혐의없음 불송치 결정이 내려졌습니다.",
+        "image_alt": "강제추행 및 협박 혐의 경찰 단계 종결 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 17,
+      "display_order": 17,
+      "legacy_case_id": "Case #21",
+      "id": "criminal-17",
+      "title": "보이스피싱 현금인출책 실형 위기 방어",
+      "title_existing": "보이스피싱 현금인출책 실형 위기 방어",
+      "badge": "집행유예",
+      "type_label": "보이스피싱 · 집행유예",
+      "filter_categories": [
+        "trial"
+      ],
+      "filter_category_labels": [
+        "재판 · 집행유예/감형"
+      ],
+      "image": {
+        "file": "21.jpg",
+        "path": "https://cheongbyeon.co.kr/21.jpg",
+        "alt_existing": "형사사건 집행유예 판결문: 보이스피싱 현금인출책 실형 위기 방어"
+      },
+      "blog_url": null,
+      "hover_summary_existing": "미필적 고의의 부존재를 소명하여 법정 구속 면제",
+      "summary": {
+        "overview": "보이스피싱 현금인출책 혐의로 실형 위험에 놓인 사건입니다.",
+        "assistance": "청변은 범행에 대한 미필적 고의가 없었다는 취지로 소명하였습니다.",
+        "result": "집행유예가 선고되었습니다."
+      },
+      "detail": {
+        "summary_line": "보이스피싱 현금인출책 혐의로 실형 위험에 놓인 사건입니다. 집행유예가 선고되었습니다.",
+        "issues": [
+          "범행에 대한 인식",
+          "양형"
+        ],
+        "overview": "보이스피싱 현금인출책 혐의로 실형 위험에 놓인 사건입니다.",
+        "assistance": "청변은 범행에 대한 미필적 고의가 없었다는 취지로 소명하였습니다.",
+        "result": "집행유예가 선고되었습니다.",
+        "implications": "가담 경위와 인식 정도는 형사책임 및 양형 판단에서 구분하여 검토할 사항입니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "기존 홈페이지 추출본 한정",
+      "source_post_title": null,
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "보이스피싱 현금인출책 실형 위기 방어 | 법률사무소 청변",
+        "description": "보이스피싱 현금인출책 혐의로 실형 위험에 놓인 사건입니다. 집행유예가 선고되었습니다.",
+        "image_alt": "보이스피싱 현금인출책 실형 위기 방어 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 18,
+      "display_order": 18,
+      "legacy_case_id": "Case #22",
+      "id": "criminal-18",
+      "title": "준강제추행 초범 성실 반성 기소유예",
+      "title_existing": "준강제추행 초범 성실 반성 기소유예",
+      "badge": "기소유예",
+      "type_label": "준강제추행 · 기소유예",
+      "filter_categories": [
+        "leniency",
+        "sex"
+      ],
+      "filter_category_labels": [
+        "기소유예",
+        "성범죄 대응"
+      ],
+      "image": {
+        "file": "22.jpg",
+        "path": "https://cheongbyeon.co.kr/22.jpg",
+        "alt_existing": "형사사건 기소유예 판결문: 준강제추행 초범 성실 반성 기소유예"
+      },
+      "blog_url": null,
+      "hover_summary_existing": "피해자와의 합의와 재범 방지 노력을 입증하여 선처",
+      "summary": {
+        "overview": "준강제추행 혐의로 수사를 받은 초범 의뢰인의 사건입니다.",
+        "assistance": "청변은 피해자와의 합의 및 재범 방지 노력을 소명하였습니다.",
+        "result": "기소유예 처분을 받았습니다."
+      },
+      "detail": {
+        "summary_line": "준강제추행 혐의로 수사를 받은 초범 의뢰인의 사건입니다. 기소유예 처분을 받았습니다.",
+        "issues": [
+          "피해 회복",
+          "재범 방지"
+        ],
+        "overview": "준강제추행 혐의로 수사를 받은 초범 의뢰인의 사건입니다.",
+        "assistance": "청변은 피해자와의 합의 및 재범 방지 노력을 소명하였습니다.",
+        "result": "기소유예 처분을 받았습니다.",
+        "implications": "피해자의 의사를 존중하면서 구체적인 재범 방지 노력을 검토할 필요가 있습니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "기존 홈페이지 추출본 한정",
+      "source_post_title": null,
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "준강제추행 초범 성실 반성 기소유예 | 법률사무소 청변",
+        "description": "준강제추행 혐의로 수사를 받은 초범 의뢰인의 사건입니다. 기소유예 처분을 받았습니다.",
+        "image_alt": "준강제추행 초범 성실 반성 기소유예 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 19,
+      "display_order": 19,
+      "legacy_case_id": "Case #23",
+      "id": "criminal-19",
+      "title": "미성년자의제강간 혐의 집행유예 선고",
+      "title_existing": "미성년자의제강간 혐의 집행유예 선고",
+      "badge": "집행유예",
+      "type_label": "미성년자의제강간 · 집행유예",
+      "filter_categories": [
+        "trial",
+        "sex"
+      ],
+      "filter_category_labels": [
+        "재판 · 집행유예/감형",
+        "성범죄 대응"
+      ],
+      "image": {
+        "file": "23.jpg",
+        "path": "https://cheongbyeon.co.kr/23.jpg",
+        "alt_existing": "형사사건 집행유예 판결문: 미성년자의제강간 혐의 집행유예 선고"
+      },
+      "blog_url": null,
+      "hover_summary_existing": "엄중한 사안에서 양형 사유의 전략적 소명으로 구제",
+      "summary": {
+        "overview": "미성년자의제강간 혐의로 형사재판을 받은 사건입니다.",
+        "assistance": "청변은 사건의 양형 사유를 중심으로 변론하였습니다.",
+        "result": "집행유예가 선고되었습니다."
+      },
+      "detail": {
+        "summary_line": "미성년자의제강간 혐의로 형사재판을 받은 사건입니다. 집행유예가 선고되었습니다.",
+        "issues": [
+          "양형 사유",
+          "형사재판 대응"
+        ],
+        "overview": "미성년자의제강간 혐의로 형사재판을 받은 사건입니다.",
+        "assistance": "청변은 사건의 양형 사유를 중심으로 변론하였습니다.",
+        "result": "집행유예가 선고되었습니다.",
+        "implications": "미성년자 대상 범죄는 피해자 보호와 개별 양형 사정에 대한 신중한 검토가 필요합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "기존 홈페이지 추출본 한정",
+      "source_post_title": null,
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "미성년자의제강간 혐의 집행유예 선고 | 법률사무소 청변",
+        "description": "미성년자의제강간 혐의로 형사재판을 받은 사건입니다. 집행유예가 선고되었습니다.",
+        "image_alt": "미성년자의제강간 혐의 집행유예 선고 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 20,
+      "display_order": 20,
+      "legacy_case_id": "Case #24",
+      "id": "criminal-20",
+      "title": "음주운전 치상 및 측정거부 실형 방어",
+      "title_existing": "음주운전 치상 및 측정거부 실형 방어",
+      "badge": "집행유예",
+      "type_label": "음주 측정거부 · 실형 방어",
+      "filter_categories": [
+        "trial",
+        "traffic"
+      ],
+      "filter_category_labels": [
+        "재판 · 집행유예/감형",
+        "음주 · 교통"
+      ],
+      "image": {
+        "file": "24.jpg",
+        "path": "https://cheongbyeon.co.kr/24.jpg",
+        "alt_existing": "형사사건 집행유예 판결문: 음주운전 치상 및 측정거부 실형 방어"
+      },
+      "blog_url": null,
+      "hover_summary_existing": "최악의 정상에서도 피해 회복과 합의를 통해 집유 성공",
+      "summary": {
+        "overview": "음주운전 치상 및 측정거부 혐의가 함께 문제된 사건입니다.",
+        "assistance": "청변은 피해 회복과 합의에 관한 사정을 중심으로 양형을 소명하였습니다.",
+        "result": "집행유예가 선고되었습니다."
+      },
+      "detail": {
+        "summary_line": "음주운전 치상 및 측정거부 혐의가 함께 문제된 사건입니다. 집행유예가 선고되었습니다.",
+        "issues": [
+          "피해 회복",
+          "복수 혐의의 양형"
+        ],
+        "overview": "음주운전 치상 및 측정거부 혐의가 함께 문제된 사건입니다.",
+        "assistance": "청변은 피해 회복과 합의에 관한 사정을 중심으로 양형을 소명하였습니다.",
+        "result": "집행유예가 선고되었습니다.",
+        "implications": "복수 혐의가 함께 기소된 경우 각 혐의와 전체 양형을 검토해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "기존 홈페이지 추출본 한정",
+      "source_post_title": null,
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "음주운전 치상 및 측정거부 실형 방어 | 법률사무소 청변",
+        "description": "음주운전 치상 및 측정거부 혐의가 함께 문제된 사건입니다. 집행유예가 선고되었습니다.",
+        "image_alt": "음주운전 치상 및 측정거부 실형 방어 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 21,
+      "display_order": 21,
+      "legacy_case_id": "Case #25",
+      "id": "criminal-21",
+      "title": "아동복지시설 종사자 아동학대 기소유예",
+      "title_existing": "아동복지시설 종사자 아동학대 기소유예",
+      "badge": "기소유예",
+      "type_label": "아동학대 · 기소유예",
+      "filter_categories": [
+        "leniency"
+      ],
+      "filter_category_labels": [
+        "기소유예"
+      ],
+      "image": {
+        "file": "25.jpg",
+        "path": "https://cheongbyeon.co.kr/25.jpg",
+        "alt_existing": "형사사건 기소유예 판결문: 아동복지시설 종사자 아동학대 기소유예"
+      },
+      "blog_url": null,
+      "hover_summary_existing": "취업 제한 위기에서 훈육 목적의 우발성 입증",
+      "summary": {
+        "overview": "아동복지시설 종사자가 아동학대 혐의로 수사를 받은 사건입니다.",
+        "assistance": "청변은 훈육 과정에서 발생한 행위의 경위와 우발성을 소명하였습니다.",
+        "result": "기소유예 처분을 받았습니다."
+      },
+      "detail": {
+        "summary_line": "아동복지시설 종사자가 아동학대 혐의로 수사를 받은 사건입니다. 기소유예 처분을 받았습니다.",
+        "issues": [
+          "행위 경위",
+          "처분과 직업상 영향"
+        ],
+        "overview": "아동복지시설 종사자가 아동학대 혐의로 수사를 받은 사건입니다.",
+        "assistance": "청변은 훈육 과정에서 발생한 행위의 경위와 우발성을 소명하였습니다.",
+        "result": "기소유예 처분을 받았습니다.",
+        "implications": "아동 관련 업무 종사자는 형사처분과 별도의 직업상 불이익 가능성도 검토해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "기존 홈페이지 추출본 한정",
+      "source_post_title": null,
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "아동복지시설 종사자 아동학대 기소유예 | 법률사무소 청변",
+        "description": "아동복지시설 종사자가 아동학대 혐의로 수사를 받은 사건입니다. 기소유예 처분을 받았습니다.",
+        "image_alt": "아동복지시설 종사자 아동학대 기소유예 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 22,
+      "display_order": 22,
+      "legacy_case_id": "Case #26",
+      "id": "criminal-22",
+      "title": "단순 절도 범행 성실 반성 및 기소유예",
+      "title_existing": "단순 절도 범행 성실 반성 및 기소유예",
+      "badge": "기소유예",
+      "type_label": "절도 · 기소유예",
+      "filter_categories": [
+        "leniency"
+      ],
+      "filter_category_labels": [
+        "기소유예"
+      ],
+      "image": {
+        "file": "26.jpg",
+        "path": "https://cheongbyeon.co.kr/26.jpg",
+        "alt_existing": "형사사건 기소유예 판결문: 단순 절도 범행 성실 반성 및 기소유예"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224172570435",
+      "hover_summary_existing": "전과를 피하기 위한 신속한 합의 및 선처 호소 성공",
+      "summary": {
+        "overview": "절도 혐의로 형사처벌 위험에 놓인 사건입니다.",
+        "assistance": "청변은 피해자와의 합의 및 의뢰인의 반성에 관한 사정을 소명하였습니다.",
+        "result": "기소유예 처분을 받았습니다."
+      },
+      "detail": {
+        "summary_line": "절도 혐의로 형사처벌 위험에 놓인 사건입니다. 기소유예 처분을 받았습니다.",
+        "issues": [
+          "피해 회복",
+          "반성"
+        ],
+        "overview": "절도 혐의로 형사처벌 위험에 놓인 사건입니다.",
+        "assistance": "청변은 피해자와의 합의 및 의뢰인의 반성에 관한 사정을 소명하였습니다.",
+        "result": "기소유예 처분을 받았습니다.",
+        "implications": "절도 사건에서도 구체적인 피해 회복과 범행 후 정황이 처분에 영향을 줄 수 있습니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "인천 청라 형사 변호사_경찰서에서 조사받으러 오라고 연락이 왔습니다. 어떻게 대응해야할까요?(절도 기소유예처분 사례)",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "단순 절도 범행 성실 반성 및 기소유예 | 법률사무소 청변",
+        "description": "절도 혐의로 형사처벌 위험에 놓인 사건입니다. 기소유예 처분을 받았습니다.",
+        "image_alt": "단순 절도 범행 성실 반성 및 기소유예 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 23,
+      "display_order": 23,
+      "legacy_case_id": "Case #27",
+      "id": "criminal-23",
+      "title": "공연음란 사건 기소유예 처분 도출",
+      "title_existing": "공연음란 사건 기소유예 처분 도출",
+      "badge": "기소유예",
+      "type_label": "공연음란 · 기소유예",
+      "filter_categories": [
+        "leniency",
+        "sex"
+      ],
+      "filter_category_labels": [
+        "기소유예",
+        "성범죄 대응"
+      ],
+      "image": {
+        "file": "27.jpg",
+        "path": "https://cheongbyeon.co.kr/27.jpg",
+        "alt_existing": "형사사건 기소유예 판결문: 공연음란 사건 기소유예 처분 도출"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224177904353",
+      "hover_summary_existing": "정신적 병증 소명 및 치료 의지 피력으로 종결",
+      "summary": {
+        "overview": "공연음란 혐의로 수사를 받은 사건입니다.",
+        "assistance": "청변은 의뢰인의 정신건강 관련 사정과 치료 의지를 소명하였습니다.",
+        "result": "기소유예 처분을 받았습니다."
+      },
+      "detail": {
+        "summary_line": "공연음란 혐의로 수사를 받은 사건입니다. 기소유예 처분을 받았습니다.",
+        "issues": [
+          "범행 경위",
+          "치료 및 재범 방지"
+        ],
+        "overview": "공연음란 혐의로 수사를 받은 사건입니다.",
+        "assistance": "청변은 의뢰인의 정신건강 관련 사정과 치료 의지를 소명하였습니다.",
+        "result": "기소유예 처분을 받았습니다.",
+        "implications": "치료 필요성과 재범 방지 노력은 객관적인 자료에 근거하여 검토할 필요가 있습니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "청라 형사변호사_공연음란죄로 신고당했습니다. 어떻게 해결해야 할까요 (공연음란죄 피해자 합의)",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "공연음란 사건 기소유예 처분 도출 | 법률사무소 청변",
+        "description": "공연음란 혐의로 수사를 받은 사건입니다. 기소유예 처분을 받았습니다.",
+        "image_alt": "공연음란 사건 기소유예 처분 도출 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 24,
+      "display_order": 24,
+      "legacy_case_id": "Case #28",
+      "id": "criminal-24",
+      "title": "6,000만원대 사기 사건 고소 대리 성공",
+      "title_existing": "6,000만원대 사기 사건 고소 대리 성공",
+      "badge": "송치 결정",
+      "type_label": "사기 고소 대리 · 송치",
+      "filter_categories": [
+        "victim"
+      ],
+      "filter_category_labels": [
+        "형사 고소 대리"
+      ],
+      "image": {
+        "file": "28.jpg",
+        "path": "https://cheongbyeon.co.kr/28.jpg",
+        "alt_existing": "형사사건 송치 결정 판결문: 6,000만원대 사기 사건 고소 대리 성공"
+      },
+      "blog_url": null,
+      "hover_summary_existing": "가해자의 변제 의사 없음을 입증하여 기소 의견 송치",
+      "summary": {
+        "overview": "6,000만 원대 사기 피해에 대한 형사 고소 사건입니다.",
+        "assistance": "청변은 상대방의 변제 의사가 없었다는 점을 중심으로 고소를 진행하였습니다.",
+        "result": "사기 혐의로 검찰에 송치되었습니다."
+      },
+      "detail": {
+        "summary_line": "6,000만 원대 사기 피해에 대한 형사 고소 사건입니다. 사기 혐의로 검찰에 송치되었습니다.",
+        "issues": [
+          "기망 여부",
+          "변제 의사"
+        ],
+        "overview": "6,000만 원대 사기 피해에 대한 형사 고소 사건입니다.",
+        "assistance": "청변은 상대방의 변제 의사가 없었다는 점을 중심으로 고소를 진행하였습니다.",
+        "result": "사기 혐의로 검찰에 송치되었습니다.",
+        "implications": "금전 피해 사건에서는 단순 채무불이행과 사기 혐의를 구별해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "기존 홈페이지 추출본 한정",
+      "source_post_title": null,
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "6,000만원대 사기 사건 고소 대리 성공 | 법률사무소 청변",
+        "description": "6,000만 원대 사기 피해에 대한 형사 고소 사건입니다. 사기 혐의로 검찰에 송치되었습니다.",
+        "image_alt": "6,000만원대 사기 사건 고소 대리 성공 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 25,
+      "display_order": 25,
+      "legacy_case_id": "Case #29",
+      "id": "criminal-25",
+      "title": "음주운전 및 특수재물손괴 병합 집유",
+      "title_existing": "음주운전 및 특수재물손괴 병합 집유",
+      "badge": "집행유예",
+      "type_label": "음주·재물손괴 · 집행유예",
+      "filter_categories": [
+        "trial",
+        "traffic"
+      ],
+      "filter_category_labels": [
+        "재판 · 집행유예/감형",
+        "음주 · 교통"
+      ],
+      "image": {
+        "file": "29.jpg",
+        "path": "https://cheongbyeon.co.kr/29.jpg",
+        "alt_existing": "형사사건 집행유예 판결문: 음주운전 및 특수재물손괴 병합 집유"
+      },
+      "blog_url": null,
+      "hover_summary_existing": "죄질이 불량한 경합 사안에서 실형 위기 극복",
+      "summary": {
+        "overview": "음주운전과 특수재물손괴 혐의가 함께 문제된 형사재판 사건입니다.",
+        "assistance": "청변은 병합된 혐의에 관한 양형 사정을 중심으로 대응하였습니다.",
+        "result": "집행유예가 선고되었습니다."
+      },
+      "detail": {
+        "summary_line": "음주운전과 특수재물손괴 혐의가 함께 문제된 형사재판 사건입니다. 집행유예가 선고되었습니다.",
+        "issues": [
+          "복수 범죄의 양형",
+          "재판 대응"
+        ],
+        "overview": "음주운전과 특수재물손괴 혐의가 함께 문제된 형사재판 사건입니다.",
+        "assistance": "청변은 병합된 혐의에 관한 양형 사정을 중심으로 대응하였습니다.",
+        "result": "집행유예가 선고되었습니다.",
+        "implications": "복수 혐의의 재판에서는 각 범죄의 책임과 전체 양형을 함께 검토해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "기존 홈페이지 추출본 한정",
+      "source_post_title": null,
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "음주운전 및 특수재물손괴 병합 집유 | 법률사무소 청변",
+        "description": "음주운전과 특수재물손괴 혐의가 함께 문제된 형사재판 사건입니다. 집행유예가 선고되었습니다.",
+        "image_alt": "음주운전 및 특수재물손괴 병합 집유 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 26,
+      "display_order": 26,
+      "legacy_case_id": "Case #30",
+      "id": "criminal-26",
+      "title": "82회 스토킹 및 괴롭힘 혐의 송치",
+      "title_existing": "82회 스토킹 및 괴롭힘 혐의 송치",
+      "badge": "송치 결정",
+      "type_label": "스토킹 고소 대리 · 송치",
+      "filter_categories": [
+        "victim"
+      ],
+      "filter_category_labels": [
+        "형사 고소 대리"
+      ],
+      "image": {
+        "file": "30.jpg",
+        "path": "https://cheongbyeon.co.kr/30.jpg",
+        "alt_existing": "형사사건 송치 결정 판결문: 82회 스토킹 및 괴롭힘 혐의 송치"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224155073723",
+      "hover_summary_existing": "장기간의 피해 사실 채증을 통한 강력한 법적 대응",
+      "summary": {
+        "overview": "이웃의 반복적인 괴롭힘으로 피해를 입은 의뢰인의 고소 사건입니다.",
+        "assistance": "청변은 CCTV를 분석하여 반복적인 행위를 정리하고 스토킹처벌법 위반으로 고소하였습니다. 접근금지 잠정조치도 요청하였습니다.",
+        "result": "기존 성공사례 자료에 기재된 82회 스토킹 및 괴롭힘 관련 혐의가 검찰에 송치되었습니다."
+      },
+      "detail": {
+        "summary_line": "이웃의 반복적인 괴롭힘으로 피해를 입은 의뢰인의 고소 사건입니다. 기존 성공사례 자료에 기재된 82회 스토킹 및 괴롭힘 관련 혐의가 검찰에 송치되었습니다.",
+        "issues": [
+          "행위의 반복성",
+          "피해자 보호"
+        ],
+        "overview": "이웃의 반복적인 괴롭힘으로 피해를 입은 의뢰인의 고소 사건입니다.",
+        "assistance": "청변은 CCTV를 분석하여 반복적인 행위를 정리하고 스토킹처벌법 위반으로 고소하였습니다. 접근금지 잠정조치도 요청하였습니다.",
+        "result": "기존 성공사례 자료에 기재된 82회 스토킹 및 괴롭힘 관련 혐의가 검찰에 송치되었습니다.",
+        "implications": "이웃 간 갈등이라도 반복적인 접근이나 감시가 문제되는 경우 구체적인 증거와 보호조치를 검토해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "사용자 동일 사건 확인 및 기존 추출본",
+      "source_post_title": "선 넘는 이웃 갈등은 형사처벌 대상입니다. 스토킹처벌법으로 고소하기(인천 청라 형사 고소)",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "82회 스토킹 및 괴롭힘 혐의 송치 | 법률사무소 청변",
+        "description": "이웃의 반복적인 괴롭힘으로 피해를 입은 의뢰인의 고소 사건입니다. 기존 성공사례 자료에 기재된 82회 스토킹 및 괴롭힘 관련 혐의가 검찰에 송치되었습니다.",
+        "image_alt": "82회 스토킹 및 괴롭힘 혐의 송치 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 27,
+      "display_order": 27,
+      "legacy_case_id": "Case #31",
+      "id": "criminal-27",
+      "title": "통신매체이용음란 및 성착취물 방어",
+      "title_existing": "통신매체이용음란 및 성착취물 방어",
+      "badge": "집행유예",
+      "type_label": "통신매체이용음란 · 집행유예",
+      "filter_categories": [
+        "trial",
+        "sex"
+      ],
+      "filter_category_labels": [
+        "재판 · 집행유예/감형",
+        "성범죄 대응"
+      ],
+      "image": {
+        "file": "31.jpg",
+        "path": "https://cheongbyeon.co.kr/31.jpg",
+        "alt_existing": "형사사건 집행유예 판결문: 통신매체이용음란 및 성착취물 방어"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224160261188",
+      "hover_summary_existing": "N번방 이후 강화된 성범죄 처벌 수위에도 집유 선고",
+      "summary": {
+        "overview": "통신매체이용음란 및 성착취물 관련 혐의로 재판을 받은 사건입니다.",
+        "assistance": "청변은 피해자 측과의 합의를 진행하고 유포 정황이 없다는 점 및 재범 위험성에 관한 사정을 소명하였습니다.",
+        "result": "징역 2년 6개월에 집행유예 5년이 선고되었습니다."
+      },
+      "detail": {
+        "summary_line": "통신매체이용음란 및 성착취물 관련 혐의로 재판을 받은 사건입니다. 징역 2년 6개월에 집행유예 5년이 선고되었습니다.",
+        "issues": [
+          "피해 회복",
+          "유포 여부",
+          "양형"
+        ],
+        "overview": "통신매체이용음란 및 성착취물 관련 혐의로 재판을 받은 사건입니다.",
+        "assistance": "청변은 피해자 측과의 합의를 진행하고 유포 정황이 없다는 점 및 재범 위험성에 관한 사정을 소명하였습니다.",
+        "result": "징역 2년 6개월에 집행유예 5년이 선고되었습니다.",
+        "implications": "피해자의 의사와 보호를 존중하고 재범 방지에 관한 사정을 신중하게 검토해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "14세 피해자 성착취물 제작 사건, 집행유예 선고받을 수 있을까요?(성범죄 피해자와 합의하는 방법)",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "통신매체이용음란 및 성착취물 방어 | 법률사무소 청변",
+        "description": "통신매체이용음란 및 성착취물 관련 혐의로 재판을 받은 사건입니다. 징역 2년 6개월에 집행유예 5년이 선고되었습니다.",
+        "image_alt": "통신매체이용음란 및 성착취물 방어 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 28,
+      "display_order": 28,
+      "legacy_case_id": "Case #32",
+      "id": "criminal-28",
+      "title": "강제추행 혐의 공탁 및 선처 유도 성공",
+      "title_existing": "강제추행 혐의 공탁 및 선처 유도 성공",
+      "badge": "집행유예",
+      "type_label": "강제추행 · 집행유예",
+      "filter_categories": [
+        "trial",
+        "sex"
+      ],
+      "filter_category_labels": [
+        "재판 · 집행유예/감형",
+        "성범죄 대응"
+      ],
+      "image": {
+        "file": "32.jpg",
+        "path": "https://cheongbyeon.co.kr/32.jpg",
+        "alt_existing": "형사사건 집행유예 판결문: 강제추행 혐의 공탁 및 선처 유도 성공"
+      },
+      "blog_url": null,
+      "hover_summary_existing": "피해자 측과 원만하지 못한 상황에서 공탁으로 형량 방어",
+      "summary": {
+        "overview": "강제추행 혐의로 재판을 받는 과정에서 피해자와 원만한 합의가 어려웠던 사건입니다.",
+        "assistance": "청변은 형사공탁을 통해 피해 회복 의사를 소명하며 양형에 대응하였습니다.",
+        "result": "집행유예가 선고되었습니다."
+      },
+      "detail": {
+        "summary_line": "강제추행 혐의로 재판을 받는 과정에서 피해자와 원만한 합의가 어려웠던 사건입니다. 집행유예가 선고되었습니다.",
+        "issues": [
+          "형사공탁",
+          "양형"
+        ],
+        "overview": "강제추행 혐의로 재판을 받는 과정에서 피해자와 원만한 합의가 어려웠던 사건입니다.",
+        "assistance": "청변은 형사공탁을 통해 피해 회복 의사를 소명하며 양형에 대응하였습니다.",
+        "result": "집행유예가 선고되었습니다.",
+        "implications": "공탁 자체가 합의나 선처를 보장하지는 않습니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "기존 홈페이지 추출본 한정",
+      "source_post_title": null,
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "강제추행 혐의 공탁 및 선처 유도 성공 | 법률사무소 청변",
+        "description": "강제추행 혐의로 재판을 받는 과정에서 피해자와 원만한 합의가 어려웠던 사건입니다. 집행유예가 선고되었습니다.",
+        "image_alt": "강제추행 혐의 공탁 및 선처 유도 성공 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 29,
+      "display_order": 29,
+      "legacy_case_id": "Case #33",
+      "id": "criminal-29",
+      "title": "청소년보호법 위반 혐의 각하 종결",
+      "title_existing": "청소년보호법 위반 혐의 각하 종결",
+      "badge": "불송치",
+      "type_label": "청소년보호법 · 각하",
+      "filter_categories": [
+        "invest"
+      ],
+      "filter_category_labels": [
+        "수사 단계 · 불송치/불기소"
+      ],
+      "image": {
+        "file": "33.jpg",
+        "path": "https://cheongbyeon.co.kr/33.jpg",
+        "alt_existing": "형사사건 불송치 판결문: 청소년보호법 위반 혐의 각하 종결"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224167798661",
+      "hover_summary_existing": "경찰 단계에서 무리한 고소 내용을 반박하여 종결",
+      "summary": {
+        "overview": "미성년자 혼숙 문제로 청소년보호법 위반 혐의가 제기된 사건입니다.",
+        "assistance": "청변은 경찰 단계에서 고소 내용과 혐의 성립 여부를 다투었습니다.",
+        "result": "청소년보호법 위반 혐의는 각하로 종결되었습니다."
+      },
+      "detail": {
+        "summary_line": "미성년자 혼숙 문제로 청소년보호법 위반 혐의가 제기된 사건입니다. 청소년보호법 위반 혐의는 각하로 종결되었습니다.",
+        "issues": [
+          "청소년보호법 위반 성립",
+          "형사절차와 행정절차 구별"
+        ],
+        "overview": "미성년자 혼숙 문제로 청소년보호법 위반 혐의가 제기된 사건입니다.",
+        "assistance": "청변은 경찰 단계에서 고소 내용과 혐의 성립 여부를 다투었습니다.",
+        "result": "청소년보호법 위반 혐의는 각하로 종결되었습니다.",
+        "implications": "형사처분과 영업정지 등 행정처분은 각각 별도로 검토해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "사용자 동일 사건 확인 및 기존 추출본",
+      "source_post_title": "미성년자 혼숙으로 인한 모텔/호텔 영업정지, 어떻게 해결해야할까요?",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "seo": {
+        "title": "청소년보호법 위반 혐의 각하 종결 | 법률사무소 청변",
+        "description": "미성년자 혼숙 문제로 청소년보호법 위반 혐의가 제기된 사건입니다. 청소년보호법 위반 혐의는 각하로 종결되었습니다.",
+        "image_alt": "청소년보호법 위반 혐의 각하 종결 관련 사건 결과 자료"
+      }
+    }
+  ]
+}

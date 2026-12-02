@@ -35,6 +35,42 @@ FIELDS = {
                    'tag_hover': 'hover:border-emerald-400 hover:text-emerald-700'},
         'lead_label': 'case_detail_school_phone',
     },
+    'criminal': {
+        'json': 'content/success-criminal-cases.json',
+        'list_page': 'success-criminal.html',
+        'list_label': '형사 성공사례',
+        'eyebrow': 'Criminal Defense',
+        'pillar': {'url': '/criminal.html', 'label': '형사 업무분야'},
+        'center': {'url': 'https://blog.naver.com/cheong_byeon', 'label': '청변 블로그'},
+        'colors': {'c_badge': '#94a3b8', 'c_dark': '#334155',
+                   'btn_bg': 'bg-slate-600 hover:bg-slate-500',
+                   'tag_hover': 'hover:border-slate-400 hover:text-slate-800'},
+        'lead_label': 'case_detail_criminal_phone',
+    },
+    'civil': {
+        'json': 'content/success-civil-cases.json',
+        'list_page': 'success-civil.html',
+        'list_label': '민사·부동산 성공사례',
+        'eyebrow': 'Civil & Real Estate',
+        'pillar': {'url': '/civil.html', 'label': '민사 · 부동산 업무분야'},
+        'center': {'url': 'https://blog.naver.com/cheong_byeon', 'label': '청변 블로그'},
+        'colors': {'c_badge': '#93c5fd', 'c_dark': '#1e3a8a',
+                   'btn_bg': 'bg-blue-600 hover:bg-blue-500',
+                   'tag_hover': 'hover:border-blue-400 hover:text-blue-700'},
+        'lead_label': 'case_detail_civil_phone',
+    },
+    'admin': {
+        'json': 'content/success-admin-cases.json',
+        'list_page': 'success-admin.html',
+        'list_label': '노동·행정 성공사례',
+        'eyebrow': 'Labor & Administrative',
+        'pillar': {'url': '/about.html', 'label': '청변 변호사 소개'},
+        'center': {'url': 'https://blog.naver.com/cheong_byeon', 'label': '청변 블로그'},
+        'colors': {'c_badge': '#fcd34d', 'c_dark': '#b45309',
+                   'btn_bg': 'bg-amber-600 hover:bg-amber-500',
+                   'tag_hover': 'hover:border-amber-400 hover:text-amber-700'},
+        'lead_label': 'case_detail_admin_phone',
+    },
 }
 
 def esc(t):
@@ -44,7 +80,8 @@ def kind_of(badge):
     return '결정문' if any(k in badge for k in ('결정', '수리', '인용', '성립')) else '판결문'
 
 def tags_of(c):
-    parts = [p.strip() for p in c['type_label'].replace('·', ' ').split() if p.strip()]
+    # 사건 유형을 '·' 단위로만 분리 (공백 분리 시 '측' 같은 부스러기 태그 발생)
+    parts = [p.strip().replace(' ', '') for p in c['type_label'].split('·') if p.strip()]
     seen, out = set(), []
     for p in parts:
         if p not in seen:

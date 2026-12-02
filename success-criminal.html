@@ -22,11 +22,11 @@
 
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
 
     <style>
-        body { font-family: 'Noto Sans KR', sans-serif; word-break: keep-all; letter-spacing: -0.03em; }
+        body { font-family: 'Pretendard Variable', 'Pretendard', 'Noto Sans KR', sans-serif; word-break: keep-all; letter-spacing: -0.03em; }
         .break-keep { word-break: keep-all; }
         .bg-navy { background-color: #0A192F; }
 
@@ -34,7 +34,7 @@
         .tab-btn.active { font-weight: 900; }
         .tab-civil.active { color: #2563eb; border-bottom-color: #2563eb; }
         .tab-criminal.active { color: #334155; border-bottom-color: #334155; }
-        .tab-family.active { color: #ec4899; border-bottom-color: #ec4899; }
+        .tab-family.active { color: #475569; border-bottom-color: #475569; }
         .tab-school.active { color: #059669; border-bottom-color: #059669; }
         .tab-admin.active { color: #d97706; border-bottom-color: #d97706; }
 
@@ -45,7 +45,7 @@
 
         .theme-civil { background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%); }
         .theme-criminal { background: linear-gradient(135deg, #1e293b 0%, #475569 100%); }
-        .theme-family { background: linear-gradient(135deg, #be185d 0%, #db2777 100%); }
+        .theme-family { background: linear-gradient(135deg, #334155 0%, #475569 100%); }
         .theme-school { background: linear-gradient(135deg, #047857 0%, #059669 100%); }
         .theme-admin { background: linear-gradient(135deg, #b45309 0%, #d97706 100%); }
 
@@ -75,7 +75,47 @@
           .case-card:hover .jover{opacity:1}
         }
         .jover p{color:#E2E8F0;font-size:.95rem;line-height:1.75;word-break:keep-all}
-        .jover .jmore{color:#334155;font-weight:700;font-size:.85rem;filter:brightness(1.35)}
+        .jover .jmore{color:#94a3b8;font-weight:700;font-size:.85rem}
+
+        /* ── 성공사례 목록 (2026-12 최종 개편) ── */
+        .fbar{position:sticky;top:129px;z-index:98;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #e5e7eb}
+        @media(min-width:768px){.fbar{top:142px}}
+        .fbar-in{display:flex;gap:.5rem;align-items:center;overflow-x:auto;padding:.7rem 1.2rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+        .fbar-in::-webkit-scrollbar{display:none}
+        .fbtn{flex:0 0 auto;border:1.5px solid #e2e8f0;background:#fff;color:#475569;font-weight:700;font-size:.85rem;padding:.5rem 1rem;border-radius:999px;cursor:pointer;transition:all .18s ease;letter-spacing:-.02em}
+        .fbtn:hover{border-color:#94a3b8;color:#334155}
+        .fbtn.active{background:#334155;border-color:#334155;color:#fff}
+        .cgrid{display:grid;grid-template-columns:1fr;gap:1.8rem}
+        @media(min-width:640px){.cgrid{grid-template-columns:repeat(2,1fr);gap:2rem}}
+        @media(min-width:1024px){.cgrid{grid-template-columns:repeat(3,1fr);gap:2.3rem}}
+        .scard{display:block;background:#fff;border:1px solid #EDF1F6;border-radius:1.1rem;overflow:hidden;text-decoration:none;position:relative;box-shadow:0 1px 2px rgba(15,23,42,.04),0 12px 26px -16px rgba(15,23,42,.12);transition:box-shadow .25s ease,border-color .25s ease}
+        .scard:hover{border-color:#DCE4EE;box-shadow:0 2px 5px rgba(15,23,42,.06),0 20px 40px -18px rgba(15,23,42,.2)}
+        .scard[hidden]{display:none}
+        .scard .cimg{position:relative;background:#F6F8FB;aspect-ratio:1/1.18;padding:1.5rem 1.6rem;display:flex;align-items:flex-start;justify-content:center;border-bottom:1px solid #F1F5F9}
+        .scard .cimg img{max-width:100%;max-height:100%;object-fit:contain;object-position:top;filter:drop-shadow(0 6px 16px rgba(15,23,42,.1))}
+        .scard .bdg{position:absolute;top:0;right:0;z-index:2;background:linear-gradient(135deg,#334155,#475569);color:#fff;font-weight:800;font-size:.78rem;padding:.42rem .85rem;border-bottom-left-radius:.8rem}
+        .scard .meta{display:block;padding:1.15rem 1.3rem 1.35rem}
+        .scard .no{display:block;font-weight:800;font-size:.68rem;letter-spacing:.16em;color:#475569;text-transform:uppercase}
+        .scard h2{font-size:1.02rem;font-weight:800;color:#0f172a;line-height:1.5;margin:.45rem 0 0;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:3.06em}
+        .scard .tp{display:block;margin-top:.5rem;font-size:.78rem;color:#94a3b8;font-weight:600}
+        .scard .mmore{display:inline-flex;align-items:center;gap:.35rem;margin-top:.85rem;color:#334155;font-weight:800;font-size:.82rem}
+        @media(hover:hover){.scard .mmore{display:none}}
+        /* 호버 시 전체 오버레이 — 메인 업무분야 카드와 동일 패턴 */
+        .scard .sover{position:absolute;inset:0;z-index:5;display:none;background:rgba(6,15,30,.9);flex-direction:column;align-items:center;justify-content:center;gap:1.05rem;opacity:0;transition:opacity .3s ease}
+        @media(hover:hover){
+          .scard .sover{display:flex}
+          .scard:hover .sover{opacity:1}
+          .scard .splus{width:3.5rem;height:3.5rem;border:1px solid rgba(249,168,212,.65);border-radius:999px;display:grid;place-items:center;color:#94a3b8;font-size:1.5rem;font-weight:300;line-height:1;transform:scale(.7);transition:transform .4s cubic-bezier(.2,.7,.3,1.2)}
+          .scard:hover .splus{transform:scale(1)}
+          .scard .sover .stxt{color:#FFF;font-weight:700;font-size:.95rem;letter-spacing:.02em}
+        }
+        .pgnav{display:flex;justify-content:center;gap:1rem;margin-top:3.2rem}
+        .pgbtn{width:3rem;height:3rem;border-radius:999px;border:1.5px solid #E2E8F0;background:#fff;display:grid;place-items:center;color:#334155;text-decoration:none;font-size:1rem;transition:all .2s ease}
+        .pgbtn:hover{border-color:#334155;color:#334155}
+        .pgbtn[aria-disabled="true"]{opacity:.35;pointer-events:none}
+        .totop{position:fixed;right:1.1rem;bottom:1.1rem;z-index:120;width:3rem;height:3rem;border-radius:999px;background:#0A192F;color:#fff;border:0;cursor:pointer;font-size:1.05rem;box-shadow:0 10px 24px rgba(10,25,47,.35);opacity:0;pointer-events:none;transition:opacity .25s ease}
+        .totop.show{opacity:1;pointer-events:auto}
+        .totop:hover{background:#334155}
     </style>
 
     <script type="application/ld+json">
@@ -90,22 +130,52 @@
       "url": "https://cheongbyeon.co.kr/success-criminal.html"
     }
     </script>
+<!-- LD-CASES:BEGIN -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question", "name": "가족이 갑자기 체포되었습니다. 무엇부터 해야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "즉시 형사 변호사에게 연락하시기 바랍니다. 체포 후 48시간 내 구속영장 실질심사가 열리며, 이 단계에서 변호인의 조력 여부가 구속·불구속을 가릅니다. 청변은 24시간 형사 상담이 가능합니다."}},
-        {"@type": "Question", "name": "영장실질심사에 변호사가 꼭 동석해야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "필수는 아니지만 변호인 동석 여부가 구속·불구속을 결정짓는 핵심입니다. 변호인은 도주·증거인멸 우려 부정, 주거 안정성·가족관계 등을 종합 변론하여 영장 기각을 끌어냅니다."}},
-        {"@type": "Question", "name": "불송치·불기소·기소유예의 차이가 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "불송치는 경찰 단계에서 사건이 종결되는 것, 불기소는 검찰에서 기소를 하지 않는 것, 기소유예는 죄는 인정되지만 검찰이 기소를 보류하는 처분입니다. 셋 다 전과가 남지 않으며 재판도 받지 않습니다."}},
-        {"@type": "Question", "name": "음주운전 처벌은 얼마나 무거운가요?", "acceptedAnswer": {"@type": "Answer", "text": "음주운전은 혈중알코올농도 0.03% 이상에서 처벌되며, 인명피해 동반(위험운전치상) 시 실형 가능성이 큽니다. 청변은 음주운전 치상·측정거부 사건에서 실형 위기를 집행유예로 방어한 사례를 보유하고 있습니다."}},
-        {"@type": "Question", "name": "폭행·강제추행 사건에서 합의가 왜 중요한가요?", "acceptedAnswer": {"@type": "Answer", "text": "폭행죄는 반의사불벌죄로 피해자와의 합의 시 공소권 없음으로 종결되며, 강제추행 등은 합의·공탁이 양형에 결정적 영향을 미칩니다. 합의서 작성 시 법률 검토가 필수입니다."}},
-        {"@type": "Question", "name": "억울하게 강제추행으로 고소당했습니다. 어떻게 대응하나요?", "acceptedAnswer": {"@type": "Answer", "text": "고소 사실관계를 면밀히 분석해 고소인 주장의 모순·허위 가능성을 입증해야 합니다. 청변은 억울한 강제추행 사안에서 경찰 불송치, 검찰 불기소 처분을 받아낸 다수 승소사례를 보유하고 있습니다."}},
-        {"@type": "Question", "name": "1심 판결이 너무 무거워요. 항소심에서 뒤집을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "가능합니다. 1심 판결에 불복하면 판결 선고 후 7일 이내에 항소해야 합니다. 청변은 6억대 업무상배임 1심 실형을 항소심 집행유예로 뒤집은 사례를 비롯해 항소심 승소 경력이 다수입니다."}},
-        {"@type": "Question", "name": "형사 사건은 언제 변호사에게 상담받아야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "가능한 한 빨리입니다. 경찰 조사 출석 전, 체포 직후, 고소 통보 받은 직후가 모두 골든타임입니다. 청변은 24시간 형사 상담이 가능합니다."}}
-      ]
+      "@type": "CollectionPage",
+      "name": "형사 성공사례 - 법률사무소 청변",
+      "url": "https://cheongbyeon.co.kr/success-criminal.html",
+      "description": "법률사무소 청변이 수행한 이혼·가사 사건의 실제 수행 기록",
+      "mainEntity": {
+        "@type": "ItemList",
+        "numberOfItems": 29,
+        "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "아동복지법위반(아동학대) 혐의없음 불송치", "url": "https://cheongbyeon.co.kr/cases/criminal-01.html"},
+        {"@type": "ListItem", "position": 2, "name": "X(트위터) 게시글 모욕죄 고소 — 혐의없음 불송치", "url": "https://cheongbyeon.co.kr/cases/criminal-02.html"},
+        {"@type": "ListItem", "position": 3, "name": "직장 내 명예훼손·모욕·협박 고소 전부 불송치", "url": "https://cheongbyeon.co.kr/cases/criminal-03.html"},
+        {"@type": "ListItem", "position": 4, "name": "해외 도박사이트 고액 이용 — 기소유예 처분", "url": "https://cheongbyeon.co.kr/cases/criminal-04.html"},
+        {"@type": "ListItem", "position": 5, "name": "성인 콘텐츠 무단 유포자 고소 — 검찰 송치", "url": "https://cheongbyeon.co.kr/cases/criminal-05.html"},
+        {"@type": "ListItem", "position": 6, "name": "피해자 합의 거부 사기 사건 — 형사공탁으로 집행유예", "url": "https://cheongbyeon.co.kr/cases/criminal-06.html"},
+        {"@type": "ListItem", "position": 7, "name": "중고차 매매 사기 고소 — 혐의없음 불송치", "url": "https://cheongbyeon.co.kr/cases/criminal-07.html"},
+        {"@type": "ListItem", "position": 8, "name": "권리금 사기 고소 대리 — 사기죄 검찰 송치", "url": "https://cheongbyeon.co.kr/cases/criminal-08.html"},
+        {"@type": "ListItem", "position": 9, "name": "약식명령 불복 정식재판 — 벌금 감액·취업제한 면제", "url": "https://cheongbyeon.co.kr/cases/criminal-09.html"},
+        {"@type": "ListItem", "position": 10, "name": "인천공항 세관 압수 현금 — 가환부로 신속 반환", "url": "https://cheongbyeon.co.kr/cases/criminal-10.html"},
+        {"@type": "ListItem", "position": 11, "name": "영장실질심사 — 구속영장 기각", "url": "https://cheongbyeon.co.kr/cases/criminal-11.html"},
+        {"@type": "ListItem", "position": 12, "name": "음주 재범 0.2% 대인사고 — 위험운전치상 불기소·집행유예", "url": "https://cheongbyeon.co.kr/cases/criminal-12.html"},
+        {"@type": "ListItem", "position": 13, "name": "헤어진 연인 스토킹 고소 — 송치 성공", "url": "https://cheongbyeon.co.kr/cases/criminal-13.html"},
+        {"@type": "ListItem", "position": 14, "name": "억울한 강제추행 혐의 불기소 처분", "url": "https://cheongbyeon.co.kr/cases/criminal-14.html"},
+        {"@type": "ListItem", "position": 15, "name": "6억대 업무상배임 항소심 집유 선고", "url": "https://cheongbyeon.co.kr/cases/criminal-15.html"},
+        {"@type": "ListItem", "position": 16, "name": "강제추행 및 협박 혐의 경찰 단계 종결", "url": "https://cheongbyeon.co.kr/cases/criminal-16.html"},
+        {"@type": "ListItem", "position": 17, "name": "보이스피싱 현금인출책 실형 위기 방어", "url": "https://cheongbyeon.co.kr/cases/criminal-17.html"},
+        {"@type": "ListItem", "position": 18, "name": "준강제추행 초범 성실 반성 기소유예", "url": "https://cheongbyeon.co.kr/cases/criminal-18.html"},
+        {"@type": "ListItem", "position": 19, "name": "미성년자의제강간 혐의 집행유예 선고", "url": "https://cheongbyeon.co.kr/cases/criminal-19.html"},
+        {"@type": "ListItem", "position": 20, "name": "음주운전 치상 및 측정거부 실형 방어", "url": "https://cheongbyeon.co.kr/cases/criminal-20.html"},
+        {"@type": "ListItem", "position": 21, "name": "아동복지시설 종사자 아동학대 기소유예", "url": "https://cheongbyeon.co.kr/cases/criminal-21.html"},
+        {"@type": "ListItem", "position": 22, "name": "단순 절도 범행 성실 반성 및 기소유예", "url": "https://cheongbyeon.co.kr/cases/criminal-22.html"},
+        {"@type": "ListItem", "position": 23, "name": "공연음란 사건 기소유예 처분 도출", "url": "https://cheongbyeon.co.kr/cases/criminal-23.html"},
+        {"@type": "ListItem", "position": 24, "name": "6,000만원대 사기 사건 고소 대리 성공", "url": "https://cheongbyeon.co.kr/cases/criminal-24.html"},
+        {"@type": "ListItem", "position": 25, "name": "음주운전 및 특수재물손괴 병합 집유", "url": "https://cheongbyeon.co.kr/cases/criminal-25.html"},
+        {"@type": "ListItem", "position": 26, "name": "82회 스토킹 및 괴롭힘 혐의 송치", "url": "https://cheongbyeon.co.kr/cases/criminal-26.html"},
+        {"@type": "ListItem", "position": 27, "name": "통신매체이용음란 및 성착취물 방어", "url": "https://cheongbyeon.co.kr/cases/criminal-27.html"},
+        {"@type": "ListItem", "position": 28, "name": "강제추행 혐의 공탁 및 선처 유도 성공", "url": "https://cheongbyeon.co.kr/cases/criminal-28.html"},
+        {"@type": "ListItem", "position": 29, "name": "청소년보호법 위반 혐의 각하 종결", "url": "https://cheongbyeon.co.kr/cases/criminal-29.html"}
+        ]
+      }
     }
     </script>
+<!-- LD-CASES:END -->
 <!-- 네이버 검색광고 전환추적 공통 스크립트 -->
 <script type="text/javascript" src="//wcs.naver.net/wcslog.js"></script>
 <script type="text/javascript">
@@ -164,24 +234,13 @@ function cb_naverLead(label) {
     </div>
 </nav>
 
-<section class="bg-navy pt-48 pb-24 text-center relative overflow-hidden">
-    <div class="container mx-auto px-6 relative z-10">
-        <div class="inline-block py-1 px-4 bg-slate-500/20 border border-slate-400/30 rounded-full text-slate-300 text-xs md:text-sm font-bold mb-6 tracking-widest uppercase">
-            Criminal Cases
-        </div>
+<section class="bg-navy pt-36 pb-9 md:pt-40 md:pb-10 px-6">
+    <div class="relative max-w-6xl mx-auto">
         <h1 class="sr-only">인천 형사 변호사 성공사례 - 불송치, 무혐의, 기소유예, 집행유예, 항소심 파기 - 법률사무소 청변</h1>
-        <h2 class="text-4xl md:text-6xl font-black text-white mb-10 tracking-tight break-keep leading-tight">
-            결과로 증명하는 <span class="text-blue-400">청변의 실력</span>
-        </h2>
-        <div class="text-gray-300 text-lg md:text-xl font-light max-w-3xl mx-auto break-keep leading-relaxed space-y-2 mb-10">
-            <p>불송치·무혐의·기소유예·집행유예·항소심 파기까지</p>
-            <p>의뢰인의 일상을 지킨 <span class="text-white font-medium">형사 분야</span> 실제 승소 판결문입니다.</p>
-            <p class="text-blue-400 font-bold text-xl md:text-2xl mt-4 tracking-tighter">24시간 형사 상담 가능</p>
-        </div>
-        <div class="w-12 h-1 bg-blue-500 mx-auto mb-8"></div>
-        <p class="text-white font-medium text-xl md:text-2xl italic tracking-tight">
-            "법률서비스의 품질은 <span class="text-blue-400">'정성'</span>에서 비롯됩니다."
-        </p>
+        <p class="text-blue-400 font-semibold text-sm md:text-base tracking-wide break-keep">결과로 증명하는 청변의 실력</p>
+        <p class="text-[1.7rem] md:text-[2.2rem] font-extrabold leading-[1.25] break-keep text-white mt-1">형사 성공사례</p>
+        <p class="text-sm md:text-base text-gray-300 leading-relaxed mt-3 break-keep">법률사무소 청변이 수행한 형사 사건의 실제 기록입니다.</p>
+        <div class="h-1 w-20 bg-blue-500 mt-5"></div>
     </div>
 </section>
 
@@ -198,646 +257,439 @@ function cb_naverLead(label) {
     </div>
 </nav>
 
-<section class="py-24 bg-white overflow-hidden">
+<!-- ═══ 사건 유형 필터 ═══ -->
+<div class="fbar">
+    <div class="fbar-in container mx-auto justify-start md:justify-center">
+<!-- FILTERS:BEGIN -->
+      <button class="fbtn active" type="button" data-f="all">전체</button>
+      <button class="fbtn" type="button" data-f="invest">수사 단계 · 불송치/불기소</button>
+      <button class="fbtn" type="button" data-f="leniency">기소유예</button>
+      <button class="fbtn" type="button" data-f="trial">재판 · 집행유예/감형</button>
+      <button class="fbtn" type="button" data-f="victim">형사 고소 대리</button>
+      <button class="fbtn" type="button" data-f="sex">성범죄 대응</button>
+      <button class="fbtn" type="button" data-f="traffic">음주 · 교통</button>
+<!-- FILTERS:END -->
+    </div>
+</div>
+
+<!-- ═══ 전체 성공사례 ═══ -->
+<section class="py-12 md:py-14 bg-gray-50">
+    <div class="container mx-auto px-6 max-w-6xl" id="caselist">
+<!-- SUCCESS-CASES:BEGIN -->
+        <div class="cgrid">
+        <a class="scard" href="/cases/criminal-01.html" data-cats="invest" id="case-01">
+            <span class="cimg">
+                <img src="64.jpg" alt="아동복지법위반(아동학대) 혐의없음 불송치 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">불송치</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 01</span>
+                <h2>아동복지법위반(아동학대) 혐의없음 불송치</h2>
+                <span class="tp">아동학대 · 불송치</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-02.html" data-cats="invest" id="case-02">
+            <span class="cimg">
+                <img src="65.jpg" alt="X(트위터) 게시글 모욕죄 고소 — 혐의없음 불송치 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">불송치</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 02</span>
+                <h2>X(트위터) 게시글 모욕죄 고소 — 혐의없음 불송치</h2>
+                <span class="tp">모욕죄 · 불송치</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-03.html" data-cats="invest" id="case-03">
+            <span class="cimg">
+                <img src="66.jpg" alt="직장 내 명예훼손·모욕·협박 고소 전부 불송치 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">불송치</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 03</span>
+                <h2>직장 내 명예훼손·모욕·협박 고소 전부 불송치</h2>
+                <span class="tp">명예훼손·모욕·협박 · 불송치</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-04.html" data-cats="leniency" id="case-04">
+            <span class="cimg">
+                <img src="67.jpg" alt="해외 도박사이트 고액 이용 — 기소유예 처분 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">기소유예</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 04</span>
+                <h2>해외 도박사이트 고액 이용 — 기소유예 처분</h2>
+                <span class="tp">도박 · 기소유예</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-05.html" data-cats="victim" id="case-05">
+            <span class="cimg">
+                <img src="68.jpg" alt="성인 콘텐츠 무단 유포자 고소 — 검찰 송치 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">송치</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 05</span>
+                <h2>성인 콘텐츠 무단 유포자 고소 — 검찰 송치</h2>
+                <span class="tp">고소 대리 · 송치</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-06.html" data-cats="trial" id="case-06">
+            <span class="cimg">
+                <img src="69.jpg" alt="피해자 합의 거부 사기 사건 — 형사공탁으로 집행유예 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">집행유예</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 06</span>
+                <h2>피해자 합의 거부 사기 사건 — 형사공탁으로 집행유예</h2>
+                <span class="tp">사기 · 집행유예</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-07.html" data-cats="invest" id="case-07">
+            <span class="cimg">
+                <img src="70.jpg" alt="중고차 매매 사기 고소 — 혐의없음 불송치 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">불송치</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 07</span>
+                <h2>중고차 매매 사기 고소 — 혐의없음 불송치</h2>
+                <span class="tp">사기 · 불송치</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-08.html" data-cats="victim" id="case-08">
+            <span class="cimg">
+                <img src="71.jpg" alt="권리금 사기 고소 대리 — 사기죄 검찰 송치 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">송치</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 08</span>
+                <h2>권리금 사기 고소 대리 — 사기죄 검찰 송치</h2>
+                <span class="tp">사기 고소 대리 · 송치</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-09.html" data-cats="trial" id="case-09">
+            <span class="cimg">
+                <img src="72.jpg" alt="약식명령 불복 정식재판 — 벌금 감액·취업제한 면제 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">벌금 감액</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 09</span>
+                <h2>약식명령 불복 정식재판 — 벌금 감액·취업제한 면제</h2>
+                <span class="tp">정식재판 · 벌금 감액</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-10.html" data-cats="invest" id="case-10">
+            <span class="cimg">
+                <img src="73.jpg" alt="인천공항 세관 압수 현금 — 가환부로 신속 반환 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">가환부</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 10</span>
+                <h2>인천공항 세관 압수 현금 — 가환부로 신속 반환</h2>
+                <span class="tp">압수물 가환부</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-11.html" data-cats="invest" id="case-11">
+            <span class="cimg">
+                <img src="74.jpg" alt="영장실질심사 — 구속영장 기각 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">영장 기각</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 11</span>
+                <h2>영장실질심사 — 구속영장 기각</h2>
+                <span class="tp">구속영장 기각</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-12.html" data-cats="trial traffic" id="case-12">
+            <span class="cimg">
+                <img src="75.jpg" alt="음주 재범 0.2% 대인사고 — 위험운전치상 불기소·집행유예 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">불기소·집유</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 12</span>
+                <h2>음주 재범 0.2% 대인사고 — 위험운전치상 불기소·집행유예</h2>
+                <span class="tp">위험운전치상 · 불기소/집유</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-13.html" data-cats="victim" id="case-13">
+            <span class="cimg">
+                <img src="76.jpg" alt="헤어진 연인 스토킹 고소 — 송치 성공 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">송치</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 13</span>
+                <h2>헤어진 연인 스토킹 고소 — 송치 성공</h2>
+                <span class="tp">스토킹 고소 대리 · 송치</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-14.html" data-cats="invest sex" id="case-14">
+            <span class="cimg">
+                <img src="58.jpg" alt="억울한 강제추행 혐의 불기소 처분 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">불기소</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 14</span>
+                <h2>억울한 강제추행 혐의 불기소 처분</h2>
+                <span class="tp">강제추행 · 불기소</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-15.html" data-cats="trial" id="case-15">
+            <span class="cimg">
+                <img src="19.jpg" alt="6억대 업무상배임 항소심 집유 선고 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">원심 파기</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 15</span>
+                <h2>6억대 업무상배임 항소심 집유 선고</h2>
+                <span class="tp">업무상배임 · 항소심 집유</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-16.html" data-cats="invest sex" id="case-16">
+            <span class="cimg">
+                <img src="20.jpg" alt="강제추행 및 협박 혐의 경찰 단계 종결 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">불송치</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 16</span>
+                <h2>강제추행 및 협박 혐의 경찰 단계 종결</h2>
+                <span class="tp">강제추행·협박 · 불송치</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-17.html" data-cats="trial" id="case-17">
+            <span class="cimg">
+                <img src="21.jpg" alt="보이스피싱 현금인출책 실형 위기 방어 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">집행유예</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 17</span>
+                <h2>보이스피싱 현금인출책 실형 위기 방어</h2>
+                <span class="tp">보이스피싱 · 집행유예</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-18.html" data-cats="leniency sex" id="case-18">
+            <span class="cimg">
+                <img src="22.jpg" alt="준강제추행 초범 성실 반성 기소유예 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">기소유예</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 18</span>
+                <h2>준강제추행 초범 성실 반성 기소유예</h2>
+                <span class="tp">준강제추행 · 기소유예</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-19.html" data-cats="trial sex" id="case-19">
+            <span class="cimg">
+                <img src="23.jpg" alt="미성년자의제강간 혐의 집행유예 선고 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">집행유예</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 19</span>
+                <h2>미성년자의제강간 혐의 집행유예 선고</h2>
+                <span class="tp">미성년자의제강간 · 집행유예</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-20.html" data-cats="trial traffic" id="case-20">
+            <span class="cimg">
+                <img src="24.jpg" alt="음주운전 치상 및 측정거부 실형 방어 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">집행유예</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 20</span>
+                <h2>음주운전 치상 및 측정거부 실형 방어</h2>
+                <span class="tp">음주 측정거부 · 실형 방어</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-21.html" data-cats="leniency" id="case-21">
+            <span class="cimg">
+                <img src="25.jpg" alt="아동복지시설 종사자 아동학대 기소유예 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">기소유예</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 21</span>
+                <h2>아동복지시설 종사자 아동학대 기소유예</h2>
+                <span class="tp">아동학대 · 기소유예</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-22.html" data-cats="leniency" id="case-22">
+            <span class="cimg">
+                <img src="26.jpg" alt="단순 절도 범행 성실 반성 및 기소유예 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">기소유예</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 22</span>
+                <h2>단순 절도 범행 성실 반성 및 기소유예</h2>
+                <span class="tp">절도 · 기소유예</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-23.html" data-cats="leniency sex" id="case-23">
+            <span class="cimg">
+                <img src="27.jpg" alt="공연음란 사건 기소유예 처분 도출 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">기소유예</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 23</span>
+                <h2>공연음란 사건 기소유예 처분 도출</h2>
+                <span class="tp">공연음란 · 기소유예</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-24.html" data-cats="victim" id="case-24">
+            <span class="cimg">
+                <img src="28.jpg" alt="6,000만원대 사기 사건 고소 대리 성공 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">송치 결정</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 24</span>
+                <h2>6,000만원대 사기 사건 고소 대리 성공</h2>
+                <span class="tp">사기 고소 대리 · 송치</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-25.html" data-cats="trial traffic" id="case-25">
+            <span class="cimg">
+                <img src="29.jpg" alt="음주운전 및 특수재물손괴 병합 집유 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">집행유예</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 25</span>
+                <h2>음주운전 및 특수재물손괴 병합 집유</h2>
+                <span class="tp">음주·재물손괴 · 집행유예</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-26.html" data-cats="victim" id="case-26">
+            <span class="cimg">
+                <img src="30.jpg" alt="82회 스토킹 및 괴롭힘 혐의 송치 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">송치 결정</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 26</span>
+                <h2>82회 스토킹 및 괴롭힘 혐의 송치</h2>
+                <span class="tp">스토킹 고소 대리 · 송치</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-27.html" data-cats="trial sex" id="case-27">
+            <span class="cimg">
+                <img src="31.jpg" alt="통신매체이용음란 및 성착취물 방어 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">집행유예</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 27</span>
+                <h2>통신매체이용음란 및 성착취물 방어</h2>
+                <span class="tp">통신매체이용음란 · 집행유예</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-28.html" data-cats="trial sex" id="case-28">
+            <span class="cimg">
+                <img src="32.jpg" alt="강제추행 혐의 공탁 및 선처 유도 성공 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">집행유예</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 28</span>
+                <h2>강제추행 혐의 공탁 및 선처 유도 성공</h2>
+                <span class="tp">강제추행 · 집행유예</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/criminal-29.html" data-cats="invest" id="case-29">
+            <span class="cimg">
+                <img src="33.jpg" alt="청소년보호법 위반 혐의 각하 종결 관련 사건 결과 자료" loading="lazy">
+                <span class="bdg">불송치</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case 29</span>
+                <h2>청소년보호법 위반 혐의 각하 종결</h2>
+                <span class="tp">청소년보호법 · 각하</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        </div>
+<!-- SUCCESS-CASES:END -->
+        <nav class="pgnav" aria-label="성공사례 페이지 이동">
+            <a id="pg-prev" class="pgbtn" href="?page=1" aria-disabled="true" aria-label="이전 페이지"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a id="pg-next" class="pgbtn" href="?page=2" aria-label="다음 페이지"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </nav>
+        <p class="text-xs text-slate-400 mt-10 text-center break-keep">※ 위 사례는 개별 사건의 결과이며, 다른 사건에서 동일한 결과를 보장하지 않습니다.</p>
+    </div>
+</section>
+
+<!-- ═══ 관련 업무분야 · 전담센터 안내 ═══ -->
+<section class="py-16 bg-white border-t border-slate-100">
+    <div class="container mx-auto px-6 max-w-4xl text-center">
+        <h2 class="text-2xl md:text-3xl font-black text-slate-900 mb-4 break-keep">형사 사건으로 고민하고 계신가요?</h2>
+        <p class="text-slate-500 break-keep mb-8">청변의 형사 업무 범위와 실제 수행 기록은 아래에서 확인하실 수 있습니다.</p>
+        <div class="flex flex-wrap justify-center gap-4">
+            <a href="criminal.html" class="inline-block px-7 py-3.5 rounded-full bg-slate-900 text-white font-bold text-sm md:text-base hover:bg-slate-700 transition">형사 업무분야 보기</a>
+            <a href="https://blog.naver.com/cheong_byeon" target="_blank" rel="noopener" class="inline-block px-7 py-3.5 rounded-full border-2 border-slate-900 text-slate-900 font-bold text-sm md:text-base hover:bg-slate-100 transition">청변 블로그 바로가기</a>
+        </div>
+    </div>
+</section>
+
+<!-- ═══ 상담 안내 ═══ -->
+<section class="bg-navy py-16 text-center">
     <div class="container mx-auto px-6">
-        <div class="flex flex-wrap justify-between items-center mb-12 gap-y-4">
-            <div class="flex items-center gap-4">
-                <span class="w-2 h-10 rounded-full bg-slate-700"></span>
-                <h2 class="text-3xl md:text-4xl font-black text-slate-900 tracking-tight">형사 사건</h2>
-            </div>
-            <div class="hidden md:flex gap-3">
-                <button id="prev-btn-theme" class="prev-btn w-12 h-12 border border-slate-200 rounded-full flex items-center justify-center text-slate-400 hover:text-white transition-all shadow-sm"><i class="fas fa-arrow-left text-sm"></i></button>
-                <button id="next-btn-theme" class="next-btn w-12 h-12 border border-slate-200 rounded-full flex items-center justify-center text-slate-400 hover:text-white transition-all shadow-sm"><i class="fas fa-arrow-right text-sm"></i></button>
-            </div>
-        </div>
-
-        <div class="swiper case-swiper swiper-container">
-            <div class="swiper-wrapper" id="swiper-wrapper">
-            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224494983347" target="_blank" rel="noopener" class="block h-full">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="64.jpg" alt="형사사건 불송치 판결문: 아동복지법위반(아동학대) 혐의없음 불송치" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=64.jpg'">
-                        <div class="result-badge theme-criminal">불송치</div>
-                        <div class="jover" aria-hidden="true"><p>훈육 과정이 아동학대로 신고된 사안에서 행위 경위와 정서적 학대 고의 부재를 소명하여 경찰 단계 혐의없음 종결</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #64</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">아동복지법위반(아동학대) 혐의없음 불송치</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">훈육 과정이 아동학대로 신고된 사안에서 행위 경위와 정서적 학대 고의 부재를 소명하여 경찰 단계 혐의없음 종결</p>
-                    </div>
-                </article>
-            </a></div>
-            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224494967186" target="_blank" rel="noopener" class="block h-full">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="65.jpg" alt="형사사건 불송치 판결문: X(트위터) 게시글 모욕죄 고소 — 혐의없음 불송치" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=65.jpg'">
-                        <div class="result-badge theme-criminal">불송치</div>
-                        <div class="jover" aria-hidden="true"><p>SNS 악플 모욕죄 고소 사건에서 특정성과 모욕성 결여를 법리적으로 다투어 경찰 단계 혐의없음 종결</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #65</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">X(트위터) 게시글 모욕죄 고소 — 혐의없음 불송치</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">SNS 악플 모욕죄 고소 사건에서 특정성과 모욕성 결여를 법리적으로 다투어 경찰 단계 혐의없음 종결</p>
-                    </div>
-                </article>
-            </a></div>
-            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224490412751" target="_blank" rel="noopener" class="block h-full">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="66.jpg" alt="형사사건 불송치 판결문: 직장 내 명예훼손·모욕·협박 고소 전부 불송치" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=66.jpg'">
-                        <div class="result-badge theme-criminal">불송치</div>
-                        <div class="jover" aria-hidden="true"><p>사내 갈등에서 비롯된 3개 혐의 고소 건을 진술 모순과 법리 공백을 짚어 전부 혐의없음으로 방어</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #66</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">직장 내 명예훼손·모욕·협박 고소 전부 불송치</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">사내 갈등에서 비롯된 3개 혐의 고소 건을 진술 모순과 법리 공백을 짚어 전부 혐의없음으로 방어</p>
-                    </div>
-                </article>
-            </a></div>
-            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224476742960" target="_blank" rel="noopener" class="block h-full">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="67.jpg" alt="형사사건 기소유예 판결문: 해외 도박사이트 고액 이용 — 기소유예 처분" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=67.jpg'">
-                        <div class="result-badge theme-criminal">기소유예</div>
-                        <div class="jover" aria-hidden="true"><p>고액 도박 혐의에서 재범 방지 노력과 생활 정비를 소명하여 재판 없이 기소유예로 종결</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #67</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">해외 도박사이트 고액 이용 — 기소유예 처분</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">고액 도박 혐의에서 재범 방지 노력과 생활 정비를 소명하여 재판 없이 기소유예로 종결</p>
-                    </div>
-                </article>
-            </a></div>
-            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224440846904" target="_blank" rel="noopener" class="block h-full">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="68.jpg" alt="형사사건 송치 판결문: 성인 콘텐츠 무단 유포자 고소 — 검찰 송치" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=68.jpg'">
-                        <div class="result-badge theme-criminal">송치</div>
-                        <div class="jover" aria-hidden="true"><p>크리에이터 측을 대리해 성폭력처벌법·저작권법 위반으로 고소, 유포자 특정과 증거 정리로 송치 이끌어냄</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #68</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">성인 콘텐츠 무단 유포자 고소 — 검찰 송치</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">크리에이터 측을 대리해 성폭력처벌법·저작권법 위반으로 고소, 유포자 특정과 증거 정리로 송치 이끌어냄</p>
-                    </div>
-                </article>
-            </a></div>
-            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224391047967" target="_blank" rel="noopener" class="block h-full">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="69.jpg" alt="형사사건 집행유예 판결문: 피해자 합의 거부 사기 사건 — 형사공탁으로 집행유예" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=69.jpg'">
-                        <div class="result-badge theme-criminal">집행유예</div>
-                        <div class="jover" aria-hidden="true"><p>합의가 불가능한 상황에서 형사공탁과 양형자료로 피해 회복 의사를 소명, 실형 위기에서 집행유예 선고</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #69</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">피해자 합의 거부 사기 사건 — 형사공탁으로 집행유예</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">합의가 불가능한 상황에서 형사공탁과 양형자료로 피해 회복 의사를 소명, 실형 위기에서 집행유예 선고</p>
-                    </div>
-                </article>
-            </a></div>
-            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224376552569" target="_blank" rel="noopener" class="block h-full">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="70.jpg" alt="형사사건 불송치 판결문: 중고차 매매 사기 고소 — 혐의없음 불송치" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=70.jpg'">
-                        <div class="result-badge theme-criminal">불송치</div>
-                        <div class="jover" aria-hidden="true"><p>차량 하자 분쟁이 사기 고소로 비화된 사안에서 기망 고의 부재를 입증하여 경찰 단계 종결</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #70</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">중고차 매매 사기 고소 — 혐의없음 불송치</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">차량 하자 분쟁이 사기 고소로 비화된 사안에서 기망 고의 부재를 입증하여 경찰 단계 종결</p>
-                    </div>
-                </article>
-            </a></div>
-            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224324811003" target="_blank" rel="noopener" class="block h-full">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="71.jpg" alt="형사사건 송치 판결문: 권리금 사기 고소 대리 — 사기죄 검찰 송치" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=71.jpg'">
-                        <div class="result-badge theme-criminal">송치</div>
-                        <div class="jover" aria-hidden="true"><p>단순 채무불이행 주장에 맞서 처음부터 변제 의사·능력이 없었음을 입증, 사기죄 송치 이끌어냄</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #71</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">권리금 사기 고소 대리 — 사기죄 검찰 송치</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">단순 채무불이행 주장에 맞서 처음부터 변제 의사·능력이 없었음을 입증, 사기죄 송치 이끌어냄</p>
-                    </div>
-                </article>
-            </a></div>
-            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224318988084" target="_blank" rel="noopener" class="block h-full">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="72.jpg" alt="형사사건 벌금 감액 판결문: 약식명령 불복 정식재판 — 벌금 감액·취업제한 면제" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=72.jpg'">
-                        <div class="result-badge theme-criminal">벌금 감액</div>
-                        <div class="jover" aria-hidden="true"><p>약식명령에 정식재판을 청구하여 벌금 감액과 취업제한명령 면제까지 이끌어낸 사례</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #72</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">약식명령 불복 정식재판 — 벌금 감액·취업제한 면제</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">약식명령에 정식재판을 청구하여 벌금 감액과 취업제한명령 면제까지 이끌어낸 사례</p>
-                    </div>
-                </article>
-            </a></div>
-            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224309780244" target="_blank" rel="noopener" class="block h-full">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="73.jpg" alt="형사사건 가환부 판결문: 인천공항 세관 압수 현금 — 가환부로 신속 반환" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=73.jpg'">
-                        <div class="result-badge theme-criminal">가환부</div>
-                        <div class="jover" aria-hidden="true"><p>외국환거래법위반으로 압수된 현금에 대해 가환부 청구로 수사 종결 전 신속 반환</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #73</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">인천공항 세관 압수 현금 — 가환부로 신속 반환</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">외국환거래법위반으로 압수된 현금에 대해 가환부 청구로 수사 종결 전 신속 반환</p>
-                    </div>
-                </article>
-            </a></div>
-            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224257745338" target="_blank" rel="noopener" class="block h-full">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="74.jpg" alt="형사사건 영장 기각 판결문: 영장실질심사 — 구속영장 기각" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=74.jpg'">
-                        <div class="result-badge theme-criminal">영장 기각</div>
-                        <div class="jover" aria-hidden="true"><p>갑작스러운 체포 후 영장실질심사에서 주거 안정성과 증거인멸 우려 부재를 소명하여 구속영장 기각</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #74</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">영장실질심사 — 구속영장 기각</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">갑작스러운 체포 후 영장실질심사에서 주거 안정성과 증거인멸 우려 부재를 소명하여 구속영장 기각</p>
-                    </div>
-                </article>
-            </a></div>
-            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224250596275" target="_blank" rel="noopener" class="block h-full">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="75.jpg" alt="형사사건 불기소·집유 판결문: 음주 재범 0.2% 대인사고 — 위험운전치상 불기소·집행유예" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=75.jpg'">
-                        <div class="result-badge theme-criminal">불기소·집유</div>
-                        <div class="jover" aria-hidden="true"><p>특가법 위험운전치상 적용을 법리 방어로 막아 불기소 처분, 음주운전은 집행유예로 방어</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #75</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">음주 재범 0.2% 대인사고 — 위험운전치상 불기소·집행유예</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">특가법 위험운전치상 적용을 법리 방어로 막아 불기소 처분, 음주운전은 집행유예로 방어</p>
-                    </div>
-                </article>
-            </a></div>
-            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224200245753" target="_blank" rel="noopener" class="block h-full">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="76.jpg" alt="형사사건 송치 판결문: 헤어진 연인 스토킹 고소 — 송치 성공" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=76.jpg'">
-                        <div class="result-badge theme-criminal">송치</div>
-                        <div class="jover" aria-hidden="true"><p>반복된 연락과 접근을 스토킹처벌법 위반으로 구성하여 송치 이끌어낸 피해자 대리 사례</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #76</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">헤어진 연인 스토킹 고소 — 송치 성공</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">반복된 연락과 접근을 스토킹처벌법 위반으로 구성하여 송치 이끌어낸 피해자 대리 사례</p>
-                    </div>
-                </article>
-            </a></div>
-            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224183624350" target="_blank" rel="noopener" class="block h-full">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="58.jpg" alt="형사사건 불기소 판결문: 억울한 강제추행 혐의 불기소 처분" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=58.jpg'">
-                        <div class="result-badge theme-criminal">불기소</div>
-                        <div class="jover" aria-hidden="true"><p>고소인 주장의 허구성을 밝혀 검찰 단계에서 혐의없음 불기소 도출</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #58</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">억울한 강제추행 혐의 불기소 처분</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">고소인 주장의 허구성을 밝혀 검찰 단계에서 혐의없음 불기소 도출</p>
-                    </div>
-                </article>
-            </a></div>
-            <div class="swiper-slide h-auto">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="19.jpg" alt="형사사건 원심 파기 판결문: 6억대 업무상배임 항소심 집유 선고" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=19.jpg'">
-                        <div class="result-badge theme-criminal">원심 파기</div>
-                        <div class="jover" aria-hidden="true"><p>1심 실형을 파기하고 피해 회사와 합의 유도하여 집유 확보</p></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #19</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">6억대 업무상배임 항소심 집유 선고</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">1심 실형을 파기하고 피해 회사와 합의 유도하여 집유 확보</p>
-                    </div>
-                </article>
-            </div>
-            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224153056576" target="_blank" rel="noopener" class="block h-full">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="20.jpg" alt="형사사건 불송치 판결문: 강제추행 및 협박 혐의 경찰 단계 종결" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=20.jpg'">
-                        <div class="result-badge theme-criminal">불송치</div>
-                        <div class="jover" aria-hidden="true"><p>고소인 주장의 허구성을 밝혀 혐의없음(불송치) 도출</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #20</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">강제추행 및 협박 혐의 경찰 단계 종결</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">고소인 주장의 허구성을 밝혀 혐의없음(불송치) 도출</p>
-                    </div>
-                </article>
-            </a></div>
-            <div class="swiper-slide h-auto">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="21.jpg" alt="형사사건 집행유예 판결문: 보이스피싱 현금인출책 실형 위기 방어" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=21.jpg'">
-                        <div class="result-badge theme-criminal">집행유예</div>
-                        <div class="jover" aria-hidden="true"><p>미필적 고의의 부존재를 소명하여 법정 구속 면제</p></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #21</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">보이스피싱 현금인출책 실형 위기 방어</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">미필적 고의의 부존재를 소명하여 법정 구속 면제</p>
-                    </div>
-                </article>
-            </div>
-            <div class="swiper-slide h-auto">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="22.jpg" alt="형사사건 기소유예 판결문: 준강제추행 초범 성실 반성 기소유예" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=22.jpg'">
-                        <div class="result-badge theme-criminal">기소유예</div>
-                        <div class="jover" aria-hidden="true"><p>피해자와의 합의와 재범 방지 노력을 입증하여 선처</p></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #22</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">준강제추행 초범 성실 반성 기소유예</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">피해자와의 합의와 재범 방지 노력을 입증하여 선처</p>
-                    </div>
-                </article>
-            </div>
-            <div class="swiper-slide h-auto">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="23.jpg" alt="형사사건 집행유예 판결문: 미성년자의제강간 혐의 집행유예 선고" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=23.jpg'">
-                        <div class="result-badge theme-criminal">집행유예</div>
-                        <div class="jover" aria-hidden="true"><p>엄중한 사안에서 양형 사유의 전략적 소명으로 구제</p></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #23</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">미성년자의제강간 혐의 집행유예 선고</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">엄중한 사안에서 양형 사유의 전략적 소명으로 구제</p>
-                    </div>
-                </article>
-            </div>
-            <div class="swiper-slide h-auto">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="24.jpg" alt="형사사건 집행유예 판결문: 음주운전 치상 및 측정거부 실형 방어" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=24.jpg'">
-                        <div class="result-badge theme-criminal">집행유예</div>
-                        <div class="jover" aria-hidden="true"><p>최악의 정상에서도 피해 회복과 합의를 통해 집유 성공</p></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #24</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">음주운전 치상 및 측정거부 실형 방어</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">최악의 정상에서도 피해 회복과 합의를 통해 집유 성공</p>
-                    </div>
-                </article>
-            </div>
-            <div class="swiper-slide h-auto">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="25.jpg" alt="형사사건 기소유예 판결문: 아동복지시설 종사자 아동학대 기소유예" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=25.jpg'">
-                        <div class="result-badge theme-criminal">기소유예</div>
-                        <div class="jover" aria-hidden="true"><p>취업 제한 위기에서 훈육 목적의 우발성 입증</p></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #25</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">아동복지시설 종사자 아동학대 기소유예</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">취업 제한 위기에서 훈육 목적의 우발성 입증</p>
-                    </div>
-                </article>
-            </div>
-            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224172570435" target="_blank" rel="noopener" class="block h-full">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="26.jpg" alt="형사사건 기소유예 판결문: 단순 절도 범행 성실 반성 및 기소유예" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=26.jpg'">
-                        <div class="result-badge theme-criminal">기소유예</div>
-                        <div class="jover" aria-hidden="true"><p>전과를 피하기 위한 신속한 합의 및 선처 호소 성공</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #26</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">단순 절도 범행 성실 반성 및 기소유예</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">전과를 피하기 위한 신속한 합의 및 선처 호소 성공</p>
-                    </div>
-                </article>
-            </a></div>
-            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224177904353" target="_blank" rel="noopener" class="block h-full">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="27.jpg" alt="형사사건 기소유예 판결문: 공연음란 사건 기소유예 처분 도출" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=27.jpg'">
-                        <div class="result-badge theme-criminal">기소유예</div>
-                        <div class="jover" aria-hidden="true"><p>정신적 병증 소명 및 치료 의지 피력으로 종결</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #27</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">공연음란 사건 기소유예 처분 도출</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">정신적 병증 소명 및 치료 의지 피력으로 종결</p>
-                    </div>
-                </article>
-            </a></div>
-            <div class="swiper-slide h-auto">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="28.jpg" alt="형사사건 송치 결정 판결문: 6,000만원대 사기 사건 고소 대리 성공" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=28.jpg'">
-                        <div class="result-badge theme-criminal">송치 결정</div>
-                        <div class="jover" aria-hidden="true"><p>가해자의 변제 의사 없음을 입증하여 기소 의견 송치</p></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #28</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">6,000만원대 사기 사건 고소 대리 성공</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">가해자의 변제 의사 없음을 입증하여 기소 의견 송치</p>
-                    </div>
-                </article>
-            </div>
-            <div class="swiper-slide h-auto">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="29.jpg" alt="형사사건 집행유예 판결문: 음주운전 및 특수재물손괴 병합 집유" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=29.jpg'">
-                        <div class="result-badge theme-criminal">집행유예</div>
-                        <div class="jover" aria-hidden="true"><p>죄질이 불량한 경합 사안에서 실형 위기 극복</p></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #29</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">음주운전 및 특수재물손괴 병합 집유</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">죄질이 불량한 경합 사안에서 실형 위기 극복</p>
-                    </div>
-                </article>
-            </div>
-            <div class="swiper-slide h-auto">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="30.jpg" alt="형사사건 송치 결정 판결문: 82회 스토킹 및 괴롭힘 혐의 송치" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=30.jpg'">
-                        <div class="result-badge theme-criminal">송치 결정</div>
-                        <div class="jover" aria-hidden="true"><p>장기간의 피해 사실 채증을 통한 강력한 법적 대응</p></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #30</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">82회 스토킹 및 괴롭힘 혐의 송치</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">장기간의 피해 사실 채증을 통한 강력한 법적 대응</p>
-                    </div>
-                </article>
-            </div>
-            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224160261188" target="_blank" rel="noopener" class="block h-full">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="31.jpg" alt="형사사건 집행유예 판결문: 통신매체이용음란 및 성착취물 방어" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=31.jpg'">
-                        <div class="result-badge theme-criminal">집행유예</div>
-                        <div class="jover" aria-hidden="true"><p>N번방 이후 강화된 성범죄 처벌 수위에도 집유 선고</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #31</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">통신매체이용음란 및 성착취물 방어</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">N번방 이후 강화된 성범죄 처벌 수위에도 집유 선고</p>
-                    </div>
-                </article>
-            </a></div>
-            <div class="swiper-slide h-auto">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="32.jpg" alt="형사사건 집행유예 판결문: 강제추행 혐의 공탁 및 선처 유도 성공" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=32.jpg'">
-                        <div class="result-badge theme-criminal">집행유예</div>
-                        <div class="jover" aria-hidden="true"><p>피해자 측과 원만하지 못한 상황에서 공탁으로 형량 방어</p></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #32</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">강제추행 혐의 공탁 및 선처 유도 성공</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">피해자 측과 원만하지 못한 상황에서 공탁으로 형량 방어</p>
-                    </div>
-                </article>
-            </div>
-            <div class="swiper-slide h-auto">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="33.jpg" alt="형사사건 불송치 판결문: 청소년보호법 위반 혐의 각하 종결" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=33.jpg'">
-                        <div class="result-badge theme-criminal">불송치</div>
-                        <div class="jover" aria-hidden="true"><p>경찰 단계에서 무리한 고소 내용을 반박하여 종결</p></div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #33</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-slate-700 transition-colors">청소년보호법 위반 혐의 각하 종결</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">경찰 단계에서 무리한 고소 내용을 반박하여 종결</p>
-                    </div>
-                </article>
-            </div>
-            </div>
-            <div class="swiper-scrollbar mt-12"></div>
-            <div class="swiper-pagination md:hidden mt-10"></div>
+        <span class="text-slate-300 font-bold tracking-widest uppercase text-xs block mb-3">Contact</span>
+        <h2 class="text-2xl md:text-3xl font-black text-white mb-4 break-keep">사건마다 사정이 다릅니다. 먼저 이야기를 들려주세요.</h2>
+        <p class="text-gray-400 break-keep mb-8">변호사가 직접 상담하고, 사건의 쟁점과 진행 방향을 안내해 드립니다.</p>
+        <div class="flex flex-wrap justify-center gap-4">
+            <a href="tel:010-9911-2793" onclick="cb_naverLead('success_criminal_phone')" class="inline-block px-8 py-4 bg-slate-600 text-white font-black rounded-full hover:bg-slate-500 transition">전화 상담 010-9911-2793</a>
+            <a href="contact.html" class="inline-block px-8 py-4 border-2 border-white/40 text-white font-bold rounded-full hover:bg-white/10 transition">온라인 상담 신청</a>
         </div>
     </div>
 </section>
 
-<!-- 청변 형사 전문성 -->
-<section class="py-20 bg-slate-50">
-    <div class="container mx-auto px-6 max-w-5xl">
-        <div class="text-center mb-12">
-            <span class="text-slate-700 font-bold tracking-widest uppercase text-sm mb-3 block">CHEONGBYEON CRIMINAL DEFENSE</span>
-            <h2 class="text-3xl md:text-4xl font-black text-slate-900 mb-4 break-keep">
-                왜 인천 서해구·청라·루원시티 의뢰인들이<br class="hidden md:block">
-                <span class="text-slate-700">형사 사건에서 청변을 찾으실까요?</span>
-            </h2>
-            <div class="w-16 h-1 bg-slate-500 mx-auto"></div>
-        </div>
-
-        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div class="bg-white rounded-2xl p-8 shadow-md border-t-4 border-slate-700">
-                <div class="text-slate-700 text-3xl mb-4"><i class="fas fa-clock"></i></div>
-                <h3 class="font-bold text-lg text-slate-900 mb-3 break-keep">24시간 형사 상담</h3>
-                <p class="text-slate-600 text-sm leading-relaxed break-keep">
-                    형사 사건은 <strong>초기 24~48시간</strong>이 결과를 좌우합니다.<br>
-                    가족 체포·긴급 체포 등 한밤중·새벽 상황도 청변은 즉시 응대합니다.<br>
-                    영장실질심사 전 변호인 선임이 가능합니다.
-                </p>
-            </div>
-
-            <div class="bg-white rounded-2xl p-8 shadow-md border-t-4 border-slate-700">
-                <div class="text-slate-700 text-3xl mb-4"><i class="fas fa-scale-balanced"></i></div>
-                <h3 class="font-bold text-lg text-slate-900 mb-3 break-keep">항소심 원심 파기 사례</h3>
-                <p class="text-slate-600 text-sm leading-relaxed break-keep">
-                    <strong>항소심에서 결과를 뒤집고 싶으신가요?</strong><br>
-                    1심 판결에 만족하지 못한 의뢰인도 마지막까지 책임집니다.
-                </p>
-            </div>
-
-            <div class="bg-white rounded-2xl p-8 shadow-md border-t-4 border-slate-700">
-                <div class="text-slate-700 text-3xl mb-4"><i class="fas fa-user-shield"></i></div>
-                <h3 class="font-bold text-lg text-slate-900 mb-3 break-keep">불송치·기소유예 도출 경험</h3>
-                <p class="text-slate-600 text-sm leading-relaxed break-keep">
-                    <strong>강제추행·스토킹·음주운전·절도·공연음란</strong> 등 다양한 형사 사건에서 <strong>경찰 단계 불송치, 검찰 단계 기소유예</strong>를 이끌어낸 다수 승소사례 보유.
-                </p>
-            </div>
-
-            <div class="bg-white rounded-2xl p-8 shadow-md border-t-4 border-slate-700">
-                <div class="text-slate-700 text-3xl mb-4"><i class="fas fa-map-marker-alt"></i></div>
-                <h3 class="font-bold text-lg text-slate-900 mb-3 break-keep">인천 청라·서구·루원시티 밀착</h3>
-                <p class="text-slate-600 text-sm leading-relaxed break-keep">
-                    인천지방법원·인천지검·인천 관할 경찰서 사건 다수 수행 경험. <strong>대법원 국선변호인·인천지방법원 국선변호인</strong>으로 활동 중인 김성찬 대표변호사가 직접 수행합니다.
-                </p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- 형사 사건 처리 절차 -->
-<section class="py-20 bg-white">
-    <div class="container mx-auto px-6 max-w-5xl">
-        <div class="text-center mb-12">
-            <span class="text-slate-700 font-bold tracking-widest uppercase text-sm mb-3 block">PROCESS</span>
-            <h2 class="text-3xl md:text-4xl font-black text-slate-900 mb-4 break-keep">
-                형사 사건 처리 절차
-            </h2>
-            <p class="text-slate-600 max-w-2xl mx-auto break-keep">
-                형사 사건은 <strong class="text-slate-900">단계마다 시간 제한</strong>이 있고, 한 번 놓친 기회는 되돌리기 어렵습니다.
-            </p>
-            <div class="w-16 h-1 bg-slate-500 mx-auto mt-6"></div>
-        </div>
-
-        <div class="space-y-8">
-            <div class="flex gap-6 items-start">
-                <div class="flex-shrink-0 w-12 h-12 md:w-14 md:h-14 bg-slate-700 text-white rounded-full flex items-center justify-center font-black text-lg md:text-xl">1</div>
-                <div class="flex-1">
-                    <h3 class="font-bold text-lg md:text-xl text-slate-900 mb-2 break-keep">사건 발생·신고·체포</h3>
-                    <p class="text-slate-600 leading-relaxed break-keep">고소·고발 접수, 현행범 체포, 긴급체포 등 다양한 형태로 형사 절차가 시작됩니다.<br>
-                    <strong>체포된 경우 즉시 변호사를 선임</strong>해 진술 방향을 정해야 합니다.</p>
-                </div>
-            </div>
-            <div class="flex gap-6 items-start">
-                <div class="flex-shrink-0 w-12 h-12 md:w-14 md:h-14 bg-slate-700 text-white rounded-full flex items-center justify-center font-black text-lg md:text-xl">2</div>
-                <div class="flex-1">
-                    <h3 class="font-bold text-lg md:text-xl text-slate-900 mb-2 break-keep">변호인 선임 <span class="text-sm font-normal text-slate-500">— 영장실질심사 전 골든타임</span></h3>
-                    <p class="text-slate-600 leading-relaxed break-keep">체포 후 검사가 구속영장을 청구하면 <strong>48시간 내 영장실질심사</strong>가 열립니다.<br>
-                    이 단계에서 변호사 조력으로 <strong>구속영장 기각</strong>을 받아내야 불구속 상태로 수사·재판에 임할 수 있습니다.</p>
-                </div>
-            </div>
-            <div class="flex gap-6 items-start">
-                <div class="flex-shrink-0 w-12 h-12 md:w-14 md:h-14 bg-slate-700 text-white rounded-full flex items-center justify-center font-black text-lg md:text-xl">3</div>
-                <div class="flex-1">
-                    <h3 class="font-bold text-lg md:text-xl text-slate-900 mb-2 break-keep">경찰 수사 → 송치 또는 불송치</h3>
-                    <p class="text-slate-600 leading-relaxed break-keep">경찰은 수사 후 <strong>혐의 인정 시 검찰 송치, 혐의 없음·각하 시 불송치</strong> 결정을 합니다.</p>
-                </div>
-            </div>
-            <div class="flex gap-6 items-start">
-                <div class="flex-shrink-0 w-12 h-12 md:w-14 md:h-14 bg-slate-700 text-white rounded-full flex items-center justify-center font-black text-lg md:text-xl">4</div>
-                <div class="flex-1">
-                    <h3 class="font-bold text-lg md:text-xl text-slate-900 mb-2 break-keep">검찰 처분 (기소·기소유예·불기소)</h3>
-                    <p class="text-slate-600 leading-relaxed break-keep mb-3">검찰은 송치된 사건에 대해 다음 처분 중 하나를 내립니다:</p>
-                    <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-2 text-sm text-slate-600">
-                        <li>· <strong class="text-slate-900">기소</strong>: 정식 재판 회부</li>
-                        <li>· <strong class="text-slate-900">약식기소</strong>: 벌금형 약식명령</li>
-                        <li>· <strong class="text-slate-900">기소유예</strong>: 죄는 인정되나 기소 보류 (전과 X)</li>
-                        <li>· <strong class="text-slate-900">불기소</strong>: 증거불충분·혐의없음</li>
-                    </ul>
-                    <p class="text-slate-600 leading-relaxed break-keep mt-3 text-sm bg-slate-100 border-l-4 border-slate-500 p-3 rounded"><strong>피해자 합의 골든타임</strong>: 검찰 처분 전 피해자와 합의·공탁하는 것이 처벌 수위를 가장 크게 낮춥니다.</p>
-                </div>
-            </div>
-            <div class="flex gap-6 items-start">
-                <div class="flex-shrink-0 w-12 h-12 md:w-14 md:h-14 bg-slate-700 text-white rounded-full flex items-center justify-center font-black text-lg md:text-xl">5</div>
-                <div class="flex-1">
-                    <h3 class="font-bold text-lg md:text-xl text-slate-900 mb-2 break-keep">재판 (1심 → 항소 → 상고)</h3>
-                    <p class="text-slate-600 leading-relaxed break-keep">기소 시 정식 재판이 진행됩니다.<br>
-                    1심 결과에 불복 시 <strong>7일 내 항소</strong>, 항소심에 불복 시 <strong>7일 내 상고</strong>가 가능합니다.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- FAQ -->
-<section class="py-20 bg-slate-50">
-    <div class="container mx-auto px-6 max-w-4xl">
-        <div class="text-center mb-12">
-            <span class="text-slate-700 font-bold tracking-widest uppercase text-sm mb-3 block">FAQ</span>
-            <h2 class="text-3xl md:text-4xl font-black text-slate-900 mb-4 break-keep">
-                형사 사건 자주 묻는 질문
-            </h2>
-            <div class="w-16 h-1 bg-slate-500 mx-auto"></div>
-        </div>
-
-        <div class="space-y-4">
-            <details class="bg-white rounded-2xl p-6 shadow-sm group">
-                <summary class="font-bold text-base md:text-lg text-slate-900 cursor-pointer flex items-center justify-between gap-4">
-                    <span class="break-keep">Q. 가족이 갑자기 체포되었습니다. 무엇부터 해야 하나요?</span>
-                    <i class="fas fa-chevron-down text-slate-700 group-open:rotate-180 transition-transform flex-shrink-0"></i>
-                </summary>
-                <p class="text-slate-600 mt-4 leading-relaxed break-keep"><strong>즉시 형사 변호사에게 연락하시기 바랍니다.</strong> 체포 후 48시간 내 구속영장 실질심사가 열리며, 이 단계에서 변호인의 조력 여부가 구속·불구속을 가릅니다.<br>
-                    청변은 가족의 갑작스러운 체포 사안에서 <strong>영장실질심사 구속영장 기각</strong>을 받아낸 사례를 보유하고 있으며, 24시간 형사 상담이 가능합니다.</p>
-            </details>
-
-            <details class="bg-white rounded-2xl p-6 shadow-sm group">
-                <summary class="font-bold text-base md:text-lg text-slate-900 cursor-pointer flex items-center justify-between gap-4">
-                    <span class="break-keep">Q. 영장실질심사에 변호사가 꼭 동석해야 하나요?</span>
-                    <i class="fas fa-chevron-down text-slate-700 group-open:rotate-180 transition-transform flex-shrink-0"></i>
-                </summary>
-                <p class="text-slate-600 mt-4 leading-relaxed break-keep">필수는 아니지만 <strong>변호인 동석 여부가 구속·불구속을 결정짓는 핵심</strong>입니다.<br>
-                    변호인은 도주·증거인멸 우려 부정, 주거 안정성·가족관계·사회적 유대 등을 종합 변론하여 영장 기각을 끌어냅니다.</p>
-            </details>
-
-            <details class="bg-white rounded-2xl p-6 shadow-sm group">
-                <summary class="font-bold text-base md:text-lg text-slate-900 cursor-pointer flex items-center justify-between gap-4">
-                    <span class="break-keep">Q. 불송치·불기소·기소유예의 차이가 무엇인가요?</span>
-                    <i class="fas fa-chevron-down text-slate-700 group-open:rotate-180 transition-transform flex-shrink-0"></i>
-                </summary>
-                <p class="text-slate-600 mt-4 leading-relaxed break-keep"><strong>불송치</strong>는 경찰 단계에서 사건이 종결되는 것, <strong>불기소</strong>는 검찰에서 기소를 하지 않는 것, <strong>기소유예</strong>는 죄는 인정되지만 검찰이 기소를 보류하는 처분입니다.<br>
-                    셋 다 <strong>전과가 남지 않으며 재판도 받지 않습니다</strong>.</p>
-            </details>
-
-            <details class="bg-white rounded-2xl p-6 shadow-sm group">
-                <summary class="font-bold text-base md:text-lg text-slate-900 cursor-pointer flex items-center justify-between gap-4">
-                    <span class="break-keep">Q. 음주운전 처벌은 얼마나 무거운가요?</span>
-                    <i class="fas fa-chevron-down text-slate-700 group-open:rotate-180 transition-transform flex-shrink-0"></i>
-                </summary>
-                <p class="text-slate-600 mt-4 leading-relaxed break-keep">음주운전은 혈중알코올농도 0.03% 이상에서 처벌되며, 0.2% 이상이거나 측정거부·사고 동반 시 처벌이 매우 무거워집니다.<br>
-                    인명피해 동반(<strong>위험운전치상</strong>) 시 실형 가능성도 큽니다.<br>
-                    청변은 음주운전 치상·측정거부 사건에서 <strong>실형 위기를 집행유예로 방어</strong>한 사례를 보유하고 있습니다.</p>
-            </details>
-
-            <details class="bg-white rounded-2xl p-6 shadow-sm group">
-                <summary class="font-bold text-base md:text-lg text-slate-900 cursor-pointer flex items-center justify-between gap-4">
-                    <span class="break-keep">Q. 폭행·강제추행 사건에서 합의가 왜 중요한가요?</span>
-                    <i class="fas fa-chevron-down text-slate-700 group-open:rotate-180 transition-transform flex-shrink-0"></i>
-                </summary>
-                <p class="text-slate-600 mt-4 leading-relaxed break-keep">폭행죄는 반의사불벌죄로 <strong>피해자와의 합의 시 공소권 없음</strong>으로 종결되며, 강제추행 등은 합의·공탁이 양형에 결정적 영향을 미칩니다.<br>
-                    다만 <strong>합의서 작성 시 조항·금액·취소 가능성</strong> 등 법률 검토가 필수입니다.<br>
-                    잘못된 합의서는 오히려 불리하게 작용할 수 있습니다.</p>
-            </details>
-
-            <details class="bg-white rounded-2xl p-6 shadow-sm group">
-                <summary class="font-bold text-base md:text-lg text-slate-900 cursor-pointer flex items-center justify-between gap-4">
-                    <span class="break-keep">Q. 억울하게 강제추행으로 고소당했습니다. 어떻게 대응하나요?</span>
-                    <i class="fas fa-chevron-down text-slate-700 group-open:rotate-180 transition-transform flex-shrink-0"></i>
-                </summary>
-                <p class="text-slate-600 mt-4 leading-relaxed break-keep">고소 사실관계를 면밀히 분석해 <strong>고소인 주장의 모순·허위 가능성</strong>을 입증해야 합니다.<br>
-                    청변은 억울한 강제추행 사안에서 고소인 주장의 허구성을 밝혀 <strong>경찰 불송치, 검찰 불기소 처분</strong>을 받아낸 다수 승소사례를 보유하고 있습니다.</p>
-            </details>
-
-            <details class="bg-white rounded-2xl p-6 shadow-sm group">
-                <summary class="font-bold text-base md:text-lg text-slate-900 cursor-pointer flex items-center justify-between gap-4">
-                    <span class="break-keep">Q. 1심 판결이 너무 무거워요. 항소심에서 뒤집을 수 있나요?</span>
-                    <i class="fas fa-chevron-down text-slate-700 group-open:rotate-180 transition-transform flex-shrink-0"></i>
-                </summary>
-                <p class="text-slate-600 mt-4 leading-relaxed break-keep">가능합니다. 1심 판결에 불복하면 <strong>판결 선고 후 7일 이내</strong>에 항소해야 합니다.<br>
-                    항소심에서는 1심에 없던 새 양형자료(피해 회복·합의·반성·치료 등)를 제출해 결과를 뒤집을 수 있습니다.<br>
-                    청변은 <strong>6억대 업무상배임 1심 실형을 항소심 집행유예로 뒤집은 사례</strong>를 비롯해 사기·배임·횡령 등 재산범죄 항소심 승소 경력이 다수입니다.</p>
-            </details>
-
-            <details class="bg-white rounded-2xl p-6 shadow-sm group">
-                <summary class="font-bold text-base md:text-lg text-slate-900 cursor-pointer flex items-center justify-between gap-4">
-                    <span class="break-keep">Q. 형사 사건은 언제 변호사에게 상담받아야 하나요?</span>
-                    <i class="fas fa-chevron-down text-slate-700 group-open:rotate-180 transition-transform flex-shrink-0"></i>
-                </summary>
-                <p class="text-slate-600 mt-4 leading-relaxed break-keep"><strong>가능한 한 빨리</strong>입니다.<br>
-                    경찰 조사 출석 전, 체포 직후, 고소 통보 받은 직후가 모두 골든타임입니다.<br>
-                    첫 진술이 향후 사건 전체의 방향을 좌우합니다.<br>
-                    청변은 24시간 형사 상담이 가능하며, 새벽·주말·공휴일 언제든 응대합니다.</p>
-            </details>
-        </div>
-
-        <div class="mt-12 text-center">
-            <a href="tel:010-9911-2793" onclick="cb_naverLead('phone_criminal_cta')" class="inline-flex items-center text-lg font-bold text-white bg-slate-800 hover:bg-slate-900 transition-colors group px-6 py-3 rounded-full">
-                <i class="fas fa-phone-alt mr-2"></i> 24시간 형사 긴급상담 010-9911-2793
-            </a>
-        </div>
-    </div>
-</section>
+<button class="totop" id="totop" aria-label="맨 위로 이동">↑</button>
 
 <footer class="bg-slate-900 text-slate-500 py-16 border-t border-white/5">
     <div class="container mx-auto px-6 text-center md:text-left">
@@ -876,25 +728,7 @@ function cb_naverLead(label) {
     </div>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 <script>
-
-    new Swiper('.case-swiper', {
-        slidesPerView: 2, spaceBetween: 15,
-        mousewheel: { enabled: true, sensitivity: 1.5, forceToAxis: true, releaseOnEdges: true },
-        freeMode: true, grabCursor: true,
-        navigation: { nextEl: '.next-btn', prevEl: '.prev-btn' },
-        scrollbar: { el: '.swiper-scrollbar', hide: false, draggable: true },
-        pagination: { el: '.swiper-pagination', clickable: true, dynamicBullets: true },
-        breakpoints: { 768: { slidesPerView: 3, spaceBetween: 20 }, 1024: { slidesPerView: 4, spaceBetween: 30 } }
-    });
-
-    const themeColor = '#334155';
-    [document.getElementById('prev-btn-theme'), document.getElementById('next-btn-theme')].forEach(btn => {
-        btn.onmouseover = () => { btn.style.backgroundColor = themeColor; btn.style.borderColor = 'transparent'; btn.style.color = 'white'; };
-        btn.onmouseout = () => { btn.style.backgroundColor = 'transparent'; btn.style.borderColor = '#e2e8f0'; btn.style.color = '#94a3b8'; };
-    });
-
     document.querySelectorAll('.nav-dropdown > a').forEach(trigger => {
         trigger.addEventListener('click', e => {
             if (window.innerWidth < 768) { e.preventDefault(); trigger.parentElement.classList.toggle('open'); }
@@ -903,6 +737,50 @@ function cb_naverLead(label) {
     document.addEventListener('click', e => {
         document.querySelectorAll('.nav-dropdown.open').forEach(d => { if (!d.contains(e.target)) d.classList.remove('open'); });
     });
+
+    /* 사건 유형 필터 + 페이지네이션 — 표시 여부만 제어 (모든 카드·링크는 정적 HTML 포함) */
+    (function(){
+        var PER=6;
+        var cards=[].slice.call(document.querySelectorAll('.scard'));
+        var btns=document.querySelectorAll('.fbtn');
+        var prev=document.getElementById('pg-prev'), next=document.getElementById('pg-next');
+        var list=document.getElementById('caselist');
+        if(!cards.length||!prev||!next) return;
+        var state={type:'all',page:1};
+        function offTop(){
+            var hdr=document.querySelector('body > nav.fixed'), tabs=document.querySelector('nav.sticky'), fb=document.querySelector('.fbar');
+            return (hdr?hdr.offsetHeight:0)+(tabs?tabs.offsetHeight:0)+(fb?fb.offsetHeight:0)+10;
+        }
+        function visible(){
+            return cards.filter(function(c){ return state.type==='all'||((' '+c.dataset.cats+' ').indexOf(' '+state.type+' ')>-1); });
+        }
+        function render(scroll){
+            var vis=visible();
+            var pages=Math.max(1,Math.ceil(vis.length/PER));
+            if(state.page>pages)state.page=pages;
+            if(state.page<1)state.page=1;
+            cards.forEach(function(c){c.hidden=true;});
+            vis.slice((state.page-1)*PER,state.page*PER).forEach(function(c){c.hidden=false;});
+            prev.setAttribute('aria-disabled', state.page<=1 ? 'true' : 'false');
+            next.setAttribute('aria-disabled', state.page>=pages ? 'true' : 'false');
+            var q = state.type==='all' ? '' : 'type='+state.type+'&';
+            prev.setAttribute('href','?'+q+'page='+Math.max(1,state.page-1));
+            next.setAttribute('href','?'+q+'page='+Math.min(pages,state.page+1));
+            btns.forEach(function(b){b.classList.toggle('active',b.dataset.f===state.type);});
+            if(scroll) window.scrollTo({top:list.getBoundingClientRect().top+window.scrollY-offTop(),behavior:'auto'});
+        }
+        btns.forEach(function(b){
+            b.addEventListener('click',function(){ state.type=b.dataset.f; state.page=1; render(true); });
+        });
+        prev.addEventListener('click',function(e){ e.preventDefault(); if(state.page>1){state.page--; render(true);} });
+        next.addEventListener('click',function(e){ e.preventDefault(); state.page++; render(true); });
+        try{
+            var q=new URLSearchParams(location.search);
+            if(q.get('type')) state.type=q.get('type');
+            if(q.get('page')) state.page=parseInt(q.get('page'),10)||1;
+        }catch(err){}
+        render(false);
+    })();
 </script>
 
 </body>

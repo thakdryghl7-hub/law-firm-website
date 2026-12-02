@@ -1,0 +1,340 @@
+{
+  "_설명": "노동·행정 성공사례 6건 원고. 블로그 2건 및 기존 홈페이지 4건 기반. 증빙 이미지 미검증. 기존 번호 및 이미지 유지.",
+  "collection": {
+    "field": "admin",
+    "field_label": "노동 · 행정",
+    "list_page": "success-admin.html",
+    "filters": [
+      {
+        "key": "discipline",
+        "label": "징계 · 소청심사",
+        "count": 2
+      },
+      {
+        "key": "work",
+        "label": "직장 내 분쟁",
+        "count": 2
+      },
+      {
+        "key": "industrial",
+        "label": "산업재해",
+        "count": 2
+      }
+    ]
+  },
+  "numbering_rule": "SUCCESS CASE 번호는 전체 목록 순서(display_order) 기준으로 고정 부여, 필터 적용 시에도 번호 유지",
+  "cases": [
+    {
+      "success_case_no": 1,
+      "display_order": 1,
+      "legacy_case_id": "Case #91",
+      "id": "admin-01",
+      "title": "공무원 징계위원회 — 불문 결정",
+      "title_existing": "공무원 징계위원회 — '불문' 결정 방어",
+      "badge": "불문 결정",
+      "type_label": "공무원 징계 · 불문 결정",
+      "filter_categories": [
+        "discipline"
+      ],
+      "filter_category_labels": [
+        "징계 · 소청심사"
+      ],
+      "image": {
+        "file": "91.jpg",
+        "path": "https://cheongbyeon.co.kr/91.jpg",
+        "alt_existing": "노동 행정 불문 결정 판결문: 공무원 징계위원회 — '불문' 결정 방어"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224456511424",
+      "hover_summary_existing": "경징계 의결 요구 사안에서 경위와 정상관계를 소명하여 불문 결정",
+      "summary": {
+        "overview": "장비 수리 과정에서 장비가 손상되자 현장직 공무원인 의뢰인에게 성실의무 위반을 이유로 경징계 의결이 요구되었습니다.",
+        "assistance": "청변은 사고 당시 다른 임무 수행으로 현장 확인이 제한되었고 직접적인 지휘·감독 권한도 없었다는 점을 의견서에 담았습니다. 위험 상황의 인식 및 예견 가능성을 증거와 함께 검토하고, 사고 직후 피해 확대 방지 노력과 표창 등 복무 경력을 소명하였습니다.",
+        "result": "징계위원회는 불문 의견을 내렸습니다."
+      },
+      "detail": {
+        "summary_line": "장비 수리 과정에서 장비가 손상되자 현장직 공무원인 의뢰인에게 성실의무 위반을 이유로 경징계 의결이 요구되었습니다. 징계위원회는 불문 의견을 내렸습니다.",
+        "issues": [
+          "직무상 주의의무의 범위",
+          "과실의 정도 및 감경 사유"
+        ],
+        "overview": "장비 수리 과정에서 장비가 손상되자 현장직 공무원인 의뢰인에게 성실의무 위반을 이유로 경징계 의결이 요구되었습니다.",
+        "assistance": "청변은 사고 당시 다른 임무 수행으로 현장 확인이 제한되었고 직접적인 지휘·감독 권한도 없었다는 점을 의견서에 담았습니다. 위험 상황의 인식 및 예견 가능성을 증거와 함께 검토하고, 사고 직후 피해 확대 방지 노력과 표창 등 복무 경력을 소명하였습니다.",
+        "result": "징계위원회는 불문 의견을 내렸습니다.",
+        "implications": "징계 대응에서는 구체적인 권한과 당시 업무 상황을 구분하고 정상관계를 함께 소명하는 것이 중요합니다."
+      },
+      "review_status": "copy_completed",
+      "비고": "원문 기준 경징계 의결 요구로 정정",
+      "source_note": "블로그 원문 및 기존 홈페이지 자료",
+      "source_post_title": "공무원 징계위원회, 불문 결정으로 방어_인천 서구 청라 루원시티 변호사",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/success-admin.html"
+      ],
+      "seo": {
+        "title": "공무원 징계위원회 — 불문 결정 | 법률사무소 청변",
+        "description": "장비 수리 과정에서 장비가 손상되자 현장직 공무원인 의뢰인에게 성실의무 위반을 이유로 경징계 의결이 요구되었습니다. 징계위원회는 불문 의견을 내렸습니다.",
+        "image_alt": "공무원 징계위원회 — 불문 결정 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 2,
+      "display_order": 2,
+      "legacy_case_id": "Case #45",
+      "id": "admin-02",
+      "title": "간호사 직장 내 괴롭힘 손해배상 3,100만 원 청구 전부 기각",
+      "title_existing": "간호사 직장 내 괴롭힘 손배 청구 방어",
+      "badge": "전부 기각",
+      "type_label": "직장 내 괴롭힘 · 방어",
+      "filter_categories": [
+        "work"
+      ],
+      "filter_category_labels": [
+        "직장 내 분쟁"
+      ],
+      "image": {
+        "file": "45.jpg",
+        "path": "https://cheongbyeon.co.kr/45.jpg",
+        "alt_existing": "노동 행정 전부 기각 판결문: 간호사 직장 내 괴롭힘 손배 청구 방어"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224159334957",
+      "hover_summary_existing": "업무상 지시의 맥락을 소명하여 3,100만 원 손해배상 청구 전부 기각",
+      "summary": {
+        "overview": "선배 간호사인 의뢰인은 후배 간호사로부터 직장 내 괴롭힘을 이유로 3,100만 원의 손해배상 청구를 받았습니다. 병원 조사에서 괴롭힘이 인정된 상태였고 원고는 녹취와 기록을 제출하였습니다.",
+        "assistance": "청변은 발언 자체를 단순히 부인하기보다 환자의 생명을 다루는 업무의 특수성과 엄격한 업무 지시가 필요했던 맥락을 설명하였습니다. 문제된 발언이 업무상 실수를 지적하고 교정하는 과정에서 나왔다는 점과 원고도 당시 실수를 인정한 점을 주장하였습니다.",
+        "result": "인천지방법원은 원고의 손해배상 청구를 전부 기각하였습니다."
+      },
+      "detail": {
+        "summary_line": "선배 간호사인 의뢰인은 후배 간호사로부터 직장 내 괴롭힘을 이유로 3,100만 원의 손해배상 청구를 받았습니다. 병원 조사에서 괴롭힘이 인정된 상태였고 원고는 녹취와 기록을 제출하였습니다. 인천지방법원은 원고의 손해배상 청구를 전부 기각하였습니다.",
+        "issues": [
+          "업무상 적정 범위",
+          "민사상 불법행위 성립 여부"
+        ],
+        "overview": "선배 간호사인 의뢰인은 후배 간호사로부터 직장 내 괴롭힘을 이유로 3,100만 원의 손해배상 청구를 받았습니다. 병원 조사에서 괴롭힘이 인정된 상태였고 원고는 녹취와 기록을 제출하였습니다.",
+        "assistance": "청변은 발언 자체를 단순히 부인하기보다 환자의 생명을 다루는 업무의 특수성과 엄격한 업무 지시가 필요했던 맥락을 설명하였습니다. 문제된 발언이 업무상 실수를 지적하고 교정하는 과정에서 나왔다는 점과 원고도 당시 실수를 인정한 점을 주장하였습니다.",
+        "result": "인천지방법원은 원고의 손해배상 청구를 전부 기각하였습니다.",
+        "implications": "직장 내 괴롭힘 조사 결과와 민사상 손해배상책임은 구체적인 행위 및 증거에 따라 별도로 판단될 수 있습니다."
+      },
+      "review_status": "copy_completed",
+      "비고": "의뢰인은 병원이 아닌 선배 간호사 개인",
+      "source_note": "블로그 원문 및 기존 홈페이지 자료",
+      "source_post_title": "'간호사 태움' 3천만 원 손해배상 소송, 노동청 판단 뒤집고 전부승소",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/success-admin.html"
+      ],
+      "seo": {
+        "title": "간호사 직장 내 괴롭힘 손해배상 3,100만 원 청구 전부 기각 | 법률사무소 청변",
+        "description": "선배 간호사인 의뢰인은 후배 간호사로부터 직장 내 괴롭힘을 이유로 3,100만 원의 손해배상 청구를 받았습니다. 병원 조사에서 괴롭힘이 인정된 상태였고 원고는 녹취와 기록을 제출하였습니다. 인천지방법원은 원고의 손해배상 청구를 전부 기각하였습니다.",
+        "image_alt": "간호사 직장 내 괴롭힘 손해배상 3,100만 원 청구 전부 기각 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 3,
+      "display_order": 3,
+      "legacy_case_id": "Case #47",
+      "id": "admin-03",
+      "title": "산재 사망사고 유족 대리 2억 원 합의",
+      "title_existing": "산재 사망사고 유족 대리 2억 합의",
+      "badge": "합의 성립",
+      "type_label": "산재 사망 · 유족 합의",
+      "filter_categories": [
+        "industrial"
+      ],
+      "filter_category_labels": [
+        "산업재해"
+      ],
+      "image": {
+        "file": "47.jpg",
+        "path": "https://cheongbyeon.co.kr/47.jpg",
+        "alt_existing": "노동 행정 합의 성립 판결문: 산재 사망사고 유족 대리 2억 합의"
+      },
+      "blog_url": null,
+      "hover_summary_existing": "건설현장 매몰 사고 유족 대리하여 회사와의 합의 성공",
+      "summary": {
+        "overview": "건설현장 매몰 사고로 근로자가 사망하여 유족과 회사 사이의 합의가 문제된 사건입니다.",
+        "assistance": "청변은 유족을 대리하여 회사와의 합의 절차를 진행하였습니다.",
+        "result": "회사와 2억 원의 합의가 성립하였습니다."
+      },
+      "detail": {
+        "summary_line": "건설현장 매몰 사고로 근로자가 사망하여 유족과 회사 사이의 합의가 문제된 사건입니다. 회사와 2억 원의 합의가 성립하였습니다.",
+        "issues": [
+          "산업재해 사망사고",
+          "유족과 회사 사이의 합의"
+        ],
+        "overview": "건설현장 매몰 사고로 근로자가 사망하여 유족과 회사 사이의 합의가 문제된 사건입니다.",
+        "assistance": "청변은 유족을 대리하여 회사와의 합의 절차를 진행하였습니다.",
+        "result": "회사와 2억 원의 합의가 성립하였습니다.",
+        "implications": "산재 사망사고에서는 산재보험급여와 별도의 손해배상 및 합의 범위를 구분하여 검토할 필요가 있습니다."
+      },
+      "review_status": "copy_completed",
+      "비고": null,
+      "source_note": "기존 홈페이지 제목·결과·호버 문구 기반; 블로그 미연결",
+      "source_post_title": null,
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/success-admin.html"
+      ],
+      "seo": {
+        "title": "산재 사망사고 유족 대리 2억 원 합의 | 법률사무소 청변",
+        "description": "건설현장 매몰 사고로 근로자가 사망하여 유족과 회사 사이의 합의가 문제된 사건입니다. 회사와 2억 원의 합의가 성립하였습니다.",
+        "image_alt": "산재 사망사고 유족 대리 2억 원 합의 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 4,
+      "display_order": 4,
+      "legacy_case_id": "Case #48",
+      "id": "admin-04",
+      "title": "경찰공무원 징계 소청심사 처분 감경",
+      "title_existing": "경찰공무원 징계 소청심사 감경",
+      "badge": "처분 감경",
+      "type_label": "소청심사 · 처분 감경",
+      "filter_categories": [
+        "discipline"
+      ],
+      "filter_category_labels": [
+        "징계 · 소청심사"
+      ],
+      "image": {
+        "file": "48.jpg",
+        "path": "https://cheongbyeon.co.kr/48.jpg",
+        "alt_existing": "노동 행정 처분 감경 판결문: 경찰공무원 징계 소청심사 감경"
+      },
+      "blog_url": null,
+      "hover_summary_existing": "우월적 지위 이용 징계에서 20년 복무 정상 참작 성공",
+      "summary": {
+        "overview": "우월적 지위 이용을 이유로 징계받은 경찰공무원의 소청심사 사건입니다.",
+        "assistance": "청변은 20년간의 복무 경력 등 정상관계가 참작될 수 있도록 대응하였습니다.",
+        "result": "소청심사에서 징계처분이 감경되었습니다."
+      },
+      "detail": {
+        "summary_line": "우월적 지위 이용을 이유로 징계받은 경찰공무원의 소청심사 사건입니다. 소청심사에서 징계처분이 감경되었습니다.",
+        "issues": [
+          "징계처분의 적정성",
+          "복무 경력 등 정상관계"
+        ],
+        "overview": "우월적 지위 이용을 이유로 징계받은 경찰공무원의 소청심사 사건입니다.",
+        "assistance": "청변은 20년간의 복무 경력 등 정상관계가 참작될 수 있도록 대응하였습니다.",
+        "result": "소청심사에서 징계처분이 감경되었습니다.",
+        "implications": "소청심사에서는 징계 사유뿐 아니라 처분의 비례성과 정상관계도 검토할 필요가 있습니다."
+      },
+      "review_status": "copy_completed",
+      "비고": null,
+      "source_note": "기존 홈페이지 제목·결과·호버 문구 기반; 블로그 미연결",
+      "source_post_title": null,
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/success-admin.html"
+      ],
+      "seo": {
+        "title": "경찰공무원 징계 소청심사 처분 감경 | 법률사무소 청변",
+        "description": "우월적 지위 이용을 이유로 징계받은 경찰공무원의 소청심사 사건입니다. 소청심사에서 징계처분이 감경되었습니다.",
+        "image_alt": "경찰공무원 징계 소청심사 처분 감경 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 5,
+      "display_order": 5,
+      "legacy_case_id": "Case #49",
+      "id": "admin-05",
+      "title": "근로복지공단 산재 요양급여 신청 승인",
+      "title_existing": "근로복지공단 산재 요양급여 신청 승인",
+      "badge": "승인 결정",
+      "type_label": "산재 요양급여 승인",
+      "filter_categories": [
+        "industrial"
+      ],
+      "filter_category_labels": [
+        "산업재해"
+      ],
+      "image": {
+        "file": "49.jpg",
+        "path": "https://cheongbyeon.co.kr/49.jpg",
+        "alt_existing": "노동 행정 승인 결정 판결문: 근로복지공단 산재 요양급여 신청 승인"
+      },
+      "blog_url": null,
+      "hover_summary_existing": "업무상 질병 및 사고로 고통받는 근로자를 대리하여 근로복지공단으로부터 요양신청 승인 결정을 이끌어냄",
+      "summary": {
+        "overview": "업무상 재해로 어려움을 겪는 근로자의 산재 요양급여 신청 사건입니다.",
+        "assistance": "청변은 근로자를 대리하여 근로복지공단에 대한 요양급여 신청 절차를 진행하였습니다.",
+        "result": "근로복지공단의 요양신청 승인 결정을 받았습니다."
+      },
+      "detail": {
+        "summary_line": "업무상 재해로 어려움을 겪는 근로자의 산재 요양급여 신청 사건입니다. 근로복지공단의 요양신청 승인 결정을 받았습니다.",
+        "issues": [
+          "업무상 재해 인정",
+          "요양급여 신청"
+        ],
+        "overview": "업무상 재해로 어려움을 겪는 근로자의 산재 요양급여 신청 사건입니다.",
+        "assistance": "청변은 근로자를 대리하여 근로복지공단에 대한 요양급여 신청 절차를 진행하였습니다.",
+        "result": "근로복지공단의 요양신청 승인 결정을 받았습니다.",
+        "implications": "요양급여 신청에서는 업무와 재해 사이의 관련성을 뒷받침할 자료를 검토하는 것이 중요합니다."
+      },
+      "review_status": "copy_completed",
+      "비고": null,
+      "source_note": "기존 홈페이지 제목·결과·호버 문구 기반; 블로그 미연결",
+      "source_post_title": null,
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/success-admin.html"
+      ],
+      "seo": {
+        "title": "근로복지공단 산재 요양급여 신청 승인 | 법률사무소 청변",
+        "description": "업무상 재해로 어려움을 겪는 근로자의 산재 요양급여 신청 사건입니다. 근로복지공단의 요양신청 승인 결정을 받았습니다.",
+        "image_alt": "근로복지공단 산재 요양급여 신청 승인 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 6,
+      "display_order": 6,
+      "legacy_case_id": "Case #51",
+      "id": "admin-06",
+      "title": "공사 직원 간 성희롱 및 2차 가해 신고 전부 불성립",
+      "title_existing": "공사 직원 사이 성희롱 및 2차 가해 신고 방어",
+      "badge": "전부 불성립",
+      "type_label": "성희롱 신고 방어",
+      "filter_categories": [
+        "work"
+      ],
+      "filter_category_labels": [
+        "직장 내 분쟁"
+      ],
+      "image": {
+        "file": "51.jpg",
+        "path": "https://cheongbyeon.co.kr/51.jpg",
+        "alt_existing": "노동 행정 전부 불성립 판결문: 공사 직원 사이 성희롱 및 2차 가해 신고 방어"
+      },
+      "blog_url": null,
+      "hover_summary_existing": "인천교통공사 성희롱 고충심의위원회에서 신고 내용의 허구성을 입증하여 성희롱 및 2차 가해 모두 불성립 결정 도출",
+      "summary": {
+        "overview": "공사 직원 사이에서 성희롱 및 2차 가해 신고가 제기되어 고충심의위원회 심의가 진행된 사건입니다.",
+        "assistance": "청변은 신고된 내용의 사실관계를 다투고 성희롱 및 2차 가해가 성립하지 않는다는 취지로 대응하였습니다.",
+        "result": "고충심의위원회에서 성희롱과 2차 가해 모두 불성립 결정이 내려졌습니다."
+      },
+      "detail": {
+        "summary_line": "공사 직원 사이에서 성희롱 및 2차 가해 신고가 제기되어 고충심의위원회 심의가 진행된 사건입니다. 고충심의위원회에서 성희롱과 2차 가해 모두 불성립 결정이 내려졌습니다.",
+        "issues": [
+          "신고 내용의 사실관계",
+          "성희롱 및 2차 가해 성립 여부"
+        ],
+        "overview": "공사 직원 사이에서 성희롱 및 2차 가해 신고가 제기되어 고충심의위원회 심의가 진행된 사건입니다.",
+        "assistance": "청변은 신고된 내용의 사실관계를 다투고 성희롱 및 2차 가해가 성립하지 않는다는 취지로 대응하였습니다.",
+        "result": "고충심의위원회에서 성희롱과 2차 가해 모두 불성립 결정이 내려졌습니다.",
+        "implications": "성희롱 신고 대응에서는 신고 내용별 사실관계와 판단 근거를 구분하여 검토할 필요가 있습니다."
+      },
+      "review_status": "copy_completed",
+      "비고": null,
+      "source_note": "기존 홈페이지 제목·결과·호버 문구 기반; 블로그 미연결",
+      "source_post_title": null,
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/success-admin.html"
+      ],
+      "seo": {
+        "title": "공사 직원 간 성희롱 및 2차 가해 신고 전부 불성립 | 법률사무소 청변",
+        "description": "공사 직원 사이에서 성희롱 및 2차 가해 신고가 제기되어 고충심의위원회 심의가 진행된 사건입니다. 고충심의위원회에서 성희롱과 2차 가해 모두 불성립 결정이 내려졌습니다.",
+        "image_alt": "공사 직원 간 성희롱 및 2차 가해 신고 전부 불성립 관련 사건 결과 자료"
+      }
+    }
+  ]
+}
