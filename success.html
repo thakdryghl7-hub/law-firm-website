@@ -79,10 +79,25 @@
 
 
 
-        /* ── 세부 업무분야 검색 ── */
-        .tp-search{display:block;width:100%;max-width:34rem;margin:0 auto;border:1.5px solid #CBD5E1;border-radius:999px;padding:.85rem 1.4rem;font-size:1rem;color:#0f172a;background:#fff}
-        .tp-search:focus{outline:2px solid #1E3A8A;outline-offset:1px;border-color:#1E3A8A}
-        .tp-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-top:1.4rem}
+        /* ── 세부 업무분야 검색 (콤보박스 + 드롭다운) ── */
+        .tp-box{position:relative;max-width:42rem;margin:0 auto}
+        .tp-field{display:flex;align-items:center;gap:.65rem;border:1.5px solid #CBD5E1;border-radius:999px;background:#fff;padding:.3rem .45rem .3rem 1.25rem;transition:border-color .2s,box-shadow .2s}
+        .tp-field:focus-within{border-color:#1E3A8A;box-shadow:0 0 0 3px rgba(30,58,138,.1)}
+        .tp-field > svg{flex:0 0 auto;color:#94a3b8}
+        .tp-search{flex:1;min-width:0;border:0;outline:none;padding:.8rem 0;font-size:1rem;color:#0f172a;background:transparent}
+        .tp-search::-webkit-search-cancel-button{display:none}
+        .tp-toggle{flex:0 0 auto;width:2.7rem;height:2.7rem;border:0;background:transparent;border-radius:999px;display:grid;place-items:center;color:#64748b;cursor:pointer;transition:background .2s,color .2s}
+        .tp-toggle:hover{background:#F1F5F9;color:#0f172a}
+        .tp-toggle svg{transition:transform .25s ease}
+        .tp-box.open .tp-toggle svg{transform:rotate(180deg)}
+        .tp-panel{margin-top:1rem;text-align:left}
+        .tp-box.tp-js .tp-panel{display:none;position:absolute;left:0;right:0;top:calc(100% + .7rem);z-index:70;background:#fff;border:1px solid #E2E8F0;border-radius:1.1rem;box-shadow:0 28px 56px -18px rgba(15,23,42,.22),0 2px 6px rgba(15,23,42,.06);max-height:min(30rem,62vh);overflow-y:auto;padding:1.15rem 1.15rem 1.4rem;margin-top:0}
+        .tp-box.tp-js.open .tp-panel{display:block}
+        .tp-center{display:inline-flex;align-items:center;justify-content:space-between;gap:2.2rem;border:1px solid #E2E8F0;background:#fff;border-radius:.6rem;padding:.95rem 1.3rem;font-weight:700;font-size:.95rem;color:#0f172a;text-decoration:none;min-width:15rem;transition:border-color .2s,box-shadow .2s}
+        .tp-center:hover{border-color:#1E3A8A;box-shadow:0 10px 24px -14px rgba(15,23,42,.18)}
+        .tp-center svg{color:#94a3b8;flex:0 0 auto}
+        .tp-center:hover svg{color:#1E3A8A}
+        .tp-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-top:.2rem}
         @media(max-width:640px){.tp-chips{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:.4rem;-webkit-overflow-scrolling:touch}}
         .tp-cbtn{flex:0 0 auto;border:1.5px solid #e2e8f0;background:#fff;color:#475569;font-weight:700;font-size:.84rem;padding:.45rem .95rem;border-radius:999px;cursor:pointer;transition:all .18s ease;letter-spacing:-.02em}
         .tp-cbtn:hover{border-color:#94a3b8;color:#0f172a}
@@ -343,14 +358,23 @@ function cb_naverLead(label) {
 </section>
 
 <!-- ═══ 세부 업무분야 검색 ═══ -->
-<section class="py-16 md:py-20 bg-gray-50 border-t border-slate-100" id="find">
+<section class="py-16 md:py-20 bg-white border-t border-slate-100" id="find">
     <div class="container mx-auto px-6 max-w-6xl">
         <div class="text-center mb-8">
-            <h2 class="text-2xl md:text-3xl font-black text-slate-900 break-keep">어떤 문제로 고민하고 계신가요?</h2>
-            <p class="text-slate-500 mt-3 break-keep">세부 업무분야를 검색하거나 선택하시면, 관련 성공사례와 법률정보를 바로 확인하실 수 있습니다.</p>
+            <p class="text-xs font-bold tracking-[.3em] uppercase text-slate-400 mb-3">Our Practice</p>
+            <h2 class="text-2xl md:text-3xl font-black text-slate-900 break-keep">어떤 분야의 도움이 필요하신가요?</h2>
+            <p class="text-slate-500 mt-3 break-keep">청변의 업무분야와 전담센터는 아래에서 확인하실 수 있습니다.</p>
         </div>
+        <div class="tp-box" id="tp-box">
         <label for="tp-search" class="sr-only">세부 업무분야 검색</label>
-        <input type="search" id="tp-search" class="tp-search" placeholder="예: 재산분할, 전세사기, 학폭위, 음주운전, 소청심사 …" autocomplete="off">
+        <div class="tp-field">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="search" id="tp-search" class="tp-search" placeholder="업무분야를 검색하거나 선택해 주세요." autocomplete="off" aria-controls="tp-panel" aria-expanded="false">
+            <button type="button" class="tp-toggle" id="tp-toggle" aria-label="업무분야 목록 열기" aria-expanded="false" aria-controls="tp-panel">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+        </div>
+        <div class="tp-panel" id="tp-panel">
         <div class="tp-chips" id="tp-chips" role="group" aria-label="업무분야 대분류 선택">
             <button type="button" class="tp-cbtn active" data-g="all">전체</button>
 <!-- PRACTICE-CHIPS:BEGIN -->
@@ -1157,6 +1181,13 @@ function cb_naverLead(label) {
 <!-- PRACTICE-TOPICS:END -->
         </div>
         <p id="tp-empty" hidden>검색 결과가 없습니다. 다른 검색어로 시도하시거나, 전화·온라인 상담으로 문의해 주세요.</p>
+        </div><!-- /tp-panel -->
+        </div><!-- /tp-box -->
+        <p class="text-xs font-bold tracking-[.3em] uppercase text-slate-400 text-center mt-14">Specialized Centers</p>
+        <div class="flex flex-wrap justify-center gap-3 mt-4">
+            <a class="tp-center" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+            <a class="tp-center" href="https://school.cheongbyeon.co.kr/" target="_blank" rel="noopener">학교폭력 전담센터<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+        </div>
     </div>
 </section>
 
@@ -1226,6 +1257,14 @@ function cb_naverLead(label) {
     (function(){
         var input=document.getElementById('tp-search');
         if(!input) return;
+        var box=document.getElementById('tp-box');
+        var toggle=document.getElementById('tp-toggle');
+        box.classList.add('tp-js');
+        function setOpen(on){
+            box.classList.toggle('open',on);
+            input.setAttribute('aria-expanded',on?'true':'false');
+            toggle.setAttribute('aria-expanded',on?'true':'false');
+        }
         var topics=[].slice.call(document.querySelectorAll('details.topic'));
         var groups=[].slice.call(document.querySelectorAll('.tp-group'));
         var chips=[].slice.call(document.querySelectorAll('.tp-cbtn'));
@@ -1250,7 +1289,14 @@ function cb_naverLead(label) {
                 b.classList.add('active'); g=b.dataset.g; apply();
             });
         });
-        input.addEventListener('input',apply);
+        input.addEventListener('input',function(){ setOpen(true); apply(); });
+        input.addEventListener('focus',function(){ setOpen(true); });
+        toggle.addEventListener('click',function(){
+            var on=!box.classList.contains('open');
+            setOpen(on); if(on) input.focus();
+        });
+        document.addEventListener('click',function(e){ if(!box.contains(e.target)) setOpen(false); });
+        document.addEventListener('keydown',function(e){ if(e.key==='Escape') setOpen(false); });
     })();
 
     /* 사건 유형 필터 + 페이지네이션 — 표시 여부만 제어 (모든 카드·링크는 정적 HTML 포함) */
