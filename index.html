@@ -96,6 +96,8 @@
 .cb-d0{animation-delay:.05s}.cb-d1{animation-delay:.15s}.cb-d2{animation-delay:.45s}.cb-d3{animation-delay:.8s}.cb-d4{animation-delay:1.1s}
 .cb-bar{width:0;animation:cbGrow .55s ease-out 1.45s forwards}
 @media (prefers-reduced-motion:reduce){.cb-rv{opacity:1;animation:none}.cb-bar{width:5rem;animation:none}}
+/* 이전 안내 팝업이 떠 있는 동안 등장 애니메이션 정지 → 닫는 순간 시작 */
+html.cb-hold .cb-rv,html.cb-hold .cb-bar{animation-play-state:paused}
         /* 히어로: 상담실 실사 배경(블러) + 화이트 베일 */
         .cb-hero{position:relative;overflow:hidden;background:#F8FAFC}
         .cb-hero-bg{position:absolute;inset:-14px;background:url('assets/office-consult.jpg') center 42%/cover no-repeat;filter:blur(3px);z-index:0}
@@ -112,6 +114,11 @@
         .prow .parr{margin-left:auto;flex:0 0 auto;color:#CBD5E1;font-size:1.1rem;padding-top:.2rem;transition:color .3s,transform .3s}
         .prow:hover .pnum{color:#1E3A8A}
         .prow:hover .parr{color:#1E3A8A;transform:translateX(4px)}
+        /* 설명문: 호버 시 투명에서 등장 (데스크톱·호버 가능 기기만) */
+        @media(min-width:768px) and (hover:hover){
+          .prow p{opacity:0;transform:translateY(10px);transition:opacity .4s ease,transform .4s ease}
+          .prow:hover p{opacity:1;transform:none}
+        }
         /* 업무분야 4카드 */
         .agrid{display:grid;grid-template-columns:1fr;gap:1.25rem}
         @media(min-width:768px){.agrid{grid-template-columns:1fr 1fr;gap:1.5rem}}
@@ -522,6 +529,7 @@ function cbmpClose(){
   }catch(e){}
   document.getElementById('cbMovePop').style.display='none';
   document.documentElement.style.overflow='';
+  document.documentElement.classList.remove('cb-hold');
 }
 (function(){
   if(new Date() > new Date('2026-12-31T23:59:59+09:00')) return; // 게시 종료일
@@ -531,6 +539,7 @@ function cbmpClose(){
   var p=document.getElementById('cbMovePop');
   p.style.display='block';
   document.documentElement.style.overflow='hidden';
+  document.documentElement.classList.add('cb-hold');
   p.addEventListener('click',function(e){ if(e.target===p) cbmpClose(); });
 })();
 </script>
