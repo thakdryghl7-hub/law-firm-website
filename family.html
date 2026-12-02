@@ -164,6 +164,9 @@
         .rbadge{flex:0 0 auto;color:#7FB4FF;border:1px solid rgba(127,180,255,.4);font-size:.78rem;font-weight:800;padding:.22rem .65rem;border-radius:999px;white-space:nowrap}
         .rtitle{color:#F1F5F9;font-weight:600;word-break:keep-all;line-height:1.55}
         .rarr{margin-left:auto;color:rgba(127,180,255,.6)}
+        .rgh{color:#7FB4FF;font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:1.2rem;display:flex;align-items:center;gap:.9rem}
+        .rgh::after{content:'';flex:1;height:1px;background:rgba(127,180,255,.18)}
+        @media(max-width:640px){.rrow{flex-wrap:wrap}.rrow .rarr{display:none}}
         /* 진행 타임라인 */
         .tgrid{display:grid;grid-template-columns:1fr;gap:1.6rem}
         @media(min-width:900px){.tgrid{grid-template-columns:repeat(5,1fr);gap:1.4rem}}
@@ -318,15 +321,28 @@
             <span class="fp-eyebrow">Results</span>
             <h2 class="text-3xl md:text-4xl font-bold text-white leading-tight break-keep mt-3">이혼·가사 대표 수행사례</h2>
         </div>
-        <div class="space-y-4">
+        <div class="space-y-14">
+            <div>
+                <p class="rgh">이혼 · 재산분할</p>
+                <div class="space-y-4">
             <a class="rrow" href="https://blog.naver.com/cheong_byeon/224323764141" target="_blank" rel="noopener">
                 <span class="rbadge">8억 분할</span>
                 <span class="rtitle">10년간 별거한 배우자와의 이혼 — 8억 원 이상의 재산분할을 확보한 사례</span>
                 <i class="fas fa-arrow-right rarr"></i>
             </a>
-            <a class="rrow" href="https://blog.naver.com/cheong_byeon/224234824090" target="_blank" rel="noopener">
-                <span class="rbadge">감액 성공</span>
-                <span class="rtitle">월 250만 원의 양육비 청구에 대응하여 월 90만 원으로 결정된 사례</span>
+            <a class="rrow" href="https://blog.naver.com/cheong_byeon/224429618138" target="_blank" rel="noopener">
+                <span class="rbadge">이혼 판결</span>
+                <span class="rtitle">연락이 끊긴 채 수억 원의 채무를 남긴 배우자를 상대로 약 3개월 만에 이혼 판결을 받은 사례</span>
+                <i class="fas fa-arrow-right rarr"></i>
+            </a>
+                </div>
+            </div>
+            <div>
+                <p class="rgh">위자료 · 상간소송</p>
+                <div class="space-y-4">
+            <a class="rrow" href="https://blog.naver.com/cheong_byeon/224217027475" target="_blank" rel="noopener">
+                <span class="rbadge">4,000만 원 승소</span>
+                <span class="rtitle">법원의 강제조정을 받아들이지 않고 본안 판결로 상간 손해배상금 4,000만 원 전액을 인정받은 사례</span>
                 <i class="fas fa-arrow-right rarr"></i>
             </a>
             <a class="rrow" href="https://blog.naver.com/cheong_byeon/224140679442" target="_blank" rel="noopener">
@@ -334,6 +350,23 @@
                 <span class="rtitle">증거보전절차를 활용하여 호텔 CCTV 영상을 확보한 사례</span>
                 <i class="fas fa-arrow-right rarr"></i>
             </a>
+                </div>
+            </div>
+            <div>
+                <p class="rgh">양육비 · 상속</p>
+                <div class="space-y-4">
+            <a class="rrow" href="https://blog.naver.com/cheong_byeon/224234824090" target="_blank" rel="noopener">
+                <span class="rbadge">감액 성공</span>
+                <span class="rtitle">월 250만 원의 양육비 청구에 대응하여 월 90만 원으로 결정된 사례</span>
+                <i class="fas fa-arrow-right rarr"></i>
+            </a>
+            <a class="rrow" href="https://blog.naver.com/cheong_byeon/224181387204" target="_blank" rel="noopener">
+                <span class="rbadge">심판 수리</span>
+                <span class="rtitle">상속 채무를 뒤늦게 알게 된 상속인을 대리하여 특별한정승인 심판이 수리된 사례</span>
+                <i class="fas fa-arrow-right rarr"></i>
+            </a>
+                </div>
+            </div>
         </div>
         <p class="text-center text-gray-400 text-sm mt-8 break-keep">각 사건의 구체적인 쟁점과 청변의 조력 과정은 성공사례 페이지에서 확인하실 수 있습니다.</p>
         <div class="text-center mt-5">
