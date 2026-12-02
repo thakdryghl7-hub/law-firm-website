@@ -7,6 +7,7 @@ import json, io, re, os, html as H, sys, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today().isoformat()
 SITE = 'https://cheongbyeon.co.kr'
+BIZ_ADDR = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'content/business-info.json'), encoding='utf-8'))['address_display']
 
 OK_STATUS = {'approved', 'copy_completed', 'copy_completed_source_limited'}
 
@@ -126,7 +127,8 @@ def build_list_ld(f, cases):
       "@type": "CollectionPage",
       "name": "%s - 법률사무소 청변",
       "url": "%s/%s",
-      "description": "법률사무소 청변이 수행한 이혼·가사 사건의 실제 수행 기록",
+      "about": {"@id": "https://cheongbyeon.co.kr/#office"},
+      "description": "법률사무소 청변이 수행한 실제 사건 수행 기록 — %s",
       "mainEntity": {
         "@type": "ItemList",
         "numberOfItems": %d,
@@ -135,7 +137,7 @@ def build_list_ld(f, cases):
         ]
       }
     }
-    </script>''' % (f['list_label'], SITE, f['list_page'], len(cases), items)
+    </script>''' % (f['list_label'], SITE, f['list_page'], f['list_label'], len(cases), items)
 
 # ──────────────────────────── 상세 페이지 ────────────────────────────
 DETAIL_TMPL = '''<!DOCTYPE html>
@@ -310,7 +312,7 @@ function cb_naverLead(label) {{
 </section>
 
 <footer class="bg-slate-900 text-slate-500 py-10 px-6 text-center text-sm">
-    <p class="text-slate-400">법률사무소 청변 · 인천광역시 서해구 가정로 451, 벨라미센텀시티2차 741호</p>
+    <p class="text-slate-400">법률사무소 청변 · <a href="/index.html#location" class="hover:text-white transition">{biz_addr}</a></p>
     <p class="mt-1">대표변호사: 김성찬 | 광고책임변호사: 김성찬 | 사업자등록번호: 595-78-00598</p>
     <p class="mt-3 text-[13px]">© 2026 Law Firm CheongByeon. All rights reserved.</p>
 </footer>
@@ -350,8 +352,8 @@ def build_detail(c, f, cases):
                 "image": '%s/%s' % (SITE, img),
                 "inLanguage": "ko",
                 "about": c['type_label'],
-                "author": {"@type": "LegalService", "name": "법률사무소 청변", "url": SITE + '/'},
-                "publisher": {"@type": "LegalService", "name": "법률사무소 청변", "url": SITE + '/'},
+                "author": {"@type": "LegalService", "@id": SITE + '/#office', "name": "법률사무소 청변", "url": SITE + '/'},
+                "publisher": {"@type": "LegalService", "@id": SITE + '/#office', "name": "법률사무소 청변", "url": SITE + '/'},
                 "mainEntityOfPage": url
             },
             {
@@ -376,7 +378,7 @@ def build_detail(c, f, cases):
         kind=kind_of(c['badge']), img=img, img_alt=esc(img_alt), related=related,
         pillar_url=f['pillar']['url'], pillar_label=f['pillar']['label'],
         center_url=f['center']['url'], center_label=f['center']['label'],
-        lead_label=f['lead_label'], **f['colors']
+        lead_label=f['lead_label'], biz_addr=BIZ_ADDR, **f['colors']
     )
 
 # ──────────────────────────── 실행 ────────────────────────────

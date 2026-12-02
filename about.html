@@ -170,6 +170,117 @@ function cb_naverLead(label) {
     } catch (e) {}
 }
 </script>
+<!-- BIZ-LD:BEGIN -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://cheongbyeon.co.kr/#kim-sungchan",
+          "name": "김성찬",
+          "jobTitle": "대표변호사",
+          "image": "https://cheongbyeon.co.kr/%EB%B3%80%ED%98%B8%EC%82%AC_%ED%94%84%EB%A1%9C%ED%95%84.jpg",
+          "url": "https://cheongbyeon.co.kr/about.html#kim",
+          "worksFor": {
+            "@type": "LegalService",
+            "@id": "https://cheongbyeon.co.kr/#office",
+            "name": "법률사무소 청변",
+            "url": "https://cheongbyeon.co.kr/"
+          },
+          "alumniOf": [
+            {
+              "@type": "EducationalOrganization",
+              "name": "인하대학교 법학전문대학원"
+            },
+            {
+              "@type": "EducationalOrganization",
+              "name": "인하대학교 아태물류학부"
+            }
+          ],
+          "knowsAbout": [
+            "학교폭력",
+            "형사",
+            "부동산",
+            "행정"
+          ],
+          "description": "법률사무소 청변 대표변호사. 인천광역시교육청 학교폭력 제로센터 법률지원단 위촉위원, 제12기 인천광역시 시민감사관, 인천지방법원 국선변호인, 인천가정법원 국선보조인, 대법원 국선변호인으로 활동하고 있습니다.",
+          "memberOf": [
+            {
+              "@type": "Organization",
+              "name": "인천광역시교육청 학교폭력 제로센터 법률지원단"
+            }
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://cheongbyeon.co.kr/#kim-sumin",
+          "name": "김수민",
+          "jobTitle": "변호사",
+          "image": "https://cheongbyeon.co.kr/%EA%B9%80%EC%88%98%EB%AF%BC_%ED%94%84%EB%A1%9C%ED%95%84.jpg",
+          "url": "https://cheongbyeon.co.kr/about.html#sumin",
+          "worksFor": {
+            "@type": "LegalService",
+            "@id": "https://cheongbyeon.co.kr/#office",
+            "name": "법률사무소 청변",
+            "url": "https://cheongbyeon.co.kr/"
+          },
+          "alumniOf": [
+            {
+              "@type": "EducationalOrganization",
+              "name": "인하대학교 법학전문대학원"
+            },
+            {
+              "@type": "EducationalOrganization",
+              "name": "고려대학교 미디어학부"
+            }
+          ],
+          "knowsAbout": [
+            "이혼",
+            "가사",
+            "상속",
+            "민사"
+          ],
+          "description": "법률사무소 청변 소속변호사. 인천지방검찰청 피해자 국선변호사, 인천광역시 시민감사관, 인천 공동주택관리지원위원회 위원, 인천 서구 정보공개심의위원회 위원으로 활동하고 있습니다."
+        },
+        {
+          "@type": "LegalService",
+          "@id": "https://cheongbyeon.co.kr/#office",
+          "name": "법률사무소 청변",
+          "url": "https://cheongbyeon.co.kr/",
+          "image": "https://cheongbyeon.co.kr/og-image.png",
+          "telephone": "+82-10-9911-2793",
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "KR",
+            "addressRegion": "인천광역시",
+            "addressLocality": "서해구",
+            "streetAddress": "가정로 451, 벨라미센텀시티2차 741호",
+            "postalCode": "22832"
+          },
+          "hasMap": "https://map.naver.com/p/entry/place/2066065099",
+          "areaServed": {
+            "@type": "Country",
+            "name": "대한민국"
+          },
+          "sameAs": [
+            "https://blog.naver.com/cheong_byeon",
+            "http://pf.kakao.com/_zwxnAX",
+            "https://map.naver.com/p/entry/place/2066065099"
+          ],
+          "employee": [
+            {
+              "@id": "https://cheongbyeon.co.kr/#kim-sungchan"
+            },
+            {
+              "@id": "https://cheongbyeon.co.kr/#kim-sumin"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+<!-- BIZ-LD:END -->
 </head>
 <body class="bg-gray-50 text-gray-800">
 
@@ -393,7 +504,9 @@ function cb_naverLead(label) {
             <div class="col-span-1 md:col-span-2 space-y-6">
                 <img src="로고 세로.png" alt="법률사무소 청변 로고" class="h-24 w-auto brightness-0 invert opacity-80 mx-auto md:mx-0">
                 <div class="space-y-2 text-sm leading-relaxed text-slate-400">
-                    <p>인천광역시 서해구 가정로 451, 벨라미센텀시티2차 741호</p>
+                    <!-- BIZ-NAP:BEGIN -->
+                    <p><a href="/index.html#location" class="hover:text-white transition">인천광역시 서해구 가정로 451, 벨라미센텀시티2차 741호</a></p>
+<!-- BIZ-NAP:END -->
                     <p>대표변호사: 김성찬 | 광고책임변호사: 김성찬</p>
                     <p>사업자등록번호: 595-78-00598</p>
                 </div>
