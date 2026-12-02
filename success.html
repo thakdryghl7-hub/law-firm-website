@@ -81,15 +81,15 @@
         /* ── 분야 카드: 메인 '청변의 업무분야'와 동일 톤 ── */
         .agrid{display:grid;grid-template-columns:1fr;gap:1.25rem}
         @media(min-width:768px){.agrid{grid-template-columns:1fr 1fr;gap:1.5rem}.acard.wide2{grid-column:span 2}}
-        .acard{display:block;position:relative;overflow:hidden;border:1px solid rgba(127,180,255,.22);background:rgba(255,255,255,.03);padding:2.1rem 2.1rem 1.8rem;min-height:13.5rem;text-decoration:none;transition:background .3s,border-color .3s,transform .3s}
-        .acard:hover{background:rgba(127,180,255,.08);border-color:rgba(127,180,255,.5);transform:translateY(-4px)}
-        .acard h2{color:#FFF;font-size:1.7rem;font-weight:800;letter-spacing:-.01em;font-family:'Noto Serif KR',serif;margin:0}
-        .acard .atags{color:#94A3B8;font-size:.9rem;font-weight:500;margin-top:.55rem;letter-spacing:.01em}
-        .acard .agnum{position:absolute;right:.7rem;bottom:-1.9rem;font-size:9rem;font-weight:900;line-height:1;letter-spacing:-.06em;color:rgba(127,180,255,.09);pointer-events:none;user-select:none;z-index:0}
-        .acard .amore{display:inline-flex;align-items:center;gap:.45rem;margin-top:2.6rem;color:#7FB4FF;font-weight:700;font-size:.95rem;position:relative;z-index:1}
+        .acard{display:block;position:relative;overflow:hidden;border:1px solid #E2E8F0;background:#FFF;border-radius:2px;padding:2.1rem 2.1rem 1.8rem;min-height:13.5rem;text-decoration:none;box-shadow:0 1px 2px rgba(15,23,42,.04),0 10px 24px -18px rgba(15,23,42,.12);transition:background .3s,border-color .3s,transform .3s,box-shadow .3s}
+        .acard:hover{border-color:rgba(30,58,138,.45);transform:translateY(-4px);box-shadow:0 2px 4px rgba(15,23,42,.05),0 18px 36px -18px rgba(15,23,42,.18)}
+        .acard h2{color:#0f172a;font-size:1.7rem;font-weight:800;letter-spacing:-.01em;font-family:'Noto Serif KR',serif;margin:0}
+        .acard .atags{color:#64748B;font-size:.9rem;font-weight:500;margin-top:.55rem;letter-spacing:.01em}
+        .acard .agnum{position:absolute;right:.7rem;bottom:-1.9rem;font-size:9rem;font-weight:900;line-height:1;letter-spacing:-.06em;color:rgba(10,25,47,.05);pointer-events:none;user-select:none;z-index:0}
+        .acard .amore{display:inline-flex;align-items:center;gap:.45rem;margin-top:2.6rem;color:#1E3A8A;font-weight:700;font-size:.95rem;position:relative;z-index:1}
         .acard .amore i{font-style:normal;transition:transform .3s}
         .acard:hover .amore i{transform:translateX(4px)}
-        .acard .aeng{position:absolute;top:2.1rem;right:2.1rem;color:rgba(127,180,255,.38);font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+        .acard .aeng{position:absolute;top:2.1rem;right:2.1rem;color:rgba(10,25,47,.3);font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
         @media(max-width:480px){.acard .aeng{display:none}}
         .acard .aover{position:absolute;inset:0;z-index:2;display:none;background:rgba(6,15,30,.92);flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;opacity:0;transition:opacity .35s ease}
         @media(hover:hover){
@@ -256,7 +256,7 @@ function cb_naverLead(label) {
 </nav>
 
 <!-- ═══ 분야별 성공사례 바로가기 ═══ -->
-<section class="bg-navy py-16 md:py-20 px-6">
+<section class="bg-white py-16 md:py-20 px-6">
     <div class="max-w-6xl mx-auto">
         <div class="agrid">
             <a class="acard" href="success-school.html">
@@ -300,7 +300,7 @@ function cb_naverLead(label) {
                 <span class="aover" aria-hidden="true"><span class="aplus">+</span><span class="atxt">노동·행정 성공사례 보기</span></span>
             </a>
         </div>
-        <p class="text-xs text-slate-500 mt-10 text-center break-keep">※ 각 사례는 개별 사건의 결과이며, 다른 사건에서 동일한 결과를 보장하지 않습니다.</p>
+        <p class="text-xs text-slate-400 mt-10 text-center break-keep">※ 각 사례는 개별 사건의 결과이며, 다른 사건에서 동일한 결과를 보장하지 않습니다.</p>
     </div>
 </section>
 
