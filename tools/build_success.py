@@ -49,13 +49,14 @@ def build_cards(cases):
             <span class="cimg">
                 <img src="%s" alt="%s" loading="lazy">
                 <span class="bdg">%s</span>
-                <span class="plus" aria-hidden="true">+</span>
             </span>
             <span class="meta">
                 <span class="no">Success Case %s</span>
                 <h2>%s</h2>
                 <span class="tp">%s</span>
+                <span class="mmore">사건 자세히 보기 +</span>
             </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
         </a>''' % (c['id'], ' '.join(c['filter_categories']), no,
                    c['image']['file'], esc(alt), esc(c['badge']), no, esc(c['title']), esc(c['type_label'])))
     return '        <div class="cgrid">\n' + '\n'.join(cards) + '\n        </div>'

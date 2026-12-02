@@ -94,12 +94,21 @@
         .scard .cimg{position:relative;background:#F6F8FB;aspect-ratio:1/1.18;padding:1.5rem 1.6rem;display:flex;align-items:flex-start;justify-content:center;border-bottom:1px solid #F1F5F9}
         .scard .cimg img{max-width:100%;max-height:100%;object-fit:contain;object-position:top;filter:drop-shadow(0 6px 16px rgba(15,23,42,.1))}
         .scard .bdg{position:absolute;top:0;right:0;z-index:2;background:linear-gradient(135deg,#be185d,#db2777);color:#fff;font-weight:800;font-size:.78rem;padding:.42rem .85rem;border-bottom-left-radius:.8rem}
-        .scard .plus{position:absolute;right:1rem;bottom:1rem;z-index:2;width:2.6rem;height:2.6rem;border-radius:999px;background:#0A192F;color:#fff;display:grid;place-items:center;font-size:1.25rem;font-weight:300;line-height:1;box-shadow:0 8px 18px rgba(10,25,47,.3)}
-        @media(hover:hover){.scard .plus{opacity:0;transform:scale(.85);transition:opacity .25s ease,transform .25s ease}.scard:hover .plus{opacity:1;transform:scale(1)}}
-        .scard .meta{padding:1.15rem 1.3rem 1.35rem}
-        .scard .no{font-weight:800;font-size:.68rem;letter-spacing:.16em;color:#ec4899;text-transform:uppercase}
+        .scard .meta{display:block;padding:1.15rem 1.3rem 1.35rem}
+        .scard .no{display:block;font-weight:800;font-size:.68rem;letter-spacing:.16em;color:#ec4899;text-transform:uppercase}
         .scard h2{font-size:1.02rem;font-weight:800;color:#0f172a;line-height:1.5;margin:.45rem 0 0;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:3.06em}
-        .scard .tp{margin-top:.5rem;font-size:.78rem;color:#94a3b8;font-weight:600}
+        .scard .tp{display:block;margin-top:.5rem;font-size:.78rem;color:#94a3b8;font-weight:600}
+        .scard .mmore{display:inline-flex;align-items:center;gap:.35rem;margin-top:.85rem;color:#be185d;font-weight:800;font-size:.82rem}
+        @media(hover:hover){.scard .mmore{display:none}}
+        /* 호버 시 전체 오버레이 — 메인 업무분야 카드와 동일 패턴 */
+        .scard .sover{position:absolute;inset:0;z-index:5;display:none;background:rgba(6,15,30,.9);flex-direction:column;align-items:center;justify-content:center;gap:1.05rem;opacity:0;transition:opacity .3s ease}
+        @media(hover:hover){
+          .scard .sover{display:flex}
+          .scard:hover .sover{opacity:1}
+          .scard .splus{width:3.5rem;height:3.5rem;border:1px solid rgba(249,168,212,.65);border-radius:999px;display:grid;place-items:center;color:#F9A8D4;font-size:1.5rem;font-weight:300;line-height:1;transform:scale(.7);transition:transform .4s cubic-bezier(.2,.7,.3,1.2)}
+          .scard:hover .splus{transform:scale(1)}
+          .scard .sover .stxt{color:#FFF;font-weight:700;font-size:.95rem;letter-spacing:.02em}
+        }
         .pgnav{display:flex;justify-content:center;gap:1rem;margin-top:3.2rem}
         .pgbtn{width:3rem;height:3rem;border-radius:999px;border:1.5px solid #E2E8F0;background:#fff;display:grid;place-items:center;color:#334155;text-decoration:none;font-size:1rem;transition:all .2s ease}
         .pgbtn:hover{border-color:#be185d;color:#be185d}
@@ -259,241 +268,261 @@ function cb_naverLead(label) {
             <span class="cimg">
                 <img src="77.jpg" alt="상간 위자료 1,500만 원 단독 부담, 구상금 책임비율 70% 인정 사건 증빙 이미지" loading="lazy">
                 <span class="bdg">70% 승소</span>
-                <span class="plus" aria-hidden="true">+</span>
             </span>
             <span class="meta">
                 <span class="no">Success Case 01</span>
                 <h2>상간 위자료 1,500만 원 단독 부담, 구상금 책임비율 70% 인정</h2>
                 <span class="tp">위자료 · 구상금</span>
+                <span class="mmore">사건 자세히 보기 +</span>
             </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
         </a>
         <a class="scard" href="/cases/family-02.html" data-cats="inherit" id="case-02">
             <span class="cimg">
                 <img src="78.jpg" alt="사망 직전 무단 계좌이체, 상속인 손해배상 청구 전부 인용 사건 증빙 이미지" loading="lazy">
                 <span class="bdg">전부승소</span>
-                <span class="plus" aria-hidden="true">+</span>
             </span>
             <span class="meta">
                 <span class="no">Success Case 02</span>
                 <h2>사망 직전 무단 계좌이체, 상속인 손해배상 청구 전부 인용</h2>
                 <span class="tp">상속 · 손해배상</span>
+                <span class="mmore">사건 자세히 보기 +</span>
             </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
         </a>
         <a class="scard" href="/cases/family-03.html" data-cats="divorce" id="case-03">
             <span class="cimg">
                 <img src="79.jpg" alt="연락이 끊긴 배우자 상대, 소장 접수 약 3개월 만에 이혼 판결 사건 증빙 이미지" loading="lazy">
                 <span class="bdg">이혼 판결</span>
-                <span class="plus" aria-hidden="true">+</span>
             </span>
             <span class="meta">
                 <span class="no">Success Case 03</span>
                 <h2>연락이 끊긴 배우자 상대, 소장 접수 약 3개월 만에 이혼 판결</h2>
                 <span class="tp">이혼</span>
+                <span class="mmore">사건 자세히 보기 +</span>
             </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
         </a>
         <a class="scard" href="/cases/family-04.html" data-cats="wira" id="case-04">
             <span class="cimg">
                 <img src="85.jpg" alt="숙박업소 CCTV, 수임 당일 신청하여 하루 만에 증거보전 인용 사건 증빙 이미지" loading="lazy">
                 <span class="bdg">증거보전 인용</span>
-                <span class="plus" aria-hidden="true">+</span>
             </span>
             <span class="meta">
                 <span class="no">Success Case 04</span>
                 <h2>숙박업소 CCTV, 수임 당일 신청하여 하루 만에 증거보전 인용</h2>
                 <span class="tp">상간 · 증거보전</span>
+                <span class="mmore">사건 자세히 보기 +</span>
             </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
         </a>
         <a class="scard" href="/cases/family-05.html" data-cats="divorce" id="case-05">
             <span class="cimg">
                 <img src="80.jpg" alt="10년간 별거한 의뢰인, 8억 원 이상의 재산분할 확보 사건 증빙 이미지" loading="lazy">
                 <span class="bdg">8억 분할</span>
-                <span class="plus" aria-hidden="true">+</span>
             </span>
             <span class="meta">
                 <span class="no">Success Case 05</span>
                 <h2>10년간 별거한 의뢰인, 8억 원 이상의 재산분할 확보</h2>
                 <span class="tp">이혼 · 재산분할</span>
+                <span class="mmore">사건 자세히 보기 +</span>
             </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
         </a>
         <a class="scard" href="/cases/family-06.html" data-cats="divorce" id="case-06">
             <span class="cimg">
                 <img src="81.jpg" alt="동의 없이 이루어진 혼인신고, 혼인무효 확인 판결 사건 증빙 이미지" loading="lazy">
                 <span class="bdg">혼인무효</span>
-                <span class="plus" aria-hidden="true">+</span>
             </span>
             <span class="meta">
                 <span class="no">Success Case 06</span>
                 <h2>동의 없이 이루어진 혼인신고, 혼인무효 확인 판결</h2>
                 <span class="tp">혼인무효</span>
+                <span class="mmore">사건 자세히 보기 +</span>
             </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
         </a>
         <a class="scard" href="/cases/family-07.html" data-cats="divorce" id="case-07">
             <span class="cimg">
                 <img src="82.jpg" alt="혼인 1년 미만 이혼, 위자료·혼수비 반환 기각 및 재산분할 감액 사건 증빙 이미지" loading="lazy">
                 <span class="bdg">재산분할</span>
-                <span class="plus" aria-hidden="true">+</span>
             </span>
             <span class="meta">
                 <span class="no">Success Case 07</span>
                 <h2>혼인 1년 미만 이혼, 위자료·혼수비 반환 기각 및 재산분할 감액</h2>
                 <span class="tp">이혼 · 재산분할</span>
+                <span class="mmore">사건 자세히 보기 +</span>
             </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
         </a>
         <a class="scard" href="/cases/family-08.html" data-cats="custody" id="case-08">
             <span class="cimg">
                 <img src="83.jpg" alt="월 250만 원의 임시양육비 청구, 월 90만 원으로 감액 사건 증빙 이미지" loading="lazy">
                 <span class="bdg">감액 성공</span>
-                <span class="plus" aria-hidden="true">+</span>
             </span>
             <span class="meta">
                 <span class="no">Success Case 08</span>
                 <h2>월 250만 원의 임시양육비 청구, 월 90만 원으로 감액</h2>
                 <span class="tp">이혼 · 양육비(사전처분)</span>
+                <span class="mmore">사건 자세히 보기 +</span>
             </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
         </a>
         <a class="scard" href="/cases/family-09.html" data-cats="wira" id="case-09">
             <span class="cimg">
                 <img src="84.jpg" alt="호텔 CCTV 증거보전, 신청 2일 만에 인용 결정 사건 증빙 이미지" loading="lazy">
                 <span class="bdg">증거보전 인용</span>
-                <span class="plus" aria-hidden="true">+</span>
             </span>
             <span class="meta">
                 <span class="no">Success Case 09</span>
                 <h2>호텔 CCTV 증거보전, 신청 2일 만에 인용 결정</h2>
                 <span class="tp">상간 · 증거보전</span>
+                <span class="mmore">사건 자세히 보기 +</span>
             </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
         </a>
         <a class="scard" href="/cases/family-10.html" data-cats="wira" id="case-10">
             <span class="cimg">
                 <img src="57.jpg" alt="상간 위자료 2,500만 원 강제조정에 이의, 4,000만 원 전액 인용 사건 증빙 이미지" loading="lazy">
                 <span class="bdg">전부 승소</span>
-                <span class="plus" aria-hidden="true">+</span>
             </span>
             <span class="meta">
                 <span class="no">Success Case 10</span>
                 <h2>상간 위자료 2,500만 원 강제조정에 이의, 4,000만 원 전액 인용</h2>
                 <span class="tp">위자료 · 상간소송</span>
+                <span class="mmore">사건 자세히 보기 +</span>
             </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
         </a>
         <a class="scard" href="/cases/family-11.html" data-cats="inherit" id="case-11">
             <span class="cimg">
                 <img src="34.jpg" alt="유류분반환 청구, 조정을 통해 9,000만 원 확보 사건 증빙 이미지" loading="lazy">
                 <span class="bdg">조정 성립</span>
-                <span class="plus" aria-hidden="true">+</span>
             </span>
             <span class="meta">
                 <span class="no">Success Case 11</span>
                 <h2>유류분반환 청구, 조정을 통해 9,000만 원 확보</h2>
                 <span class="tp">상속 · 유류분</span>
+                <span class="mmore">사건 자세히 보기 +</span>
             </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
         </a>
         <a class="scard" href="/cases/family-12.html" data-cats="inherit" id="case-12">
             <span class="cimg">
                 <img src="35.jpg" alt="사망 사실을 1년 뒤 알게 된 상속인, 특별한정승인 수리 사건 증빙 이미지" loading="lazy">
                 <span class="bdg">심판 수리</span>
-                <span class="plus" aria-hidden="true">+</span>
             </span>
             <span class="meta">
                 <span class="no">Success Case 12</span>
                 <h2>사망 사실을 1년 뒤 알게 된 상속인, 특별한정승인 수리</h2>
                 <span class="tp">상속 · 특별한정승인</span>
+                <span class="mmore">사건 자세히 보기 +</span>
             </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
         </a>
         <a class="scard" href="/cases/family-13.html" data-cats="divorce" id="case-13">
             <span class="cimg">
                 <img src="36.jpg" alt="배우자의 폭력에 따른 이혼, 위자료 및 재산분할 기여도 50% 인정 사건 증빙 이미지" loading="lazy">
                 <span class="bdg">전부 승소</span>
-                <span class="plus" aria-hidden="true">+</span>
             </span>
             <span class="meta">
                 <span class="no">Success Case 13</span>
                 <h2>배우자의 폭력에 따른 이혼, 위자료 및 재산분할 기여도 50% 인정</h2>
                 <span class="tp">이혼 · 재산분할</span>
+                <span class="mmore">사건 자세히 보기 +</span>
             </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
         </a>
         <a class="scard" href="/cases/family-14.html" data-cats="wira" id="case-14">
             <span class="cimg">
                 <img src="37.jpg" alt="상간 손해배상 청구, 위자료 3,000만 원 인정 사건 증빙 이미지" loading="lazy">
                 <span class="bdg">전부 승소</span>
-                <span class="plus" aria-hidden="true">+</span>
             </span>
             <span class="meta">
                 <span class="no">Success Case 14</span>
                 <h2>상간 손해배상 청구, 위자료 3,000만 원 인정</h2>
                 <span class="tp">위자료 · 상간소송</span>
+                <span class="mmore">사건 자세히 보기 +</span>
             </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
         </a>
         <a class="scard" href="/cases/family-15.html" data-cats="wira" id="case-15">
             <span class="cimg">
                 <img src="38.jpg" alt="상간 손해배상 소송 방어, 상대방 청구 전부 기각 사건 증빙 이미지" loading="lazy">
                 <span class="bdg">전부 기각</span>
-                <span class="plus" aria-hidden="true">+</span>
             </span>
             <span class="meta">
                 <span class="no">Success Case 15</span>
                 <h2>상간 손해배상 소송 방어, 상대방 청구 전부 기각</h2>
                 <span class="tp">상간소송 방어</span>
+                <span class="mmore">사건 자세히 보기 +</span>
             </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
         </a>
         <a class="scard" href="/cases/family-16.html" data-cats="etc" id="case-16">
             <span class="cimg">
                 <img src="39.jpg" alt="가족의 재산관리를 위한 성년후견 개시 및 후견인 선임 사건 증빙 이미지" loading="lazy">
                 <span class="bdg">선임 결정</span>
-                <span class="plus" aria-hidden="true">+</span>
             </span>
             <span class="meta">
                 <span class="no">Success Case 16</span>
                 <h2>가족의 재산관리를 위한 성년후견 개시 및 후견인 선임</h2>
                 <span class="tp">성년후견</span>
+                <span class="mmore">사건 자세히 보기 +</span>
             </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
         </a>
         <a class="scard" href="/cases/family-17.html" data-cats="etc" id="case-17">
             <span class="cimg">
                 <img src="40.jpg" alt="친양자입양 기각 이후 자녀의 성과 본 변경 허가 사건 증빙 이미지" loading="lazy">
                 <span class="bdg">허가 결정</span>
-                <span class="plus" aria-hidden="true">+</span>
             </span>
             <span class="meta">
                 <span class="no">Success Case 17</span>
                 <h2>친양자입양 기각 이후 자녀의 성과 본 변경 허가</h2>
                 <span class="tp">성본 변경</span>
+                <span class="mmore">사건 자세히 보기 +</span>
             </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
         </a>
         <a class="scard" href="/cases/family-18.html" data-cats="inherit" id="case-18">
             <span class="cimg">
                 <img src="41.jpg" alt="부모님의 6,600만 원대 상속채무, 한정승인 심판 수리 사건 증빙 이미지" loading="lazy">
                 <span class="bdg">심판 수리</span>
-                <span class="plus" aria-hidden="true">+</span>
             </span>
             <span class="meta">
                 <span class="no">Success Case 18</span>
                 <h2>부모님의 6,600만 원대 상속채무, 한정승인 심판 수리</h2>
                 <span class="tp">상속 · 한정승인</span>
+                <span class="mmore">사건 자세히 보기 +</span>
             </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
         </a>
         <a class="scard" href="/cases/family-19.html" data-cats="divorce custody" id="case-19">
             <span class="cimg">
                 <img src="42.jpg" alt="이혼 소송에서 재산분할 기여도 70% 인정 및 친권·양육권 확보 사건 증빙 이미지" loading="lazy">
                 <span class="bdg">전부 승소</span>
-                <span class="plus" aria-hidden="true">+</span>
             </span>
             <span class="meta">
                 <span class="no">Success Case 19</span>
                 <h2>이혼 소송에서 재산분할 기여도 70% 인정 및 친권·양육권 확보</h2>
                 <span class="tp">이혼 · 재산분할 · 양육권</span>
+                <span class="mmore">사건 자세히 보기 +</span>
             </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
         </a>
         <a class="scard" href="/cases/family-20.html" data-cats="divorce custody" id="case-20">
             <span class="cimg">
                 <img src="43.jpg" alt="이혼 조정, 재산분할 50% 귀속 및 친권·양육권 합의 사건 증빙 이미지" loading="lazy">
                 <span class="bdg">조정 성립</span>
-                <span class="plus" aria-hidden="true">+</span>
             </span>
             <span class="meta">
                 <span class="no">Success Case 20</span>
                 <h2>이혼 조정, 재산분할 50% 귀속 및 친권·양육권 합의</h2>
                 <span class="tp">이혼 · 재산분할 · 양육권</span>
+                <span class="mmore">사건 자세히 보기 +</span>
             </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
         </a>
         </div>
 <!-- SUCCESS-CASES:END -->
