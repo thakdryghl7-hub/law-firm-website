@@ -69,6 +69,15 @@
         .swiper-scrollbar { background: rgba(0,0,0,0.05); height: 4px !important; }
         .swiper-scrollbar-drag { background: #cbd5e1; }
         .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border-width: 0; }
+        /* 판결문 카드 호버 오버레이 */
+        .judgment-img-wrapper{position:relative}
+        .jover{position:absolute;inset:0;z-index:2;background:rgba(10,25,47,.92);display:none;flex-direction:column;justify-content:center;gap:.7rem;padding:1.5rem;opacity:0;transition:opacity .3s ease}
+        @media(hover:hover){
+          .jover{display:flex}
+          .case-card:hover .jover{opacity:1}
+        }
+        .jover p{color:#E2E8F0;font-size:.95rem;line-height:1.75;word-break:keep-all}
+        .jover .jmore{color:#059669;font-weight:700;font-size:.85rem;filter:brightness(1.6)}
     </style>
 
     <script type="application/ld+json">
@@ -259,7 +268,190 @@ function cb_naverLead(label) {
         </div>
 
         <div class="swiper case-swiper swiper-container">
-            <div class="swiper-wrapper" id="swiper-wrapper"></div>
+            <div class="swiper-wrapper" id="swiper-wrapper">
+            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224493668033" target="_blank" rel="noopener" class="block h-full">
+                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
+                    <div class="judgment-img-wrapper">
+                        <img src="62.jpg" alt="학폭 70% 감액 판결문: 학폭 가해학생 민사 위자료 — 청구액 70% 기각 이끌어낸 방어" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=62.jpg'">
+                        <div class="result-badge theme-school">70% 감액</div>
+                        <div class="jover" aria-hidden="true"><p>학폭위 처분 이후 이어진 민사 손해배상 청구에서 과도한 청구 금액을 다투어 법원이 청구액의 70%를 기각 — 가해학생 측 부담 최소화</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
+                    </div>
+                    <div class="p-6 flex-grow text-left">
+                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #62</span>
+                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-emerald-700 transition-colors">학폭 가해학생 민사 위자료 — 청구액 70% 기각 이끌어낸 방어</h3>
+                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">학폭위 처분 이후 이어진 민사 손해배상 청구에서 과도한 청구 금액을 다투어 법원이 청구액의 70%를 기각 — 가해학생 측 부담 최소화</p>
+                    </div>
+                </article>
+            </a></div>
+            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224480994654" target="_blank" rel="noopener" class="block h-full">
+                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
+                    <div class="judgment-img-wrapper">
+                        <img src="63.jpg" alt="학폭 위자료 인정 판결문: 학교폭력 위자료 1,500만 원 — 가해학생 부모 책임까지 인정" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=63.jpg'">
+                        <div class="result-badge theme-school">위자료 인정</div>
+                        <div class="jover" aria-hidden="true"><p>피해학생 측 대리로 민사 조정에서 가해학생과 그 부모의 공동 책임을 물어 위자료 1,500만 원 조정 성립</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
+                    </div>
+                    <div class="p-6 flex-grow text-left">
+                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #63</span>
+                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-emerald-700 transition-colors">학교폭력 위자료 1,500만 원 — 가해학생 부모 책임까지 인정</h3>
+                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">피해학생 측 대리로 민사 조정에서 가해학생과 그 부모의 공동 책임을 물어 위자료 1,500만 원 조정 성립</p>
+                    </div>
+                </article>
+            </a></div>
+            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224439290470" target="_blank" rel="noopener" class="block h-full">
+                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
+                    <div class="judgment-img-wrapper">
+                        <img src="61.jpg" alt="학폭 증거보전 인용 판결문: 학교가 CCTV 열람 거부 — 법원 증거보전으로 삭제 전 확보" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=61.jpg'">
+                        <div class="result-badge theme-school">증거보전 인용</div>
+                        <div class="jover" aria-hidden="true"><p>CCTV 보존기간 30일이 임박한 상황에서 법원 증거보전 신청 인용 — 학폭위 심의 전 핵심 영상 증거 확보</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
+                    </div>
+                    <div class="p-6 flex-grow text-left">
+                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #61</span>
+                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-emerald-700 transition-colors">학교가 CCTV 열람 거부 — 법원 증거보전으로 삭제 전 확보</h3>
+                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">CCTV 보존기간 30일이 임박한 상황에서 법원 증거보전 신청 인용 — 학폭위 심의 전 핵심 영상 증거 확보</p>
+                    </div>
+                </article>
+            </a></div>
+            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224384763336" target="_blank" rel="noopener" class="block h-full">
+                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
+                    <div class="judgment-img-wrapper">
+                        <img src="60.jpg" alt="학폭 3호 처분 판결문: 초등학교 피해학생 측 대리 — 가해학생 3호(학교봉사) 처분" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=60.jpg'">
+                        <div class="result-badge theme-school">3호 처분</div>
+                        <div class="jover" aria-hidden="true"><p>초등 신체폭력 사안에서 피해학생 측 대리 — 가해학생에 2호(접촉·협박·보복 금지)·3호(학교봉사)·특별교육 처분 도출, 상대방의 맞신고는 전부 '학교폭력 아님' 결정</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
+                    </div>
+                    <div class="p-6 flex-grow text-left">
+                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #60</span>
+                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-emerald-700 transition-colors">초등학교 피해학생 측 대리 — 가해학생 3호(학교봉사) 처분</h3>
+                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">초등 신체폭력 사안에서 피해학생 측 대리 — 가해학생에 2호(접촉·협박·보복 금지)·3호(학교봉사)·특별교육 처분 도출, 상대방의 맞신고는 전부 '학교폭력 아님' 결정</p>
+                    </div>
+                </article>
+            </a></div>
+            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224312004496" target="_blank" rel="noopener" class="block h-full">
+                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
+                    <div class="judgment-img-wrapper">
+                        <img src="59.jpg" alt="학폭 8호 강제전학 판결문: 피해학생 측 대리 — 가해학생 제8호 강제전학 처분 인용" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=59.jpg'">
+                        <div class="result-badge theme-school">8호 강제전학</div>
+                        <div class="jover" aria-hidden="true"><p>장기간 다층적 학교폭력 사안에서 형사 고소 병행으로 객관적 증거를 확보하고 DM·녹취록·목격 학생 진술 등 다층 증거 제출 — 학폭위 가해학생 제8호 강제전학 처분 인용</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
+                    </div>
+                    <div class="p-6 flex-grow text-left">
+                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #59</span>
+                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-emerald-700 transition-colors">피해학생 측 대리 — 가해학생 제8호 강제전학 처분 인용</h3>
+                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">장기간 다층적 학교폭력 사안에서 형사 고소 병행으로 객관적 증거를 확보하고 DM·녹취록·목격 학생 진술 등 다층 증거 제출 — 학폭위 가해학생 제8호 강제전학 처분 인용</p>
+                    </div>
+                </article>
+            </a></div>
+            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224282076986" target="_blank" rel="noopener" class="block h-full">
+                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
+                    <div class="judgment-img-wrapper">
+                        <img src="52.jpg" alt="학폭 처분 도출 판결문: 사이버 따돌림·DM 소액 갈취 가해학생 4명 4호 처분 도출" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=52.jpg'">
+                        <div class="result-badge theme-school">처분 도출</div>
+                        <div class="jover" aria-hidden="true"><p>단체방 폭언과 DM 갈취 사안에서 사전조사 단계부터 밀착 조력하여 가해학생 4명 전원에 사회봉사·학교봉사 처분 도출</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
+                    </div>
+                    <div class="p-6 flex-grow text-left">
+                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #52</span>
+                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-emerald-700 transition-colors">사이버 따돌림·DM 소액 갈취 가해학생 4명 4호 처분 도출</h3>
+                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">단체방 폭언과 DM 갈취 사안에서 사전조사 단계부터 밀착 조력하여 가해학생 4명 전원에 사회봉사·학교봉사 처분 도출</p>
+                    </div>
+                </article>
+            </a></div>
+            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224280001158" target="_blank" rel="noopener" class="block h-full">
+                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
+                    <div class="judgment-img-wrapper">
+                        <img src="53.jpg" alt="학폭 처분 상향 판결문: 학교폭력 재심의를 통한 처분 상향 (1호 → 4호)" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=53.jpg'">
+                        <div class="result-badge theme-school">처분 상향</div>
+                        <div class="jover" aria-hidden="true"><p>솜방방이 1호 처분에 불복하여 행정소송 승소 후 재심의에서 가해학생 사회봉사 중징계 확정 — 행정소송·재심의 일괄 수행</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
+                    </div>
+                    <div class="p-6 flex-grow text-left">
+                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #53</span>
+                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-emerald-700 transition-colors">학교폭력 재심의를 통한 처분 상향 (1호 → 4호)</h3>
+                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">솜방방이 1호 처분에 불복하여 행정소송 승소 후 재심의에서 가해학생 사회봉사 중징계 확정 — 행정소송·재심의 일괄 수행</p>
+                    </div>
+                </article>
+            </a></div>
+            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224156959525" target="_blank" rel="noopener" class="block h-full">
+                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
+                    <div class="judgment-img-wrapper">
+                        <img src="54.jpg" alt="학폭 처분 취소 판결문: 가해학생에 대한 경미한 처분 취소" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=54.jpg'">
+                        <div class="result-badge theme-school">처분 취소</div>
+                        <div class="jover" aria-hidden="true"><p>인용률 17.5%의 학폭 행정소송에서 인천지방법원이 가해학생 서면사과 처분을 취소하는 승소 판결</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
+                    </div>
+                    <div class="p-6 flex-grow text-left">
+                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #54</span>
+                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-emerald-700 transition-colors">가해학생에 대한 경미한 처분 취소</h3>
+                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">인용률 17.5%의 학폭 행정소송에서 인천지방법원이 가해학생 서면사과 처분을 취소하는 승소 판결</p>
+                    </div>
+                </article>
+            </a></div>
+            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224140481263" target="_blank" rel="noopener" class="block h-full">
+                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
+                    <div class="judgment-img-wrapper">
+                        <img src="44.jpg" alt="학폭 처분 취소 판결문: 절차 하자를 이유로 한 학폭 처분 취소" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=44.jpg'">
+                        <div class="result-badge theme-school">처분 취소</div>
+                        <div class="jover" aria-hidden="true"><p>변호인 진술권 침해 바로잡아 학생의 불이익 제거</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
+                    </div>
+                    <div class="p-6 flex-grow text-left">
+                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #44</span>
+                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-emerald-700 transition-colors">절차 하자를 이유로 한 학폭 처분 취소</h3>
+                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">변호인 진술권 침해 바로잡아 학생의 불이익 제거</p>
+                    </div>
+                </article>
+            </a></div>
+            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224140510467" target="_blank" rel="noopener" class="block h-full">
+                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
+                    <div class="judgment-img-wrapper">
+                        <img src="56.jpg" alt="학폭 조치 없음 판결문: 스토킹 가해자 맞학폭 신고 방어 — 의뢰인 무혐의·가해자 처분" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=56.jpg'">
+                        <div class="result-badge theme-school">조치 없음</div>
+                        <div class="jover" aria-hidden="true"><p>보복성 맞신고에 대해 교사 상담의 정당성과 증거수집 권한을 입증, 가해자에 2호·3호 처분 도출하고 의뢰인은 조치 없음 결정</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
+                    </div>
+                    <div class="p-6 flex-grow text-left">
+                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #56</span>
+                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-emerald-700 transition-colors">스토킹 가해자 맞학폭 신고 방어 — 의뢰인 무혐의·가해자 처분</h3>
+                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">보복성 맞신고에 대해 교사 상담의 정당성과 증거수집 권한을 입증, 가해자에 2호·3호 처분 도출하고 의뢰인은 조치 없음 결정</p>
+                    </div>
+                </article>
+            </a></div>
+            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224140549300" target="_blank" rel="noopener" class="block h-full">
+                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
+                    <div class="judgment-img-wrapper">
+                        <img src="55.jpg" alt="학폭 조치 없음 판결문: 초등 4학년 억울한 학폭 누명 모든 혐의 \" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=55.jpg'">
+                        <div class="result-badge theme-school">조치 없음</div>
+                        <div class="jover" aria-hidden="true"><p>후드티 당김·청소 강요 등 부풀려진 신고에 대해 청소반장 정당 활동과 친구 간 일상 행위임을 입증하여 무혐의 결정</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
+                    </div>
+                    <div class="p-6 flex-grow text-left">
+                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #55</span>
+                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-emerald-700 transition-colors">초등 4학년 억울한 학폭 누명 모든 혐의 \</h3>
+                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">후드티 당김·청소 강요 등 부풀려진 신고에 대해 청소반장 정당 활동과 친구 간 일상 행위임을 입증하여 무혐의 결정</p>
+                    </div>
+                </article>
+            </a></div>
+            <div class="swiper-slide h-auto">
+                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
+                    <div class="judgment-img-wrapper">
+                        <img src="46.jpg" alt="학폭 조치 없음 판결문: 학폭위 증거불충분 무죄 결정" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=46.jpg'">
+                        <div class="result-badge theme-school">조치 없음</div>
+                        <div class="jover" aria-hidden="true"><p>쌍방 신고 사건에서 의뢰 학생의 일방적 무고함 입증</p></div>
+                    </div>
+                    <div class="p-6 flex-grow text-left">
+                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #46</span>
+                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-emerald-700 transition-colors">학폭위 증거불충분 무죄 결정</h3>
+                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">쌍방 신고 사건에서 의뢰 학생의 일방적 무고함 입증</p>
+                    </div>
+                </article>
+            </div>
+            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224140531487" target="_blank" rel="noopener" class="block h-full">
+                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
+                    <div class="judgment-img-wrapper">
+                        <img src="50.jpg" alt="학폭 기소유예 판결문: 학교폭력 관련 폭행 형사 고소 사건 불기소" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=50.jpg'">
+                        <div class="result-badge theme-school">기소유예</div>
+                        <div class="jover" aria-hidden="true"><p>피의사실은 인정되나 초범인 소년범의 반성과 피해 경미성을 소명하여 교육조건부 선처 도출</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
+                    </div>
+                    <div class="p-6 flex-grow text-left">
+                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #50</span>
+                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-emerald-700 transition-colors">학교폭력 관련 폭행 형사 고소 사건 불기소</h3>
+                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">피의사실은 인정되나 초범인 소년범의 반성과 피해 경미성을 소명하여 교육조건부 선처 도출</p>
+                    </div>
+                </article>
+            </a></div>
+            </div>
             <div class="swiper-scrollbar mt-12"></div>
             <div class="swiper-pagination md:hidden mt-10"></div>
         </div>
@@ -566,42 +758,6 @@ function cb_naverLead(label) {
 
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 <script>
-    const cases = [
-        { id: '62', date: '2026년 11월', badge: '70% 감액', link: 'https://blog.naver.com/cheong_byeon/224493668033', title: "학폭 가해학생 민사 위자료 — 청구액 70% 기각 이끌어낸 방어", desc: "학폭위 처분 이후 이어진 민사 손해배상 청구에서 과도한 청구 금액을 다투어 법원이 청구액의 70%를 기각 — 가해학생 측 부담 최소화" },
-        { id: '63', date: '2026년 11월', badge: '위자료 인정', link: 'https://blog.naver.com/cheong_byeon/224480994654', title: "학교폭력 위자료 1,500만 원 — 가해학생 부모 책임까지 인정", desc: "피해학생 측 대리로 민사 조정에서 가해학생과 그 부모의 공동 책임을 물어 위자료 1,500만 원 조정 성립" },
-        { id: '61', date: '2026년 10월', badge: '증거보전 인용', link: 'https://blog.naver.com/cheong_byeon/224439290470', title: "학교가 CCTV 열람 거부 — 법원 증거보전으로 삭제 전 확보", desc: "CCTV 보존기간 30일이 임박한 상황에서 법원 증거보전 신청 인용 — 학폭위 심의 전 핵심 영상 증거 확보" },
-        { id: '60', badge: '3호 처분', link: 'https://blog.naver.com/cheong_byeon/224384763336', title: "초등학교 피해학생 측 대리 — 가해학생 3호(학교봉사) 처분", desc: "초등 신체폭력 사안에서 피해학생 측 대리 — 가해학생에 2호(접촉·협박·보복 금지)·3호(학교봉사)·특별교육 처분 도출, 상대방의 맞신고는 전부 '학교폭력 아님' 결정" },
-        { id: '59', badge: '8호 강제전학', link: 'https://blog.naver.com/cheong_byeon/224312004496', title: "피해학생 측 대리 — 가해학생 제8호 강제전학 처분 인용", desc: "장기간 다층적 학교폭력 사안에서 형사 고소 병행으로 객관적 증거를 확보하고 DM·녹취록·목격 학생 진술 등 다층 증거 제출 — 학폭위 가해학생 제8호 강제전학 처분 인용" },
-        { id: '52', badge: '처분 도출', link: 'https://blog.naver.com/cheong_byeon/224282076986', title: "사이버 따돌림·DM 소액 갈취 가해학생 4명 4호 처분 도출", desc: "단체방 폭언과 DM 갈취 사안에서 사전조사 단계부터 밀착 조력하여 가해학생 4명 전원에 사회봉사·학교봉사 처분 도출" },
-        { id: '53', badge: '처분 상향', link: 'https://blog.naver.com/cheong_byeon/224280001158', title: "학교폭력 재심의를 통한 처분 상향 (1호 → 4호)", desc: "솜방방이 1호 처분에 불복하여 행정소송 승소 후 재심의에서 가해학생 사회봉사 중징계 확정 — 행정소송·재심의 일괄 수행" },
-        { id: '54', badge: '처분 취소', link: 'https://blog.naver.com/cheong_byeon/224156959525', title: "가해학생에 대한 경미한 처분 취소", desc: "인용률 17.5%의 학폭 행정소송에서 인천지방법원이 가해학생 서면사과 처분을 취소하는 승소 판결" },
-        { id: '44', badge: '처분 취소', link: 'https://blog.naver.com/cheong_byeon/224140481263', title: "절차 하자를 이유로 한 학폭 처분 취소", desc: "변호인 진술권 침해 바로잡아 학생의 불이익 제거" },
-        { id: '56', badge: '조치 없음', link: 'https://blog.naver.com/cheong_byeon/224140510467', title: "스토킹 가해자 맞학폭 신고 방어 — 의뢰인 무혐의·가해자 처분", desc: "보복성 맞신고에 대해 교사 상담의 정당성과 증거수집 권한을 입증, 가해자에 2호·3호 처분 도출하고 의뢰인은 조치 없음 결정" },
-        { id: '55', badge: '조치 없음', link: 'https://blog.naver.com/cheong_byeon/224140549300', title: "초등 4학년 억울한 학폭 누명 모든 혐의 \"학교폭력 아님\"", desc: "후드티 당김·청소 강요 등 부풀려진 신고에 대해 청소반장 정당 활동과 친구 간 일상 행위임을 입증하여 무혐의 결정" },
-        { id: '46', badge: '조치 없음', title: "학폭위 증거불충분 무죄 결정", desc: "쌍방 신고 사건에서 의뢰 학생의 일방적 무고함 입증" },
-        { id: '50', badge: '기소유예', link: 'https://blog.naver.com/cheong_byeon/224140531487', title: "학교폭력 관련 폭행 형사 고소 사건 불기소", desc: "피의사실은 인정되나 초범인 소년범의 반성과 피해 경미성을 소명하여 교육조건부 선처 도출" }
-    ];
-
-    const wrapper = document.getElementById('swiper-wrapper');
-    cases.forEach(item => {
-        const numId = Number(item.id);
-        const card = `
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="${numId}.jpg" alt="학폭 ${item.badge} 판결문: ${item.title}" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=${numId}.jpg'">
-                        <div class="result-badge theme-school">${item.badge}</div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #${item.id}</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-emerald-700 transition-colors">${item.title}</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">${item.desc}</p>
-                    </div>
-                </article>`;
-        wrapper.innerHTML += `
-            <div class="swiper-slide h-auto">
-                ${item.link ? `<a href="${item.link}" target="_blank" rel="noopener" class="block h-full">${card}</a>` : card}
-            </div>`;
-    });
 
     new Swiper('.case-swiper', {
         slidesPerView: 2, spaceBetween: 15,

@@ -67,6 +67,15 @@
         .swiper-scrollbar { background: rgba(0,0,0,0.05); height: 4px !important; }
         .swiper-scrollbar-drag { background: #cbd5e1; }
         .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border-width: 0; }
+        /* 판결문 카드 호버 오버레이 */
+        .judgment-img-wrapper{position:relative}
+        .jover{position:absolute;inset:0;z-index:2;background:rgba(10,25,47,.92);display:none;flex-direction:column;justify-content:center;gap:.7rem;padding:1.5rem;opacity:0;transition:opacity .3s ease}
+        @media(hover:hover){
+          .jover{display:flex}
+          .case-card:hover .jover{opacity:1}
+        }
+        .jover p{color:#E2E8F0;font-size:.95rem;line-height:1.75;word-break:keep-all}
+        .jover .jmore{color:#d97706;font-weight:700;font-size:.85rem;filter:brightness(1.35)}
     </style>
 
     <script type="application/ld+json">
@@ -186,7 +195,92 @@ function cb_naverLead(label) {
         </div>
 
         <div class="swiper case-swiper swiper-container">
-            <div class="swiper-wrapper" id="swiper-wrapper"></div>
+            <div class="swiper-wrapper" id="swiper-wrapper">
+            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224456511424" target="_blank" rel="noopener" class="block h-full">
+                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
+                    <div class="judgment-img-wrapper">
+                        <img src="91.jpg" alt="노동 행정 불문 결정 판결문: 공무원 징계위원회 — '불문' 결정 방어" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=91.jpg'">
+                        <div class="result-badge theme-admin">불문 결정</div>
+                        <div class="jover" aria-hidden="true"><p>중징계 위기의 공무원 징계 사안에서 경위와 정상을 소명하여 징계 없는 불문 결정 이끌어냄</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
+                    </div>
+                    <div class="p-6 flex-grow text-left">
+                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #91</span>
+                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-amber-700 transition-colors">공무원 징계위원회 — '불문' 결정 방어</h3>
+                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">중징계 위기의 공무원 징계 사안에서 경위와 정상을 소명하여 징계 없는 불문 결정 이끌어냄</p>
+                    </div>
+                </article>
+            </a></div>
+            <div class="swiper-slide h-auto"><a href="https://blog.naver.com/cheong_byeon/224159334957" target="_blank" rel="noopener" class="block h-full">
+                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
+                    <div class="judgment-img-wrapper">
+                        <img src="45.jpg" alt="노동 행정 전부 기각 판결문: 간호사 직장 내 괴롭힘 손배 청구 방어" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=45.jpg'">
+                        <div class="result-badge theme-admin">전부 기각</div>
+                        <div class="jover" aria-hidden="true"><p>업무상 지시의 정당성 입증하여 병원 측 보호 성공</p><span class="jmore">사건 이야기 자세히 보기 →</span></div>
+                    </div>
+                    <div class="p-6 flex-grow text-left">
+                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #45</span>
+                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-amber-700 transition-colors">간호사 직장 내 괴롭힘 손배 청구 방어</h3>
+                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">업무상 지시의 정당성 입증하여 병원 측 보호 성공</p>
+                    </div>
+                </article>
+            </a></div>
+            <div class="swiper-slide h-auto">
+                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
+                    <div class="judgment-img-wrapper">
+                        <img src="47.jpg" alt="노동 행정 합의 성립 판결문: 산재 사망사고 유족 대리 2억 합의" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=47.jpg'">
+                        <div class="result-badge theme-admin">합의 성립</div>
+                        <div class="jover" aria-hidden="true"><p>건설현장 매몰 사고 유족 대리하여 회사와의 합의 성공</p></div>
+                    </div>
+                    <div class="p-6 flex-grow text-left">
+                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #47</span>
+                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-amber-700 transition-colors">산재 사망사고 유족 대리 2억 합의</h3>
+                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">건설현장 매몰 사고 유족 대리하여 회사와의 합의 성공</p>
+                    </div>
+                </article>
+            </div>
+            <div class="swiper-slide h-auto">
+                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
+                    <div class="judgment-img-wrapper">
+                        <img src="48.jpg" alt="노동 행정 처분 감경 판결문: 경찰공무원 징계 소청심사 감경" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=48.jpg'">
+                        <div class="result-badge theme-admin">처분 감경</div>
+                        <div class="jover" aria-hidden="true"><p>우월적 지위 이용 징계에서 20년 복무 정상 참작 성공</p></div>
+                    </div>
+                    <div class="p-6 flex-grow text-left">
+                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #48</span>
+                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-amber-700 transition-colors">경찰공무원 징계 소청심사 감경</h3>
+                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">우월적 지위 이용 징계에서 20년 복무 정상 참작 성공</p>
+                    </div>
+                </article>
+            </div>
+            <div class="swiper-slide h-auto">
+                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
+                    <div class="judgment-img-wrapper">
+                        <img src="49.jpg" alt="노동 행정 승인 결정 판결문: 근로복지공단 산재 요양급여 신청 승인" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=49.jpg'">
+                        <div class="result-badge theme-admin">승인 결정</div>
+                        <div class="jover" aria-hidden="true"><p>업무상 질병 및 사고로 고통받는 근로자를 대리하여 근로복지공단으로부터 요양신청 승인 결정을 이끌어냄</p></div>
+                    </div>
+                    <div class="p-6 flex-grow text-left">
+                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #49</span>
+                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-amber-700 transition-colors">근로복지공단 산재 요양급여 신청 승인</h3>
+                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">업무상 질병 및 사고로 고통받는 근로자를 대리하여 근로복지공단으로부터 요양신청 승인 결정을 이끌어냄</p>
+                    </div>
+                </article>
+            </div>
+            <div class="swiper-slide h-auto">
+                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
+                    <div class="judgment-img-wrapper">
+                        <img src="51.jpg" alt="노동 행정 전부 불성립 판결문: 공사 직원 사이 성희롱 및 2차 가해 신고 방어" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=51.jpg'">
+                        <div class="result-badge theme-admin">전부 불성립</div>
+                        <div class="jover" aria-hidden="true"><p>인천교통공사 성희롱 고충심의위원회에서 신고 내용의 허구성을 입증하여 성희롱 및 2차 가해 모두 불성립 결정 도출</p></div>
+                    </div>
+                    <div class="p-6 flex-grow text-left">
+                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #51</span>
+                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-amber-700 transition-colors">공사 직원 사이 성희롱 및 2차 가해 신고 방어</h3>
+                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">인천교통공사 성희롱 고충심의위원회에서 신고 내용의 허구성을 입증하여 성희롱 및 2차 가해 모두 불성립 결정 도출</p>
+                    </div>
+                </article>
+            </div>
+            </div>
             <div class="swiper-scrollbar mt-12"></div>
             <div class="swiper-pagination md:hidden mt-10"></div>
         </div>
@@ -232,33 +326,6 @@ function cb_naverLead(label) {
 
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 <script>
-    const cases = [
-        { id: '91', date: '2026년 10월', badge: '불문 결정', link: 'https://blog.naver.com/cheong_byeon/224456511424', title: "공무원 징계위원회 — '불문' 결정 방어", desc: "중징계 위기의 공무원 징계 사안에서 경위와 정상을 소명하여 징계 없는 불문 결정 이끌어냄" },
-        { id: '45', badge: '전부 기각', link: 'https://blog.naver.com/cheong_byeon/224159334957', title: "간호사 직장 내 괴롭힘 손배 청구 방어", desc: "업무상 지시의 정당성 입증하여 병원 측 보호 성공" },
-        { id: '47', badge: '합의 성립', title: "산재 사망사고 유족 대리 2억 합의", desc: "건설현장 매몰 사고 유족 대리하여 회사와의 합의 성공" },
-        { id: '48', badge: '처분 감경', title: "경찰공무원 징계 소청심사 감경", desc: "우월적 지위 이용 징계에서 20년 복무 정상 참작 성공" },
-        { id: '49', badge: '승인 결정', title: "근로복지공단 산재 요양급여 신청 승인", desc: "업무상 질병 및 사고로 고통받는 근로자를 대리하여 근로복지공단으로부터 요양신청 승인 결정을 이끌어냄" },
-        { id: '51', badge: '전부 불성립', title: "공사 직원 사이 성희롱 및 2차 가해 신고 방어", desc: "인천교통공사 성희롱 고충심의위원회에서 신고 내용의 허구성을 입증하여 성희롱 및 2차 가해 모두 불성립 결정 도출" }
-    ];
-
-    const wrapper = document.getElementById('swiper-wrapper');
-    cases.forEach(item => {
-        const numId = Number(item.id);
-        wrapper.innerHTML += `
-            <div class="swiper-slide h-auto">
-                <article class="case-card rounded-2xl overflow-hidden flex flex-col group">
-                    <div class="judgment-img-wrapper">
-                        <img src="${numId}.jpg" alt="노동 행정 ${item.badge} 판결문: ${item.title}" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=${numId}.jpg'">
-                        <div class="result-badge theme-admin">${item.badge}</div>
-                    </div>
-                    <div class="p-6 flex-grow text-left">
-                        <span class="text-slate-400 font-bold text-[10px] uppercase mb-1 block tracking-widest">Case #${item.id}</span>
-                        <h3 class="font-bold text-base md:text-xl mb-2 leading-tight break-keep text-slate-900 group-hover:text-amber-700 transition-colors">${item.title}</h3>
-                        <p class="text-slate-500 text-xs font-light leading-relaxed break-keep line-clamp-2">${item.desc}</p>
-                    </div>
-                </article>
-            </div>`;
-    });
 
     new Swiper('.case-swiper', {
         slidesPerView: 2, spaceBetween: 15,
