@@ -78,6 +78,44 @@
         .jover .jmore{color:#F9A8D4;font-weight:700;font-size:.85rem}
 
 
+
+        /* ── 세부 업무분야 검색 ── */
+        .tp-search{display:block;width:100%;max-width:34rem;margin:0 auto;border:1.5px solid #CBD5E1;border-radius:999px;padding:.85rem 1.4rem;font-size:1rem;color:#0f172a;background:#fff}
+        .tp-search:focus{outline:2px solid #1E3A8A;outline-offset:1px;border-color:#1E3A8A}
+        .tp-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-top:1.4rem}
+        @media(max-width:640px){.tp-chips{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:.4rem;-webkit-overflow-scrolling:touch}}
+        .tp-cbtn{flex:0 0 auto;border:1.5px solid #e2e8f0;background:#fff;color:#475569;font-weight:700;font-size:.84rem;padding:.45rem .95rem;border-radius:999px;cursor:pointer;transition:all .18s ease;letter-spacing:-.02em}
+        .tp-cbtn:hover{border-color:#94a3b8;color:#0f172a}
+        .tp-cbtn.active{background:#0A192F;border-color:#0A192F;color:#fff}
+        .tp-group{margin-top:2.4rem}
+        .tp-group[hidden]{display:none}
+        .tp-gh{font-size:1.02rem;font-weight:800;color:#0f172a;letter-spacing:-.02em;padding-bottom:.6rem;border-bottom:1.5px solid #E2E8F0;margin-bottom:1rem}
+        .tp-items{display:grid;grid-template-columns:1fr;gap:.6rem}
+        @media(min-width:768px){.tp-items{grid-template-columns:1fr 1fr;gap:.7rem 1rem;align-items:start}}
+        details.topic{background:#fff;border:1px solid #EDF1F6;border-radius:.8rem;box-shadow:0 1px 2px rgba(15,23,42,.03)}
+        details.topic[hidden]{display:none}
+        details.topic summary{display:flex;align-items:center;gap:.7rem;padding:.8rem 1.05rem;cursor:pointer;list-style:none;font-weight:700;font-size:.95rem;color:#0f172a;letter-spacing:-.02em}
+        details.topic summary::-webkit-details-marker{display:none}
+        details.topic summary::after{content:"+";margin-left:auto;color:#94a3b8;font-weight:400;font-size:1.05rem}
+        details.topic[open] summary::after{content:"−"}
+        details.topic .tn{word-break:keep-all}
+        .tbdg{flex:0 0 auto;font-size:.68rem;font-weight:800;padding:.2rem .55rem;border-radius:999px;letter-spacing:0}
+        .tbdg-case{background:#EFF6FF;color:#1E3A8A}
+        .tbdg-blog{background:#ECFDF5;color:#047857}
+        .tbdg-info{background:#F1F5F9;color:#64748B}
+        details.topic .tbody{padding:.2rem 1.05rem 1.05rem;border-top:1px dashed #EEF2F7;font-size:.88rem;color:#334155}
+        .tp-k{font-weight:800;font-size:.76rem;letter-spacing:.08em;color:#1E3A8A;margin-top:.8rem;text-transform:uppercase}
+        .tp-cases,.tp-blogs{margin:.35rem 0 0;padding-left:1.05rem;display:grid;gap:.3rem}
+        .tp-cases a{color:#0f172a;font-weight:600;text-decoration:none}
+        .tp-cases a:hover{color:#1E3A8A;text-decoration:underline}
+        .tp-blogs{margin-top:.55rem}
+        .tp-blogs a{color:#047857;font-weight:600;text-decoration:none}
+        .tp-blogs a:hover{text-decoration:underline}
+        .tp-note{margin-top:.55rem;font-size:.78rem;color:#94a3b8}
+        .tp-links{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.85rem}
+        .tp-chip{display:inline-block;border:1px solid #E2E8F0;background:#F8FAFC;color:#475569;font-size:.78rem;font-weight:700;padding:.3rem .75rem;border-radius:.5rem;text-decoration:none}
+        .tp-chip:hover{border-color:#1E3A8A;color:#1E3A8A}
+        #tp-empty{color:#94a3b8;text-align:center;padding:2.5rem 0}
         /* ── 분야 카드: 메인 '청변의 업무분야'와 동일 톤 ── */
         .agrid{display:grid;grid-template-columns:1fr;gap:1.25rem}
         @media(min-width:768px){.agrid{grid-template-columns:1fr 1fr;gap:1.5rem}.acard.wide2{grid-column:span 2}}
@@ -304,15 +342,821 @@ function cb_naverLead(label) {
     </div>
 </section>
 
-<!-- ═══ 관련 업무분야 · 전담센터 안내 ═══ -->
-<section class="py-16 bg-white border-t border-slate-100">
-    <div class="container mx-auto px-6 max-w-4xl text-center">
-        <h2 class="text-2xl md:text-3xl font-black text-slate-900 mb-4 break-keep">어떤 분야의 도움이 필요하신가요?</h2>
-        <p class="text-slate-500 break-keep mb-8">청변의 업무분야와 전담센터는 아래에서 확인하실 수 있습니다.</p>
-        <div class="flex flex-wrap justify-center gap-4">
-            <a href="index.html#areas" class="inline-block px-7 py-3.5 rounded-full bg-slate-900 text-white font-bold text-sm md:text-base hover:bg-slate-700 transition">청변 업무분야 보기</a>
-            <a href="https://school.cheongbyeon.co.kr/" target="_blank" rel="noopener" class="inline-block px-7 py-3.5 rounded-full border-2 border-slate-900 text-slate-900 font-bold text-sm md:text-base hover:bg-slate-100 transition">학교폭력 전담센터 바로가기</a>
+<!-- ═══ 세부 업무분야 검색 ═══ -->
+<section class="py-16 md:py-20 bg-gray-50 border-t border-slate-100" id="find">
+    <div class="container mx-auto px-6 max-w-6xl">
+        <div class="text-center mb-8">
+            <h2 class="text-2xl md:text-3xl font-black text-slate-900 break-keep">어떤 문제로 고민하고 계신가요?</h2>
+            <p class="text-slate-500 mt-3 break-keep">세부 업무분야를 검색하거나 선택하시면, 관련 성공사례와 법률정보를 바로 확인하실 수 있습니다.</p>
         </div>
+        <label for="tp-search" class="sr-only">세부 업무분야 검색</label>
+        <input type="search" id="tp-search" class="tp-search" placeholder="예: 재산분할, 전세사기, 학폭위, 음주운전, 소청심사 …" autocomplete="off">
+        <div class="tp-chips" id="tp-chips" role="group" aria-label="업무분야 대분류 선택">
+            <button type="button" class="tp-cbtn active" data-g="all">전체</button>
+<!-- PRACTICE-CHIPS:BEGIN -->
+            <button type="button" class="tp-cbtn" data-g="group-01">이혼·가족관계</button>
+            <button type="button" class="tp-cbtn" data-g="group-02">상속·후견</button>
+            <button type="button" class="tp-cbtn" data-g="group-03">부동산·임대차</button>
+            <button type="button" class="tp-cbtn" data-g="group-04">금전·손해배상</button>
+            <button type="button" class="tp-cbtn" data-g="group-05">형사범죄</button>
+            <button type="button" class="tp-cbtn" data-g="group-06">성범죄·스토킹</button>
+            <button type="button" class="tp-cbtn" data-g="group-07">학교폭력·소년사건</button>
+            <button type="button" class="tp-cbtn" data-g="group-08">노동·산업재해</button>
+            <button type="button" class="tp-cbtn" data-g="group-09">행정·공무원 징계</button>
+            <button type="button" class="tp-cbtn" data-g="group-10">증거확보·강제집행</button>
+            <button type="button" class="tp-cbtn" data-g="group-11">형사절차·피해자 대리</button>
+<!-- PRACTICE-CHIPS:END -->
+        </div>
+        <div id="tp-list">
+<!-- PRACTICE-TOPICS:BEGIN -->
+            <div class="tp-group" data-g="group-01">
+                <h3 class="tp-gh">이혼·가족관계</h3>
+                <div class="tp-items">
+                <details class="topic" data-keys="재판상이혼이혼소송배우자연락두절이혼·가족관계" data-g="group-01">
+                    <summary><span class="tn">재판상 이혼</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/family-03.html">연락이 끊긴 배우자 상대, 소장 접수 약 3개월 만에 이혼 판결</a></li><li><a href="/cases/family-05.html">10년간 별거한 의뢰인, 8억 원 이상의 재산분할 확보</a></li><li><a href="/cases/family-07.html">혼인 1년 미만 이혼, 위자료·혼수비 반환 기각 및 재산분할 감액</a></li><li><a href="/cases/family-13.html">배우자의 폭력에 따른 이혼, 위자료 및 재산분할 기여도 50% 인정</a></li><li><a href="/cases/family-19.html">이혼 소송에서 재산분할 기여도 70% 인정 및 친권·양육권 확보</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224429618138" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224323764141" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224268305965" target="_blank" rel="noopener">관련 블로그 글 보기 3 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="조정이혼이혼합의이혼조정이혼·가족관계" data-g="group-01">
+                    <summary><span class="tn">조정이혼</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/family-20.html">이혼 조정, 재산분할 50% 귀속 및 친권·양육권 합의</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="단기혼이혼신혼이혼이혼·가족관계" data-g="group-01">
+                    <summary><span class="tn">단기혼 이혼</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/family-07.html">혼인 1년 미만 이혼, 위자료·혼수비 반환 기각 및 재산분할 감액</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224268305965" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="장기별거이혼별거이혼·가족관계" data-g="group-01">
+                    <summary><span class="tn">장기별거 이혼</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/family-05.html">10년간 별거한 의뢰인, 8억 원 이상의 재산분할 확보</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224323764141" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="혼인무효무단혼인신고이혼·가족관계" data-g="group-01">
+                    <summary><span class="tn">혼인무효</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/family-06.html">동의 없이 이루어진 혼인신고, 혼인무효 확인 판결</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224300036696" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="재산분할재산나누기전업주부이혼·가족관계" data-g="group-01">
+                    <summary><span class="tn">재산분할</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/family-05.html">10년간 별거한 의뢰인, 8억 원 이상의 재산분할 확보</a></li><li><a href="/cases/family-07.html">혼인 1년 미만 이혼, 위자료·혼수비 반환 기각 및 재산분할 감액</a></li><li><a href="/cases/family-13.html">배우자의 폭력에 따른 이혼, 위자료 및 재산분할 기여도 50% 인정</a></li><li><a href="/cases/family-19.html">이혼 소송에서 재산분할 기여도 70% 인정 및 친권·양육권 확보</a></li><li><a href="/cases/family-20.html">이혼 조정, 재산분할 50% 귀속 및 친권·양육권 합의</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224323764141" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224268305965" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="이혼위자료배우자폭력이혼·가족관계" data-g="group-01">
+                    <summary><span class="tn">이혼 위자료</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/family-07.html">혼인 1년 미만 이혼, 위자료·혼수비 반환 기각 및 재산분할 감액</a></li><li><a href="/cases/family-13.html">배우자의 폭력에 따른 이혼, 위자료 및 재산분할 기여도 50% 인정</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224268305965" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="상간손해배상상간남상간녀외도불륜이혼·가족관계" data-g="group-01">
+                    <summary><span class="tn">상간 손해배상</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/family-10.html">상간 위자료 2,500만 원 강제조정에 이의, 4,000만 원 전액 인용</a></li><li><a href="/cases/family-14.html">상간 손해배상 청구, 위자료 3,000만 원 인정</a></li><li><a href="/cases/family-15.html">상간 손해배상 소송 방어, 상대방 청구 전부 기각</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224217027475" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="상간위자료구상금구상권이혼·가족관계" data-g="group-01">
+                    <summary><span class="tn">상간 위자료 구상금</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/family-01.html">상간 위자료 1,500만 원 단독 부담, 구상금 책임비율 70% 인정</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224476724814" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="친권자지정친권이혼·가족관계" data-g="group-01">
+                    <summary><span class="tn">친권자 지정</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/family-19.html">이혼 소송에서 재산분할 기여도 70% 인정 및 친권·양육권 확보</a></li><li><a href="/cases/family-20.html">이혼 조정, 재산분할 50% 귀속 및 친권·양육권 합의</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="양육권아이양육이혼·가족관계" data-g="group-01">
+                    <summary><span class="tn">양육권</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/family-19.html">이혼 소송에서 재산분할 기여도 70% 인정 및 친권·양육권 확보</a></li><li><a href="/cases/family-20.html">이혼 조정, 재산분할 50% 귀속 및 친권·양육권 합의</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="양육비양육비청구양육비감액임시양육비이혼·가족관계" data-g="group-01">
+                    <summary><span class="tn">양육비</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/family-08.html">월 250만 원의 임시양육비 청구, 월 90만 원으로 감액</a></li><li><a href="/cases/family-20.html">이혼 조정, 재산분할 50% 귀속 및 친권·양육권 합의</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224234824090" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="성본변경성씨변경자녀성변경이혼·가족관계" data-g="group-01">
+                    <summary><span class="tn">성본변경</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/family-17.html">친양자입양 기각 이후 자녀의 성과 본 변경 허가</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224249665110" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="친양자입양재혼입양이혼·가족관계" data-g="group-01">
+                    <summary><span class="tn">친양자입양</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/family-17.html">친양자입양 기각 이후 자녀의 성과 본 변경 허가</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224249665110" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="이혼반소유책배우자이혼·가족관계" data-g="group-01">
+                    <summary><span class="tn">이혼 반소</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/family-13.html">배우자의 폭력에 따른 이혼, 위자료 및 재산분할 기여도 50% 인정</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224158185096" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="면접교섭아이만남이혼·가족관계" data-g="group-01">
+                    <summary><span class="tn">면접교섭</span><span class="tbdg tbdg-info">법률정보</span></summary>
+                    <div class="tbody"><ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224465159378" target="_blank" rel="noopener">법률정보 글 보기 →</a></li></ul>
+                        <p class="tp-note">※ 수행 실적이 아닌 법률정보 안내입니다.</p></div>
+                </details>
+                <details class="topic" data-keys="가정폭력피해자보호주소비공개열람제한이혼·가족관계" data-g="group-01">
+                    <summary><span class="tn">가정폭력 피해자 보호</span><span class="tbdg tbdg-info">법률정보</span></summary>
+                    <div class="tbody"><ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224400054582" target="_blank" rel="noopener">법률정보 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224354702849" target="_blank" rel="noopener">법률정보 글 보기 2 →</a></li></ul>
+                        <p class="tp-note">※ 수행 실적이 아닌 법률정보 안내입니다.</p></div>
+                </details>
+                </div>
+            </div>
+            <div class="tp-group" data-g="group-02">
+                <h3 class="tp-gh">상속·후견</h3>
+                <div class="tp-items">
+                <details class="topic" data-keys="성년후견인선임후견인성년후견개시치매부모님상속·후견" data-g="group-02">
+                    <summary><span class="tn">성년후견인 선임</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/family-16.html">가족의 재산관리를 위한 성년후견 개시 및 후견인 선임</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224254405315" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="한정승인부모님빚상속채무상속·후견" data-g="group-02">
+                    <summary><span class="tn">한정승인</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/family-18.html">부모님의 6,600만 원대 상속채무, 한정승인 심판 수리</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="특별한정승인뒤늦게알게된상속빚상속·후견" data-g="group-02">
+                    <summary><span class="tn">특별한정승인</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/family-12.html">사망 사실을 1년 뒤 알게 된 상속인, 특별한정승인 수리</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224181387204" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="유류분반환유류분상속·후견" data-g="group-02">
+                    <summary><span class="tn">유류분반환</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/family-11.html">유류분반환 청구, 조정을 통해 9,000만 원 확보</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="상속재산무단인출사망직전계좌이체상속손해배상상속·후견" data-g="group-02">
+                    <summary><span class="tn">상속재산 무단인출</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/family-02.html">사망 직전 무단 계좌이체, 상속인 손해배상 청구 전부 인용</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224461957926" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="부모재산무단인출부모님돈빼돌림상속·후견" data-g="group-02">
+                    <summary><span class="tn">부모 재산 무단인출</span><span class="tbdg tbdg-blog">블로그 사례</span></summary>
+                    <div class="tbody"><ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224198325841" target="_blank" rel="noopener">블로그 수행 사례 보기 →</a></li></ul></div>
+                </details>
+                </div>
+            </div>
+            <div class="tp-group" data-g="group-03">
+                <h3 class="tp-gh">부동산·임대차</h3>
+                <div class="tp-items">
+                <details class="topic" data-keys="임대차보증금반환보증금반환전세금월세보증금부동산·임대차" data-g="group-03">
+                    <summary><span class="tn">임대차보증금 반환</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-04.html">임대차보증금 3.1억 무변론 판결 승소</a></li><li><a href="/cases/civil-12.html">빌라 전세사기 임대인들 공동책임 인정</a></li><li><a href="/cases/civil-19.html">임대차보증금 1.7억 원 반환 판결</a></li><li><a href="/cases/civil-20.html">임대차보증금 1.58억 원 반환 확정</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224161310262" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224140594093" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="전세사기깡통전세부동산·임대차" data-g="group-03">
+                    <summary><span class="tn">전세사기</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-12.html">빌라 전세사기 임대인들 공동책임 인정</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224161310262" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="상가임대차계약해지상가계약해지무효부동산·임대차" data-g="group-03">
+                    <summary><span class="tn">상가임대차 계약해지</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-10.html">인천관광공사 상대 임대차 확인 승소</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224143752723" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="건물인도·명도명도소송세입자퇴거부동산·임대차" data-g="group-03">
+                    <summary><span class="tn">건물인도·명도</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-15.html">건물인도 및 연체 차임 청구 전부 승소</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="연체차임밀린월세부동산·임대차" data-g="group-03">
+                    <summary><span class="tn">연체차임</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-15.html">건물인도 및 연체 차임 청구 전부 승소</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="소유권이전등기부동산등기부동산·임대차" data-g="group-03">
+                    <summary><span class="tn">소유권이전등기</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-16.html">소유권이전등기 청구 방어 승소</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="매도인하자담보책임아파트매매하자부동산·임대차" data-g="group-03">
+                    <summary><span class="tn">매도인 하자담보책임</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-06.html">아파트 매도 후 누수 — 하자담보책임 청구 방어</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224427491311" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="누수손해배상윗집누수수리비부동산·임대차" data-g="group-03">
+                    <summary><span class="tn">누수 손해배상</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-06.html">아파트 매도 후 누수 — 하자담보책임 청구 방어</a></li><li><a href="/cases/civil-07.html">윗집 누수 손해배상 — 수리비에 위자료까지 승소</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224427491311" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224292869100" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="지역주택조합분담금반환지주택가입계약무효부동산·임대차" data-g="group-03">
+                    <summary><span class="tn">지역주택조합 분담금 반환</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-01.html">지주택 가입계약 무효 및 1.4억 반환</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224150853438" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="공사대금공사비부동산·임대차" data-g="group-03">
+                    <summary><span class="tn">공사대금</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-03.html">공사대금 지체상금 90% 감액 방어</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="지체상금공사지연부동산·임대차" data-g="group-03">
+                    <summary><span class="tn">지체상금</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-03.html">공사대금 지체상금 90% 감액 방어</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="권리금분쟁상가권리금부동산·임대차" data-g="group-03">
+                    <summary><span class="tn">권리금 분쟁</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-11.html">영업양도 미해당 및 경업금지 방어</a></li><li><a href="/cases/criminal-08.html">권리금 사기 고소 대리 — 사기죄 검찰 송치</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224155849401" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224324811003" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="영업양도가게양도부동산·임대차" data-g="group-03">
+                    <summary><span class="tn">영업양도</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-11.html">영업양도 미해당 및 경업금지 방어</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224155849401" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="경업금지동종영업부동산·임대차" data-g="group-03">
+                    <summary><span class="tn">경업금지</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-11.html">영업양도 미해당 및 경업금지 방어</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224155849401" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="hug보증보험이행청구전세보증보험부동산·임대차" data-g="group-03">
+                    <summary><span class="tn">HUG 보증보험 이행청구</span><span class="tbdg tbdg-info">법률정보</span></summary>
+                    <div class="tbody"><ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224161310262" target="_blank" rel="noopener">법률정보 글 보기 →</a></li></ul>
+                        <p class="tp-note">※ 수행 실적이 아닌 법률정보 안내입니다.</p></div>
+                </details>
+                </div>
+            </div>
+            <div class="tp-group" data-g="group-04">
+                <h3 class="tp-gh">금전·손해배상</h3>
+                <div class="tp-items">
+                <details class="topic" data-keys="대여금빌려준돈차용증금전·손해배상" data-g="group-04">
+                    <summary><span class="tn">대여금</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-08.html">전 연인의 대여금·보관금 청구 방어 승소</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224273344637" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224208652364" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="약정금카톡금전약속금전·손해배상" data-g="group-04">
+                    <summary><span class="tn">약정금</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-05.html">카카오톡 금전 지급 약정 — 이행권고결정 확정</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224441557285" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="보관금반환맡긴돈금전·손해배상" data-g="group-04">
+                    <summary><span class="tn">보관금 반환</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-08.html">전 연인의 대여금·보관금 청구 방어 승소</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224273344637" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="부당이득반환부당이득금전·손해배상" data-g="group-04">
+                    <summary><span class="tn">부당이득반환</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-21.html">불법행위 부당이득금 손배 청구 방어</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224164333175" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="불법행위손해배상손배금전·손해배상" data-g="group-04">
+                    <summary><span class="tn">불법행위 손해배상</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-21.html">불법행위 부당이득금 손배 청구 방어</a></li><li><a href="/cases/family-02.html">사망 직전 무단 계좌이체, 상속인 손해배상 청구 전부 인용</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224164333175" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224461957926" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="사해행위취소재산빼돌림금전·손해배상" data-g="group-04">
+                    <summary><span class="tn">사해행위취소</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-02.html">사해행위취소 3.7억 청구 방어 승소</a></li><li><a href="/cases/civil-23.html">사해행위취소 피보전채권으로 가압류 인용</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224168576636" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224494972385" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="채무부존재확인빚이없다는확인금전·손해배상" data-g="group-04">
+                    <summary><span class="tn">채무부존재확인</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-13.html">보이스피싱 피해자 상대 채무부존재확인 청구 기각</a></li><li><a href="/cases/civil-17.html">차량 렌트/매입 대금 채무부존재 조정</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224431016484" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="청구이의강제집행금액감액금전·손해배상" data-g="group-04">
+                    <summary><span class="tn">청구이의</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-22.html">청구이의 항소심 판결 변경 (강제집행 금액 감액)</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="장기채무분쟁오래된빚금전·손해배상" data-g="group-04">
+                    <summary><span class="tn">장기 채무 분쟁</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-09.html">30년 전 채무 소장 — 소취하로 조기 종결</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224245597374" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="보이스피싱피해금통장대여계좌명의인금전·손해배상" data-g="group-04">
+                    <summary><span class="tn">보이스피싱 피해금</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-13.html">보이스피싱 피해자 상대 채무부존재확인 청구 기각</a></li><li><a href="/cases/civil-21.html">불법행위 부당이득금 손배 청구 방어</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224431016484" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224164333175" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="교통사고손해배상자동차사고금전·손해배상" data-g="group-04">
+                    <summary><span class="tn">교통사고 손해배상</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-14.html">자동차 교통사고 손해배상 청구 승소</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="차량렌트·매입대금렌터카대금금전·손해배상" data-g="group-04">
+                    <summary><span class="tn">차량 렌트·매입대금</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-17.html">차량 렌트/매입 대금 채무부존재 조정</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="합의서작성분쟁합의금전·손해배상" data-g="group-04">
+                    <summary><span class="tn">합의서 작성</span><span class="tbdg tbdg-info">법률정보</span></summary>
+                    <div class="tbody"><ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224195679957" target="_blank" rel="noopener">법률정보 글 보기 →</a></li></ul>
+                        <p class="tp-note">※ 수행 실적이 아닌 법률정보 안내입니다.</p></div>
+                </details>
+                </div>
+            </div>
+            <div class="tp-group" data-g="group-05">
+                <h3 class="tp-gh">형사범죄</h3>
+                <div class="tp-items">
+                <details class="topic" data-keys="사기사기죄형사범죄" data-g="group-05">
+                    <summary><span class="tn">사기</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-06.html">피해자 합의 거부 사기 사건 — 형사공탁으로 집행유예</a></li><li><a href="/cases/criminal-07.html">중고차 매매 사기 고소 — 혐의없음 불송치</a></li><li><a href="/cases/criminal-08.html">권리금 사기 고소 대리 — 사기죄 검찰 송치</a></li><li><a href="/cases/criminal-24.html">6,000만원대 사기 사건 고소 대리 성공</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224391047967" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224376552569" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224324811003" target="_blank" rel="noopener">관련 블로그 글 보기 3 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="중고차매매사기중고차사기형사범죄" data-g="group-05">
+                    <summary><span class="tn">중고차 매매사기</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-07.html">중고차 매매 사기 고소 — 혐의없음 불송치</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224376552569" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="권리금사기상가사기형사범죄" data-g="group-05">
+                    <summary><span class="tn">권리금 사기</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-08.html">권리금 사기 고소 대리 — 사기죄 검찰 송치</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224324811003" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="업무상배임배임형사범죄" data-g="group-05">
+                    <summary><span class="tn">업무상배임</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-15.html">6억대 업무상배임 항소심 집유 선고</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224189160001" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="보이스피싱현금인출책현금수거책형사범죄" data-g="group-05">
+                    <summary><span class="tn">보이스피싱 현금인출책</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-17.html">보이스피싱 현금인출책 실형 위기 방어</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="절도절도죄형사범죄" data-g="group-05">
+                    <summary><span class="tn">절도</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-22.html">단순 절도 범행 성실 반성 및 기소유예</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224172570435" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="특수재물손괴재물손괴형사범죄" data-g="group-05">
+                    <summary><span class="tn">특수재물손괴</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-25.html">음주운전 및 특수재물손괴 병합 집유</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="해외도박도박사이트형사범죄" data-g="group-05">
+                    <summary><span class="tn">해외도박</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-04.html">해외 도박사이트 고액 이용 — 기소유예 처분</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224476742960" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="외국환거래법위반세관현금형사범죄" data-g="group-05">
+                    <summary><span class="tn">외국환거래법 위반</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-10.html">인천공항 세관 압수 현금 — 가환부로 신속 반환</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224309780244" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="청소년보호법위반미성년자혼숙형사범죄" data-g="group-05">
+                    <summary><span class="tn">청소년보호법 위반</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-29.html">청소년보호법 위반 혐의 각하 종결</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224167798661" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="무고허위고소형사범죄" data-g="group-05">
+                    <summary><span class="tn">무고</span><span class="tbdg tbdg-blog">블로그 사례</span></summary>
+                    <div class="tbody"><ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224495087251" target="_blank" rel="noopener">블로그 수행 사례 보기 →</a></li></ul></div>
+                </details>
+                <details class="topic" data-keys="폭행폭행죄형사범죄" data-g="group-05">
+                    <summary><span class="tn">폭행</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/school-13.html">학교폭력 관련 폭행 형사사건, 교육조건부 기소유예</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224140531487" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224223724321" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/school.html">학교폭력 업무분야</a><a class="tp-chip" href="https://school.cheongbyeon.co.kr/" target="_blank" rel="noopener">학교폭력 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="협박협박죄형사범죄" data-g="group-05">
+                    <summary><span class="tn">협박</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-03.html">직장 내 명예훼손·모욕·협박 고소 전부 불송치</a></li><li><a href="/cases/criminal-16.html">강제추행 및 협박 혐의 경찰 단계 종결</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224490412751" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224153056576" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="명예훼손직장명예훼손형사범죄" data-g="group-05">
+                    <summary><span class="tn">명예훼손</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-03.html">직장 내 명예훼손·모욕·협박 고소 전부 불송치</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224490412751" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="모욕악플sns모욕형사범죄" data-g="group-05">
+                    <summary><span class="tn">모욕</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-02.html">X(트위터) 게시글 모욕죄 고소 — 혐의없음 불송치</a></li><li><a href="/cases/criminal-03.html">직장 내 명예훼손·모욕·협박 고소 전부 불송치</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224494967186" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224490412751" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="음주운전음주재범형사범죄" data-g="group-05">
+                    <summary><span class="tn">음주운전</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-12.html">음주 재범 0.2% 대인사고 — 위험운전치상 불기소·집행유예</a></li><li><a href="/cases/criminal-20.html">음주운전 치상 및 측정거부 실형 방어</a></li><li><a href="/cases/criminal-25.html">음주운전 및 특수재물손괴 병합 집유</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224250596275" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224495141651" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="음주측정거부측정거부형사범죄" data-g="group-05">
+                    <summary><span class="tn">음주측정거부</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-20.html">음주운전 치상 및 측정거부 실형 방어</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="위험운전치상음주대인사고형사범죄" data-g="group-05">
+                    <summary><span class="tn">위험운전치상</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-12.html">음주 재범 0.2% 대인사고 — 위험운전치상 불기소·집행유예</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224250596275" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="아동학대아동복지법교사아동학대형사범죄" data-g="group-05">
+                    <summary><span class="tn">아동학대</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-01.html">아동복지법위반(아동학대) 혐의없음 불송치</a></li><li><a href="/cases/criminal-21.html">아동복지시설 종사자 아동학대 기소유예</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224494983347" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224162703164" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                </div>
+            </div>
+            <div class="tp-group" data-g="group-06">
+                <h3 class="tp-gh">성범죄·스토킹</h3>
+                <div class="tp-items">
+                <details class="topic" data-keys="강제추행성추행성범죄·스토킹" data-g="group-06">
+                    <summary><span class="tn">강제추행</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-14.html">억울한 강제추행 혐의 불기소 처분</a></li><li><a href="/cases/criminal-16.html">강제추행 및 협박 혐의 경찰 단계 종결</a></li><li><a href="/cases/criminal-28.html">강제추행 혐의 공탁 및 선처 유도 성공</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224183624350" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224153056576" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="준강제추행준강제추행죄성범죄·스토킹" data-g="group-06">
+                    <summary><span class="tn">준강제추행</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-18.html">준강제추행 초범 성실 반성 기소유예</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="미성년자의제강간의제강간성범죄·스토킹" data-g="group-06">
+                    <summary><span class="tn">미성년자의제강간</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-19.html">미성년자의제강간 혐의 집행유예 선고</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="카메라등이용촬영카촬죄불법촬영성범죄·스토킹" data-g="group-06">
+                    <summary><span class="tn">카메라등이용촬영</span><span class="tbdg tbdg-blog">블로그 사례</span></summary>
+                    <div class="tbody"><ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224494978937" target="_blank" rel="noopener">블로그 수행 사례 보기 →</a></li></ul></div>
+                </details>
+                <details class="topic" data-keys="성적콘텐츠무단유포디지털성범죄영상유포성범죄·스토킹" data-g="group-06">
+                    <summary><span class="tn">성적 콘텐츠 무단유포</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-05.html">성인 콘텐츠 무단 유포자 고소 — 검찰 송치</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224440846904" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="통신매체이용음란통매음성범죄·스토킹" data-g="group-06">
+                    <summary><span class="tn">통신매체이용음란</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-27.html">통신매체이용음란 및 성착취물 방어</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224160261188" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="아동·청소년성착취물성착취물제작성범죄·스토킹" data-g="group-06">
+                    <summary><span class="tn">아동·청소년 성착취물</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-27.html">통신매체이용음란 및 성착취물 방어</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224160261188" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="공연음란공연음란죄성범죄·스토킹" data-g="group-06">
+                    <summary><span class="tn">공연음란</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-23.html">공연음란 사건 기소유예 처분 도출</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224177904353" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="스토킹접근금지이웃괴롭힘성범죄·스토킹" data-g="group-06">
+                    <summary><span class="tn">스토킹</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-13.html">헤어진 연인 스토킹 고소 — 송치 성공</a></li><li><a href="/cases/criminal-26.html">82회 스토킹 및 괴롭힘 혐의 송치</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224200245753" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224155073723" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="연인간스토킹전연인연락성범죄·스토킹" data-g="group-06">
+                    <summary><span class="tn">연인 간 스토킹</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-13.html">헤어진 연인 스토킹 고소 — 송치 성공</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224200245753" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="이웃간스토킹이웃갈등성범죄·스토킹" data-g="group-06">
+                    <summary><span class="tn">이웃 간 스토킹</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-26.html">82회 스토킹 및 괴롭힘 혐의 송치</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224155073723" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                </div>
+            </div>
+            <div class="tp-group" data-g="group-07">
+                <h3 class="tp-gh">학교폭력·소년사건</h3>
+                <div class="tp-items">
+                <details class="topic" data-keys="학교폭력피해학생대리학폭피해학교폭력·소년사건" data-g="group-07">
+                    <summary><span class="tn">학교폭력 피해학생 대리</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/school-02.html">학교폭력 손해배상 1,500만 원 지급 조정 성립</a></li><li><a href="/cases/school-03.html">학교 CCTV 열람 거부, 증거보전으로 삭제 전 영상 확보</a></li><li><a href="/cases/school-04.html">초등학교 신체폭력 인정 및 졸업 시까지 보복금지 조치</a></li><li><a href="/cases/school-05.html">지속적인 학교폭력 피해, 제8호 전학 조치</a></li><li><a href="/cases/school-06.html">사이버 따돌림·소액 갈취, 가해학생 4명에 사회봉사·학교봉사 조치</a></li><li><a href="/cases/school-07.html">학교폭력 행정소송 승소 후 재심의, 제1호에서 제4호로 상향</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224480994654" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224439290470" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224384763336" target="_blank" rel="noopener">관련 블로그 글 보기 3 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224312004496" target="_blank" rel="noopener">관련 블로그 글 보기 4 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224282076986" target="_blank" rel="noopener">관련 블로그 글 보기 5 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224280001158" target="_blank" rel="noopener">관련 블로그 글 보기 6 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/school.html">학교폭력 업무분야</a><a class="tp-chip" href="https://school.cheongbyeon.co.kr/" target="_blank" rel="noopener">학교폭력 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="학교폭력가해관련학생대리학폭신고당함학교폭력·소년사건" data-g="group-07">
+                    <summary><span class="tn">학교폭력 가해관련학생 대리</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/school-01.html">학교폭력 민사 위자료 청구액 약 70% 감액</a></li><li><a href="/cases/school-09.html">변호사 조력권 침해를 이유로 제4호 사회봉사 조치 취소</a></li><li><a href="/cases/school-10.html">스토킹성 학교폭력 맞신고 방어, 의뢰인 학교폭력 아님 결정</a></li><li><a href="/cases/school-11.html">초등학생 학교폭력 신고, 모든 신고 행위 학교폭력 아님 결정</a></li><li><a href="/cases/school-12.html">쌍방 학교폭력 신고 사건, 의뢰인 조치 없음 결정</a></li><li><a href="/cases/school-13.html">학교폭력 관련 폭행 형사사건, 교육조건부 기소유예</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224493668033" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224140481263" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224140510467" target="_blank" rel="noopener">관련 블로그 글 보기 3 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224140549300" target="_blank" rel="noopener">관련 블로그 글 보기 4 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224140531487" target="_blank" rel="noopener">관련 블로그 글 보기 5 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/school.html">학교폭력 업무분야</a><a class="tp-chip" href="https://school.cheongbyeon.co.kr/" target="_blank" rel="noopener">학교폭력 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="맞학교폭력맞학폭보복신고학교폭력·소년사건" data-g="group-07">
+                    <summary><span class="tn">맞학교폭력</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/school-04.html">초등학교 신체폭력 인정 및 졸업 시까지 보복금지 조치</a></li><li><a href="/cases/school-10.html">스토킹성 학교폭력 맞신고 방어, 의뢰인 학교폭력 아님 결정</a></li><li><a href="/cases/school-12.html">쌍방 학교폭력 신고 사건, 의뢰인 조치 없음 결정</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224384763336" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224140510467" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/school.html">학교폭력 업무분야</a><a class="tp-chip" href="https://school.cheongbyeon.co.kr/" target="_blank" rel="noopener">학교폭력 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="초등학생학교폭력초등학폭학교폭력·소년사건" data-g="group-07">
+                    <summary><span class="tn">초등학생 학교폭력</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/school-04.html">초등학교 신체폭력 인정 및 졸업 시까지 보복금지 조치</a></li><li><a href="/cases/school-11.html">초등학생 학교폭력 신고, 모든 신고 행위 학교폭력 아님 결정</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224384763336" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224140549300" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/school.html">학교폭력 업무분야</a><a class="tp-chip" href="https://school.cheongbyeon.co.kr/" target="_blank" rel="noopener">학교폭력 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="사이버학교폭력dm사이버따돌림학교폭력·소년사건" data-g="group-07">
+                    <summary><span class="tn">사이버 학교폭력</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/school-06.html">사이버 따돌림·소액 갈취, 가해학생 4명에 사회봉사·학교봉사 조치</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224282076986" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/school.html">학교폭력 업무분야</a><a class="tp-chip" href="https://school.cheongbyeon.co.kr/" target="_blank" rel="noopener">학교폭력 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="학교폭력금품갈취돈뺏김학교폭력·소년사건" data-g="group-07">
+                    <summary><span class="tn">학교폭력 금품갈취</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/school-06.html">사이버 따돌림·소액 갈취, 가해학생 4명에 사회봉사·학교봉사 조치</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224282076986" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/school.html">학교폭력 업무분야</a><a class="tp-chip" href="https://school.cheongbyeon.co.kr/" target="_blank" rel="noopener">학교폭력 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="학교폭력사안조사사전조사학교폭력·소년사건" data-g="group-07">
+                    <summary><span class="tn">학교폭력 사안조사</span><span class="tbdg tbdg-info">법률정보</span></summary>
+                    <div class="tbody"><ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224255103834" target="_blank" rel="noopener">법률정보 글 보기 →</a></li></ul>
+                        <p class="tp-note">※ 수행 실적이 아닌 법률정보 안내입니다.</p></div>
+                </details>
+                <details class="topic" data-keys="학교폭력대책심의위원회학폭위학교폭력·소년사건" data-g="group-07">
+                    <summary><span class="tn">학교폭력대책심의위원회</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/school-04.html">초등학교 신체폭력 인정 및 졸업 시까지 보복금지 조치</a></li><li><a href="/cases/school-05.html">지속적인 학교폭력 피해, 제8호 전학 조치</a></li><li><a href="/cases/school-06.html">사이버 따돌림·소액 갈취, 가해학생 4명에 사회봉사·학교봉사 조치</a></li><li><a href="/cases/school-11.html">초등학생 학교폭력 신고, 모든 신고 행위 학교폭력 아님 결정</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224384763336" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224312004496" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224282076986" target="_blank" rel="noopener">관련 블로그 글 보기 3 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224140549300" target="_blank" rel="noopener">관련 블로그 글 보기 4 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/school.html">학교폭력 업무분야</a><a class="tp-chip" href="https://school.cheongbyeon.co.kr/" target="_blank" rel="noopener">학교폭력 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="학교폭력행정심판학폭행심학교폭력·소년사건" data-g="group-07">
+                    <summary><span class="tn">학교폭력 행정심판</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/school-09.html">변호사 조력권 침해를 이유로 제4호 사회봉사 조치 취소</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224140481263" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/school.html">학교폭력 업무분야</a><a class="tp-chip" href="https://school.cheongbyeon.co.kr/" target="_blank" rel="noopener">학교폭력 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="학교폭력행정소송학폭행소학교폭력·소년사건" data-g="group-07">
+                    <summary><span class="tn">학교폭력 행정소송</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/school-07.html">학교폭력 행정소송 승소 후 재심의, 제1호에서 제4호로 상향</a></li><li><a href="/cases/school-08.html">피해학생 대리, 제1호 서면사과 조치 행정소송으로 취소</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224280001158" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224156959525" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/school.html">학교폭력 업무분야</a><a class="tp-chip" href="https://school.cheongbyeon.co.kr/" target="_blank" rel="noopener">학교폭력 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="학교폭력조치취소처분취소학교폭력·소년사건" data-g="group-07">
+                    <summary><span class="tn">학교폭력 조치 취소</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/school-08.html">피해학생 대리, 제1호 서면사과 조치 행정소송으로 취소</a></li><li><a href="/cases/school-09.html">변호사 조력권 침해를 이유로 제4호 사회봉사 조치 취소</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224156959525" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224140481263" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/school.html">학교폭력 업무분야</a><a class="tp-chip" href="https://school.cheongbyeon.co.kr/" target="_blank" rel="noopener">학교폭력 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="학교폭력조치상향처분상향학교폭력·소년사건" data-g="group-07">
+                    <summary><span class="tn">학교폭력 조치 상향</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/school-07.html">학교폭력 행정소송 승소 후 재심의, 제1호에서 제4호로 상향</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224280001158" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/school.html">학교폭력 업무분야</a><a class="tp-chip" href="https://school.cheongbyeon.co.kr/" target="_blank" rel="noopener">학교폭력 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="학교폭력전학조치8호강제전학학교폭력·소년사건" data-g="group-07">
+                    <summary><span class="tn">학교폭력 전학 조치</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/school-05.html">지속적인 학교폭력 피해, 제8호 전학 조치</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224312004496" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/school.html">학교폭력 업무분야</a><a class="tp-chip" href="https://school.cheongbyeon.co.kr/" target="_blank" rel="noopener">학교폭력 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="학교폭력손해배상학폭위자료학교폭력·소년사건" data-g="group-07">
+                    <summary><span class="tn">학교폭력 손해배상</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/school-01.html">학교폭력 민사 위자료 청구액 약 70% 감액</a></li><li><a href="/cases/school-02.html">학교폭력 손해배상 1,500만 원 지급 조정 성립</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224493668033" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224480994654" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/school.html">학교폭력 업무분야</a><a class="tp-chip" href="https://school.cheongbyeon.co.kr/" target="_blank" rel="noopener">학교폭력 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="가해학생부모손해배상책임부모책임학교폭력·소년사건" data-g="group-07">
+                    <summary><span class="tn">가해학생 부모 손해배상책임</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/school-02.html">학교폭력 손해배상 1,500만 원 지급 조정 성립</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224480994654" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/school.html">학교폭력 업무분야</a><a class="tp-chip" href="https://school.cheongbyeon.co.kr/" target="_blank" rel="noopener">학교폭력 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="학교폭력관련형사사건학폭폭행학교폭력·소년사건" data-g="group-07">
+                    <summary><span class="tn">학교폭력 관련 형사사건</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/school-13.html">학교폭력 관련 폭행 형사사건, 교육조건부 기소유예</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224140531487" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/school.html">학교폭력 업무분야</a><a class="tp-chip" href="https://school.cheongbyeon.co.kr/" target="_blank" rel="noopener">학교폭력 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="학교폭력집행정지생기부삭제학교폭력·소년사건" data-g="group-07">
+                    <summary><span class="tn">학교폭력 집행정지</span><span class="tbdg tbdg-info">법률정보</span></summary>
+                    <div class="tbody"><ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224353150843" target="_blank" rel="noopener">법률정보 글 보기 →</a></li></ul>
+                        <p class="tp-note">※ 수행 실적이 아닌 법률정보 안내입니다.</p></div>
+                </details>
+                <details class="topic" data-keys="소년보호사건소년법소년원학교폭력·소년사건" data-g="group-07">
+                    <summary><span class="tn">소년보호사건</span><span class="tbdg tbdg-blog">블로그 사례</span></summary>
+                    <div class="tbody"><ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224495109202" target="_blank" rel="noopener">블로그 수행 사례 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224285844065" target="_blank" rel="noopener">블로그 수행 사례 보기 2 →</a></li></ul></div>
+                </details>
+                <details class="topic" data-keys="소년분류심사원위탁접견학교폭력·소년사건" data-g="group-07">
+                    <summary><span class="tn">소년분류심사원</span><span class="tbdg tbdg-blog">블로그 사례</span></summary>
+                    <div class="tbody"><ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224495109202" target="_blank" rel="noopener">블로그 수행 사례 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224450081193" target="_blank" rel="noopener">블로그 수행 사례 보기 2 →</a></li></ul></div>
+                </details>
+                </div>
+            </div>
+            <div class="tp-group" data-g="group-08">
+                <h3 class="tp-gh">노동·산업재해</h3>
+                <div class="tp-items">
+                <details class="topic" data-keys="직장내괴롭힘간호사태움직장갑질노동·산업재해" data-g="group-08">
+                    <summary><span class="tn">직장 내 괴롭힘</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/admin-02.html">간호사 직장 내 괴롭힘 손해배상 3,100만 원 청구 전부 기각</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224159334957" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/success-admin.html">노동·행정 성공사례</a></p></div>
+                </details>
+                <details class="topic" data-keys="직장내성희롱성희롱신고노동·산업재해" data-g="group-08">
+                    <summary><span class="tn">직장 내 성희롱</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/admin-06.html">공사 직원 간 성희롱 및 2차 가해 신고 전부 불성립</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/success-admin.html">노동·행정 성공사례</a></p></div>
+                </details>
+                <details class="topic" data-keys="성희롱2차가해2차가해신고노동·산업재해" data-g="group-08">
+                    <summary><span class="tn">성희롱 2차 가해</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/admin-06.html">공사 직원 간 성희롱 및 2차 가해 신고 전부 불성립</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/success-admin.html">노동·행정 성공사례</a></p></div>
+                </details>
+                <details class="topic" data-keys="산업재해사망사고산재사망유족합의노동·산업재해" data-g="group-08">
+                    <summary><span class="tn">산업재해 사망사고</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/admin-03.html">산재 사망사고 유족 대리 2억 원 합의</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/success-admin.html">노동·행정 성공사례</a></p></div>
+                </details>
+                <details class="topic" data-keys="산재요양급여산업재해신청근로복지공단노동·산업재해" data-g="group-08">
+                    <summary><span class="tn">산재 요양급여</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/admin-05.html">근로복지공단 산재 요양급여 신청 승인</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/success-admin.html">노동·행정 성공사례</a></p></div>
+                </details>
+                </div>
+            </div>
+            <div class="tp-group" data-g="group-09">
+                <h3 class="tp-gh">행정·공무원 징계</h3>
+                <div class="tp-items">
+                <details class="topic" data-keys="공무원징계징계위원회행정·공무원징계" data-g="group-09">
+                    <summary><span class="tn">공무원 징계</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/admin-01.html">공무원 징계위원회 — 불문 결정</a></li><li><a href="/cases/admin-04.html">경찰공무원 징계 소청심사 처분 감경</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224456511424" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/success-admin.html">노동·행정 성공사례</a></p></div>
+                </details>
+                <details class="topic" data-keys="경찰공무원징계경찰징계행정·공무원징계" data-g="group-09">
+                    <summary><span class="tn">경찰공무원 징계</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/admin-04.html">경찰공무원 징계 소청심사 처분 감경</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/success-admin.html">노동·행정 성공사례</a></p></div>
+                </details>
+                <details class="topic" data-keys="소청심사징계감경행정·공무원징계" data-g="group-09">
+                    <summary><span class="tn">소청심사</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/admin-04.html">경찰공무원 징계 소청심사 처분 감경</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/success-admin.html">노동·행정 성공사례</a></p></div>
+                </details>
+                <details class="topic" data-keys="숙박업소영업정지모텔영업정지행정·공무원징계" data-g="group-09">
+                    <summary><span class="tn">숙박업소 영업정지</span><span class="tbdg tbdg-info">법률정보</span></summary>
+                    <div class="tbody"><ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224167798661" target="_blank" rel="noopener">법률정보 글 보기 →</a></li></ul>
+                        <p class="tp-note">※ 수행 실적이 아닌 법률정보 안내입니다.</p></div>
+                </details>
+                </div>
+            </div>
+            <div class="tp-group" data-g="group-10">
+                <h3 class="tp-gh">증거확보·강제집행</h3>
+                <div class="tp-items">
+                <details class="topic" data-keys="증거보전신청증거확보증거확보·강제집행" data-g="group-10">
+                    <summary><span class="tn">증거보전신청</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/family-04.html">숙박업소 CCTV, 수임 당일 신청하여 하루 만에 증거보전 인용</a></li><li><a href="/cases/family-09.html">호텔 CCTV 증거보전, 신청 2일 만에 인용 결정</a></li><li><a href="/cases/school-03.html">학교 CCTV 열람 거부, 증거보전으로 삭제 전 영상 확보</a></li><li><a href="/cases/civil-18.html">CCTV 삭제 전 긴급 증거보전 성공</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224341683506" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224140679442" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224439290470" target="_blank" rel="noopener">관련 블로그 글 보기 3 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224367216481" target="_blank" rel="noopener">관련 블로그 글 보기 4 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://cheongbyeon.co.kr/school.html">학교폭력 업무분야</a><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a><a class="tp-chip" href="https://school.cheongbyeon.co.kr/" target="_blank" rel="noopener">학교폭력 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="호텔cctv증거보전모텔cctv외도증거증거확보·강제집행" data-g="group-10">
+                    <summary><span class="tn">호텔 CCTV 증거보전</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/family-04.html">숙박업소 CCTV, 수임 당일 신청하여 하루 만에 증거보전 인용</a></li><li><a href="/cases/family-09.html">호텔 CCTV 증거보전, 신청 2일 만에 인용 결정</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224341683506" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224140679442" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/family.html">이혼·가사 업무분야</a><a class="tp-chip" href="https://divorce.cheongbyeon.co.kr/" target="_blank" rel="noopener">이혼·가사 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="학교cctv증거보전학교영상증거확보·강제집행" data-g="group-10">
+                    <summary><span class="tn">학교 CCTV 증거보전</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/school-03.html">학교 CCTV 열람 거부, 증거보전으로 삭제 전 영상 확보</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224439290470" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/school.html">학교폭력 업무분야</a><a class="tp-chip" href="https://school.cheongbyeon.co.kr/" target="_blank" rel="noopener">학교폭력 전담센터</a></p></div>
+                </details>
+                <details class="topic" data-keys="형사고소대비cctv증거보전고소예고영상삭제증거확보·강제집행" data-g="group-10">
+                    <summary><span class="tn">형사고소 대비 CCTV 증거보전</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-18.html">CCTV 삭제 전 긴급 증거보전 성공</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224367216481" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="가압류채권보전증거확보·강제집행" data-g="group-10">
+                    <summary><span class="tn">가압류</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-23.html">사해행위취소 피보전채권으로 가압류 인용</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224168576636" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224198325841" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224441647902" target="_blank" rel="noopener">관련 블로그 글 보기 3 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="임대차보증금채권가압류보증금가압류증거확보·강제집행" data-g="group-10">
+                    <summary><span class="tn">임대차보증금 채권가압류</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-23.html">사해행위취소 피보전채권으로 가압류 인용</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224168576636" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="급여압류월급압류채권추심증거확보·강제집행" data-g="group-10">
+                    <summary><span class="tn">급여압류</span><span class="tbdg tbdg-blog">블로그 사례</span></summary>
+                    <div class="tbody"><ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224495128661" target="_blank" rel="noopener">블로그 수행 사례 보기 →</a></li></ul></div>
+                </details>
+                <details class="topic" data-keys="소송비용액확정신청변호사비용회수증거확보·강제집행" data-g="group-10">
+                    <summary><span class="tn">소송비용액확정신청</span><span class="tbdg tbdg-info">법률정보</span></summary>
+                    <div class="tbody"><ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224441647902" target="_blank" rel="noopener">법률정보 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224480978490" target="_blank" rel="noopener">법률정보 글 보기 2 →</a></li></ul>
+                        <p class="tp-note">※ 수행 실적이 아닌 법률정보 안내입니다.</p></div>
+                </details>
+                <details class="topic" data-keys="이행권고결정소액사건증거확보·강제집행" data-g="group-10">
+                    <summary><span class="tn">이행권고결정</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/civil-05.html">카카오톡 금전 지급 약정 — 이행권고결정 확정</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224441557285" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/civil.html">민사·부동산 업무분야</a></p></div>
+                </details>
+                </div>
+            </div>
+            <div class="tp-group" data-g="group-11">
+                <h3 class="tp-gh">형사절차·피해자 대리</h3>
+                <div class="tp-items">
+                <details class="topic" data-keys="형사고소대리고소장형사절차·피해자대리" data-g="group-11">
+                    <summary><span class="tn">형사고소 대리</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-05.html">성인 콘텐츠 무단 유포자 고소 — 검찰 송치</a></li><li><a href="/cases/criminal-08.html">권리금 사기 고소 대리 — 사기죄 검찰 송치</a></li><li><a href="/cases/criminal-13.html">헤어진 연인 스토킹 고소 — 송치 성공</a></li><li><a href="/cases/criminal-24.html">6,000만원대 사기 사건 고소 대리 성공</a></li><li><a href="/cases/criminal-26.html">82회 스토킹 및 괴롭힘 혐의 송치</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224440846904" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224324811003" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224200245753" target="_blank" rel="noopener">관련 블로그 글 보기 3 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224155073723" target="_blank" rel="noopener">관련 블로그 글 보기 4 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="경찰조사대응피의자조사형사절차·피해자대리" data-g="group-11">
+                    <summary><span class="tn">경찰 조사 대응</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-01.html">아동복지법위반(아동학대) 혐의없음 불송치</a></li><li><a href="/cases/criminal-02.html">X(트위터) 게시글 모욕죄 고소 — 혐의없음 불송치</a></li><li><a href="/cases/criminal-03.html">직장 내 명예훼손·모욕·협박 고소 전부 불송치</a></li><li><a href="/cases/criminal-22.html">단순 절도 범행 성실 반성 및 기소유예</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224494983347" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224494967186" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224490412751" target="_blank" rel="noopener">관련 블로그 글 보기 3 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224172570435" target="_blank" rel="noopener">관련 블로그 글 보기 4 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="불송치이의신청대응고소인이의신청형사절차·피해자대리" data-g="group-11">
+                    <summary><span class="tn">불송치 이의신청 대응</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-14.html">억울한 강제추행 혐의 불기소 처분</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224183624350" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="형사항소심항소형사절차·피해자대리" data-g="group-11">
+                    <summary><span class="tn">형사 항소심</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-15.html">6억대 업무상배임 항소심 집유 선고</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224189160001" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="영장실질심사구속영장기각형사절차·피해자대리" data-g="group-11">
+                    <summary><span class="tn">영장실질심사</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-11.html">영장실질심사 — 구속영장 기각</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224257745338" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="형사공탁공탁형사절차·피해자대리" data-g="group-11">
+                    <summary><span class="tn">형사공탁</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-06.html">피해자 합의 거부 사기 사건 — 형사공탁으로 집행유예</a></li><li><a href="/cases/criminal-28.html">강제추행 혐의 공탁 및 선처 유도 성공</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224391047967" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="형사합의피해자합의형사절차·피해자대리" data-g="group-11">
+                    <summary><span class="tn">형사합의</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-18.html">준강제추행 초범 성실 반성 기소유예</a></li><li><a href="/cases/criminal-23.html">공연음란 사건 기소유예 처분 도출</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224177904353" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224223724321" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="정식재판청구약식명령불복형사절차·피해자대리" data-g="group-11">
+                    <summary><span class="tn">정식재판청구</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-09.html">약식명령 불복 정식재판 — 벌금 감액·취업제한 면제</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224318988084" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="취업제한명령취업제한면제형사절차·피해자대리" data-g="group-11">
+                    <summary><span class="tn">취업제한명령</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-09.html">약식명령 불복 정식재판 — 벌금 감액·취업제한 면제</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224318988084" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="압수물가환부압수현금반환형사절차·피해자대리" data-g="group-11">
+                    <summary><span class="tn">압수물 가환부</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-10.html">인천공항 세관 압수 현금 — 가환부로 신속 반환</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224309780244" target="_blank" rel="noopener">관련 블로그 글 보기 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                <details class="topic" data-keys="성범죄피해자대리피해자합의형사절차·피해자대리" data-g="group-11">
+                    <summary><span class="tn">성범죄 피해자 대리</span><span class="tbdg tbdg-case">성공사례</span></summary>
+                    <div class="tbody"><p class="tp-k">관련 성공사례</p><ul class="tp-cases"><li><a href="/cases/criminal-05.html">성인 콘텐츠 무단 유포자 고소 — 검찰 송치</a></li></ul>
+                        <ul class="tp-blogs"><li><a href="https://blog.naver.com/cheong_byeon/224440846904" target="_blank" rel="noopener">관련 블로그 글 보기 1 →</a></li><li><a href="https://blog.naver.com/cheong_byeon/224494978937" target="_blank" rel="noopener">관련 블로그 글 보기 2 →</a></li></ul>
+                        <p class="tp-links"><a class="tp-chip" href="https://cheongbyeon.co.kr/criminal.html">형사 업무분야</a></p></div>
+                </details>
+                </div>
+            </div>
+<!-- PRACTICE-TOPICS:END -->
+        </div>
+        <p id="tp-empty" hidden>검색 결과가 없습니다. 다른 검색어로 시도하시거나, 전화·온라인 상담으로 문의해 주세요.</p>
     </div>
 </section>
 
@@ -320,10 +1164,9 @@ function cb_naverLead(label) {
 <section class="bg-navy py-16 text-center">
     <div class="container mx-auto px-6">
         <span class="text-pink-300 font-bold tracking-widest uppercase text-xs block mb-3">Contact</span>
-        <h2 class="text-2xl md:text-3xl font-black text-white mb-4 break-keep">사건마다 사정이 다릅니다. 먼저 이야기를 들려주세요.</h2>
-        <p class="text-gray-400 break-keep mb-8">변호사가 직접 상담하고, 사건의 쟁점과 진행 방향을 안내해 드립니다.</p>
+        <h2 class="text-2xl md:text-3xl font-black text-white mb-8 break-keep leading-snug">변호사가 직접 상담하고,<br class="hidden md:block"> 사건의 쟁점과 진행 방향을 안내해 드립니다.</h2>
         <div class="flex flex-wrap justify-center gap-4">
-            <a href="tel:010-9911-2793" onclick="cb_naverLead('success_hub_phone')" class="inline-block px-8 py-4 bg-pink-600 text-white font-black rounded-full hover:bg-pink-500 transition">전화 상담 010-9911-2793</a>
+            <a href="tel:010-9911-2793" onclick="cb_naverLead('success_hub_phone')" class="inline-block px-8 py-4 bg-white font-black rounded-full hover:bg-blue-50 transition" style="color:#0A192F">전화 상담 010-9911-2793</a>
             <a href="contact.html" class="inline-block px-8 py-4 border-2 border-white/40 text-white font-bold rounded-full hover:bg-white/10 transition">온라인 상담 신청</a>
         </div>
     </div>
@@ -377,6 +1220,38 @@ function cb_naverLead(label) {
     document.addEventListener('click', e => {
         document.querySelectorAll('.nav-dropdown.open').forEach(d => { if (!d.contains(e.target)) d.classList.remove('open'); });
     });
+
+
+    /* 세부 업무분야 검색 — 표시 여부만 제어 (모든 토픽·링크는 정적 HTML 포함) */
+    (function(){
+        var input=document.getElementById('tp-search');
+        if(!input) return;
+        var topics=[].slice.call(document.querySelectorAll('details.topic'));
+        var groups=[].slice.call(document.querySelectorAll('.tp-group'));
+        var chips=[].slice.call(document.querySelectorAll('.tp-cbtn'));
+        var empty=document.getElementById('tp-empty');
+        var g='all';
+        function norm(t){ try{t=t.normalize('NFC');}catch(e){} return t.toLowerCase().replace(/\s+/g,''); }
+        function apply(){
+            var q=norm(input.value||'');
+            var shown=0;
+            topics.forEach(function(d){
+                var ok=(g==='all'||d.dataset.g===g)&&(!q||d.dataset.keys.indexOf(q)>-1);
+                d.hidden=!ok; if(ok)shown++;
+            });
+            groups.forEach(function(gr){
+                gr.hidden=![].slice.call(gr.querySelectorAll('details.topic')).some(function(d){return !d.hidden;});
+            });
+            empty.hidden=shown>0;
+        }
+        chips.forEach(function(b){
+            b.addEventListener('click',function(){
+                chips.forEach(function(x){x.classList.remove('active');});
+                b.classList.add('active'); g=b.dataset.g; apply();
+            });
+        });
+        input.addEventListener('input',apply);
+    })();
 
     /* 사건 유형 필터 + 페이지네이션 — 표시 여부만 제어 (모든 카드·링크는 정적 HTML 포함) */
     (function(){

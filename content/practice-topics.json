@@ -1,0 +1,2922 @@
+{
+  "version": "1.0",
+  "page": "practice.html",
+  "source_counts": {
+    "cases": 91,
+    "blog_posts": 109
+  },
+  "implementation": {
+    "render": "static HTML; JS enhancement only",
+    "case_link_resolution": "Resolve case_ids using existing build registry; never guess detail URLs. Deduplicate links and show relevant case titles.",
+    "evidence_status": {
+      "case_confirmed": "기존 성공사례 연결",
+      "blog_case": "블로그 수행 사례 기반 후보",
+      "legal_information": "법률정보 제공; 수행 실적 주장 금지"
+    },
+    "search": "Normalize whitespace and Unicode; match name and aliases; group selection; keyboard accessible.",
+    "navigation": "GNB label links practice.html; desktop hover/focus retains four pillars; mobile separate toggle.",
+    "deploy": "Validate links and preview before deployment."
+  },
+  "groups": [
+    {
+      "id": "group-01",
+      "name": "이혼·가족관계",
+      "topic_ids": [
+        "topic-001",
+        "topic-002",
+        "topic-003",
+        "topic-004",
+        "topic-005",
+        "topic-006",
+        "topic-007",
+        "topic-008",
+        "topic-009",
+        "topic-010",
+        "topic-011",
+        "topic-012",
+        "topic-013",
+        "topic-014",
+        "topic-015",
+        "topic-016",
+        "topic-017"
+      ]
+    },
+    {
+      "id": "group-02",
+      "name": "상속·후견",
+      "topic_ids": [
+        "topic-018",
+        "topic-019",
+        "topic-020",
+        "topic-021",
+        "topic-022",
+        "topic-023"
+      ]
+    },
+    {
+      "id": "group-03",
+      "name": "부동산·임대차",
+      "topic_ids": [
+        "topic-024",
+        "topic-025",
+        "topic-026",
+        "topic-027",
+        "topic-028",
+        "topic-029",
+        "topic-030",
+        "topic-031",
+        "topic-032",
+        "topic-033",
+        "topic-034",
+        "topic-035",
+        "topic-036",
+        "topic-037",
+        "topic-038"
+      ]
+    },
+    {
+      "id": "group-04",
+      "name": "금전·손해배상",
+      "topic_ids": [
+        "topic-039",
+        "topic-040",
+        "topic-041",
+        "topic-042",
+        "topic-043",
+        "topic-044",
+        "topic-045",
+        "topic-046",
+        "topic-047",
+        "topic-048",
+        "topic-049",
+        "topic-050",
+        "topic-051"
+      ]
+    },
+    {
+      "id": "group-05",
+      "name": "형사범죄",
+      "topic_ids": [
+        "topic-052",
+        "topic-053",
+        "topic-054",
+        "topic-055",
+        "topic-056",
+        "topic-057",
+        "topic-058",
+        "topic-059",
+        "topic-060",
+        "topic-061",
+        "topic-062",
+        "topic-063",
+        "topic-064",
+        "topic-065",
+        "topic-066",
+        "topic-067",
+        "topic-068",
+        "topic-069",
+        "topic-070"
+      ]
+    },
+    {
+      "id": "group-06",
+      "name": "성범죄·스토킹",
+      "topic_ids": [
+        "topic-071",
+        "topic-072",
+        "topic-073",
+        "topic-074",
+        "topic-075",
+        "topic-076",
+        "topic-077",
+        "topic-078",
+        "topic-079",
+        "topic-080",
+        "topic-081"
+      ]
+    },
+    {
+      "id": "group-07",
+      "name": "학교폭력·소년사건",
+      "topic_ids": [
+        "topic-082",
+        "topic-083",
+        "topic-084",
+        "topic-085",
+        "topic-086",
+        "topic-087",
+        "topic-088",
+        "topic-089",
+        "topic-090",
+        "topic-091",
+        "topic-092",
+        "topic-093",
+        "topic-094",
+        "topic-095",
+        "topic-096",
+        "topic-097",
+        "topic-098",
+        "topic-099",
+        "topic-100"
+      ]
+    },
+    {
+      "id": "group-08",
+      "name": "노동·산업재해",
+      "topic_ids": [
+        "topic-101",
+        "topic-102",
+        "topic-103",
+        "topic-104",
+        "topic-105"
+      ]
+    },
+    {
+      "id": "group-09",
+      "name": "행정·공무원 징계",
+      "topic_ids": [
+        "topic-106",
+        "topic-107",
+        "topic-108",
+        "topic-109"
+      ]
+    },
+    {
+      "id": "group-10",
+      "name": "증거확보·강제집행",
+      "topic_ids": [
+        "topic-110",
+        "topic-111",
+        "topic-112",
+        "topic-113",
+        "topic-114",
+        "topic-115",
+        "topic-116",
+        "topic-117",
+        "topic-118"
+      ]
+    },
+    {
+      "id": "group-11",
+      "name": "형사절차·피해자 대리",
+      "topic_ids": [
+        "topic-119",
+        "topic-120",
+        "topic-121",
+        "topic-122",
+        "topic-123",
+        "topic-124",
+        "topic-125",
+        "topic-126",
+        "topic-127",
+        "topic-128",
+        "topic-129"
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "topic-001",
+      "group_id": "group-01",
+      "name": "재판상 이혼",
+      "aliases": [
+        "이혼소송",
+        "배우자 연락두절"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "family-03",
+        "family-05",
+        "family-07",
+        "family-13",
+        "family-19"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224429618138",
+        "https://blog.naver.com/cheong_byeon/224323764141",
+        "https://blog.naver.com/cheong_byeon/224268305965"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/family.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-002",
+      "group_id": "group-01",
+      "name": "조정이혼",
+      "aliases": [
+        "이혼합의",
+        "이혼조정"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "family-20"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/family.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-003",
+      "group_id": "group-01",
+      "name": "단기혼 이혼",
+      "aliases": [
+        "신혼 이혼"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "family-07"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224268305965"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/family.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-004",
+      "group_id": "group-01",
+      "name": "장기별거 이혼",
+      "aliases": [
+        "별거"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "family-05"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224323764141"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/family.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-005",
+      "group_id": "group-01",
+      "name": "혼인무효",
+      "aliases": [
+        "무단 혼인신고"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "family-06"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224300036696"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/family.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-006",
+      "group_id": "group-01",
+      "name": "재산분할",
+      "aliases": [
+        "재산 나누기",
+        "전업주부"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "family-05",
+        "family-07",
+        "family-13",
+        "family-19",
+        "family-20"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224323764141",
+        "https://blog.naver.com/cheong_byeon/224268305965"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/family.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-007",
+      "group_id": "group-01",
+      "name": "이혼 위자료",
+      "aliases": [
+        "배우자 폭력"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "family-07",
+        "family-13"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224268305965"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/family.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-008",
+      "group_id": "group-01",
+      "name": "상간 손해배상",
+      "aliases": [
+        "상간남",
+        "상간녀",
+        "외도",
+        "불륜"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "family-10",
+        "family-14",
+        "family-15"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224217027475"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/family.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-009",
+      "group_id": "group-01",
+      "name": "상간 위자료 구상금",
+      "aliases": [
+        "구상권"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "family-01"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224476724814"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/family.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-010",
+      "group_id": "group-01",
+      "name": "친권자 지정",
+      "aliases": [
+        "친권"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "family-19",
+        "family-20"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/family.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-011",
+      "group_id": "group-01",
+      "name": "양육권",
+      "aliases": [
+        "아이 양육"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "family-19",
+        "family-20"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/family.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-012",
+      "group_id": "group-01",
+      "name": "양육비",
+      "aliases": [
+        "양육비 청구",
+        "양육비 감액",
+        "임시양육비"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "family-08",
+        "family-20"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224234824090"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/family.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-013",
+      "group_id": "group-01",
+      "name": "성본변경",
+      "aliases": [
+        "성씨 변경",
+        "자녀 성 변경"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "family-17"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224249665110"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/family.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-014",
+      "group_id": "group-01",
+      "name": "친양자입양",
+      "aliases": [
+        "재혼 입양"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "family-17"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224249665110"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/family.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-015",
+      "group_id": "group-01",
+      "name": "이혼 반소",
+      "aliases": [
+        "유책배우자"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "family-13"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224158185096"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/family.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-016",
+      "group_id": "group-01",
+      "name": "면접교섭",
+      "aliases": [
+        "아이 만남"
+      ],
+      "evidence_status": "legal_information",
+      "case_ids": [],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224465159378"
+      ],
+      "pillar_urls": [],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-017",
+      "group_id": "group-01",
+      "name": "가정폭력 피해자 보호",
+      "aliases": [
+        "주소 비공개",
+        "열람 제한"
+      ],
+      "evidence_status": "legal_information",
+      "case_ids": [],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224400054582",
+        "https://blog.naver.com/cheong_byeon/224354702849"
+      ],
+      "pillar_urls": [],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-018",
+      "group_id": "group-02",
+      "name": "성년후견인 선임",
+      "aliases": [
+        "후견인",
+        "성년후견개시",
+        "치매 부모님"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "family-16"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224254405315"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/family.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-019",
+      "group_id": "group-02",
+      "name": "한정승인",
+      "aliases": [
+        "부모님 빚",
+        "상속채무"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "family-18"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/family.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-020",
+      "group_id": "group-02",
+      "name": "특별한정승인",
+      "aliases": [
+        "뒤늦게 알게 된 상속 빚"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "family-12"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224181387204"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/family.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-021",
+      "group_id": "group-02",
+      "name": "유류분반환",
+      "aliases": [
+        "유류분"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "family-11"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/family.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-022",
+      "group_id": "group-02",
+      "name": "상속재산 무단인출",
+      "aliases": [
+        "사망 직전 계좌이체",
+        "상속 손해배상"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "family-02"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224461957926"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/family.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-023",
+      "group_id": "group-02",
+      "name": "부모 재산 무단인출",
+      "aliases": [
+        "부모님 돈 빼돌림"
+      ],
+      "evidence_status": "blog_case",
+      "case_ids": [],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224198325841"
+      ],
+      "pillar_urls": [],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-024",
+      "group_id": "group-03",
+      "name": "임대차보증금 반환",
+      "aliases": [
+        "보증금반환",
+        "전세금",
+        "월세보증금"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-04",
+        "civil-12",
+        "civil-19",
+        "civil-20"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224161310262",
+        "https://blog.naver.com/cheong_byeon/224140594093"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-025",
+      "group_id": "group-03",
+      "name": "전세사기",
+      "aliases": [
+        "깡통전세"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-12"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224161310262"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-026",
+      "group_id": "group-03",
+      "name": "상가임대차 계약해지",
+      "aliases": [
+        "상가 계약 해지 무효"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-10"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224143752723"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-027",
+      "group_id": "group-03",
+      "name": "건물인도·명도",
+      "aliases": [
+        "명도소송",
+        "세입자 퇴거"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-15"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-028",
+      "group_id": "group-03",
+      "name": "연체차임",
+      "aliases": [
+        "밀린 월세"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-15"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-029",
+      "group_id": "group-03",
+      "name": "소유권이전등기",
+      "aliases": [
+        "부동산 등기"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-16"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-030",
+      "group_id": "group-03",
+      "name": "매도인 하자담보책임",
+      "aliases": [
+        "아파트 매매 하자"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-06"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224427491311"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-031",
+      "group_id": "group-03",
+      "name": "누수 손해배상",
+      "aliases": [
+        "윗집 누수",
+        "수리비"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-06",
+        "civil-07"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224427491311",
+        "https://blog.naver.com/cheong_byeon/224292869100"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-032",
+      "group_id": "group-03",
+      "name": "지역주택조합 분담금 반환",
+      "aliases": [
+        "지주택",
+        "가입계약 무효"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-01"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224150853438"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-033",
+      "group_id": "group-03",
+      "name": "공사대금",
+      "aliases": [
+        "공사비"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-03"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-034",
+      "group_id": "group-03",
+      "name": "지체상금",
+      "aliases": [
+        "공사 지연"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-03"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-035",
+      "group_id": "group-03",
+      "name": "권리금 분쟁",
+      "aliases": [
+        "상가 권리금"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-11",
+        "criminal-08"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224155849401",
+        "https://blog.naver.com/cheong_byeon/224324811003"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html",
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-036",
+      "group_id": "group-03",
+      "name": "영업양도",
+      "aliases": [
+        "가게 양도"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-11"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224155849401"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-037",
+      "group_id": "group-03",
+      "name": "경업금지",
+      "aliases": [
+        "동종 영업"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-11"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224155849401"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-038",
+      "group_id": "group-03",
+      "name": "HUG 보증보험 이행청구",
+      "aliases": [
+        "전세보증보험"
+      ],
+      "evidence_status": "legal_information",
+      "case_ids": [],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224161310262"
+      ],
+      "pillar_urls": [],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-039",
+      "group_id": "group-04",
+      "name": "대여금",
+      "aliases": [
+        "빌려준 돈",
+        "차용증"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-08"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224273344637",
+        "https://blog.naver.com/cheong_byeon/224208652364"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-040",
+      "group_id": "group-04",
+      "name": "약정금",
+      "aliases": [
+        "카톡 금전 약속"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-05"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224441557285"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-041",
+      "group_id": "group-04",
+      "name": "보관금 반환",
+      "aliases": [
+        "맡긴 돈"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-08"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224273344637"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-042",
+      "group_id": "group-04",
+      "name": "부당이득반환",
+      "aliases": [
+        "부당이득"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-21"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224164333175"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-043",
+      "group_id": "group-04",
+      "name": "불법행위 손해배상",
+      "aliases": [
+        "손배"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-21",
+        "family-02"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224164333175",
+        "https://blog.naver.com/cheong_byeon/224461957926"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html",
+        "https://cheongbyeon.co.kr/family.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-044",
+      "group_id": "group-04",
+      "name": "사해행위취소",
+      "aliases": [
+        "재산 빼돌림"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-02",
+        "civil-23"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224168576636",
+        "https://blog.naver.com/cheong_byeon/224494972385"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-045",
+      "group_id": "group-04",
+      "name": "채무부존재확인",
+      "aliases": [
+        "빚이 없다는 확인"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-13",
+        "civil-17"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224431016484"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-046",
+      "group_id": "group-04",
+      "name": "청구이의",
+      "aliases": [
+        "강제집행 금액 감액"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-22"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-047",
+      "group_id": "group-04",
+      "name": "장기 채무 분쟁",
+      "aliases": [
+        "오래된 빚"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-09"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224245597374"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-048",
+      "group_id": "group-04",
+      "name": "보이스피싱 피해금",
+      "aliases": [
+        "통장 대여",
+        "계좌명의인"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-13",
+        "civil-21"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224431016484",
+        "https://blog.naver.com/cheong_byeon/224164333175"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-049",
+      "group_id": "group-04",
+      "name": "교통사고 손해배상",
+      "aliases": [
+        "자동차 사고"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-14"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-050",
+      "group_id": "group-04",
+      "name": "차량 렌트·매입대금",
+      "aliases": [
+        "렌터카 대금"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-17"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-051",
+      "group_id": "group-04",
+      "name": "합의서 작성",
+      "aliases": [
+        "분쟁 합의"
+      ],
+      "evidence_status": "legal_information",
+      "case_ids": [],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224195679957"
+      ],
+      "pillar_urls": [],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-052",
+      "group_id": "group-05",
+      "name": "사기",
+      "aliases": [
+        "사기죄"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-06",
+        "criminal-07",
+        "criminal-08",
+        "criminal-24"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224391047967",
+        "https://blog.naver.com/cheong_byeon/224376552569",
+        "https://blog.naver.com/cheong_byeon/224324811003"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-053",
+      "group_id": "group-05",
+      "name": "중고차 매매사기",
+      "aliases": [
+        "중고차 사기"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-07"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224376552569"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-054",
+      "group_id": "group-05",
+      "name": "권리금 사기",
+      "aliases": [
+        "상가 사기"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-08"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224324811003"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-055",
+      "group_id": "group-05",
+      "name": "업무상배임",
+      "aliases": [
+        "배임"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-15"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224189160001"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-056",
+      "group_id": "group-05",
+      "name": "보이스피싱 현금인출책",
+      "aliases": [
+        "현금 수거책"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-17"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-057",
+      "group_id": "group-05",
+      "name": "절도",
+      "aliases": [
+        "절도죄"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-22"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224172570435"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-058",
+      "group_id": "group-05",
+      "name": "특수재물손괴",
+      "aliases": [
+        "재물손괴"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-25"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-059",
+      "group_id": "group-05",
+      "name": "해외도박",
+      "aliases": [
+        "도박사이트"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-04"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224476742960"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-060",
+      "group_id": "group-05",
+      "name": "외국환거래법 위반",
+      "aliases": [
+        "세관 현금"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-10"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224309780244"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-061",
+      "group_id": "group-05",
+      "name": "청소년보호법 위반",
+      "aliases": [
+        "미성년자 혼숙"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-29"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224167798661"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-062",
+      "group_id": "group-05",
+      "name": "무고",
+      "aliases": [
+        "허위 고소"
+      ],
+      "evidence_status": "blog_case",
+      "case_ids": [],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224495087251"
+      ],
+      "pillar_urls": [],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-063",
+      "group_id": "group-05",
+      "name": "폭행",
+      "aliases": [
+        "폭행죄"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "school-13"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224140531487",
+        "https://blog.naver.com/cheong_byeon/224223724321"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/school.html"
+      ],
+      "center_urls": [
+        "https://school.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-064",
+      "group_id": "group-05",
+      "name": "협박",
+      "aliases": [
+        "협박죄"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-03",
+        "criminal-16"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224490412751",
+        "https://blog.naver.com/cheong_byeon/224153056576"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-065",
+      "group_id": "group-05",
+      "name": "명예훼손",
+      "aliases": [
+        "직장 명예훼손"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-03"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224490412751"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-066",
+      "group_id": "group-05",
+      "name": "모욕",
+      "aliases": [
+        "악플",
+        "SNS 모욕"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-02",
+        "criminal-03"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224494967186",
+        "https://blog.naver.com/cheong_byeon/224490412751"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-067",
+      "group_id": "group-05",
+      "name": "음주운전",
+      "aliases": [
+        "음주 재범"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-12",
+        "criminal-20",
+        "criminal-25"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224250596275",
+        "https://blog.naver.com/cheong_byeon/224495141651"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-068",
+      "group_id": "group-05",
+      "name": "음주측정거부",
+      "aliases": [
+        "측정 거부"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-20"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-069",
+      "group_id": "group-05",
+      "name": "위험운전치상",
+      "aliases": [
+        "음주 대인사고"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-12"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224250596275"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-070",
+      "group_id": "group-05",
+      "name": "아동학대",
+      "aliases": [
+        "아동복지법",
+        "교사 아동학대"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-01",
+        "criminal-21"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224494983347",
+        "https://blog.naver.com/cheong_byeon/224162703164"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-071",
+      "group_id": "group-06",
+      "name": "강제추행",
+      "aliases": [
+        "성추행"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-14",
+        "criminal-16",
+        "criminal-28"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224183624350",
+        "https://blog.naver.com/cheong_byeon/224153056576"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-072",
+      "group_id": "group-06",
+      "name": "준강제추행",
+      "aliases": [
+        "준강제추행죄"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-18"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-073",
+      "group_id": "group-06",
+      "name": "미성년자의제강간",
+      "aliases": [
+        "의제강간"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-19"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-074",
+      "group_id": "group-06",
+      "name": "카메라등이용촬영",
+      "aliases": [
+        "카촬죄",
+        "불법촬영"
+      ],
+      "evidence_status": "blog_case",
+      "case_ids": [],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224494978937"
+      ],
+      "pillar_urls": [],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-075",
+      "group_id": "group-06",
+      "name": "성적 콘텐츠 무단유포",
+      "aliases": [
+        "디지털 성범죄",
+        "영상 유포"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-05"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224440846904"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-076",
+      "group_id": "group-06",
+      "name": "통신매체이용음란",
+      "aliases": [
+        "통매음"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-27"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224160261188"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-077",
+      "group_id": "group-06",
+      "name": "아동·청소년 성착취물",
+      "aliases": [
+        "성착취물 제작"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-27"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224160261188"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-078",
+      "group_id": "group-06",
+      "name": "공연음란",
+      "aliases": [
+        "공연음란죄"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-23"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224177904353"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-079",
+      "group_id": "group-06",
+      "name": "스토킹",
+      "aliases": [
+        "접근금지",
+        "이웃 괴롭힘"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-13",
+        "criminal-26"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224200245753",
+        "https://blog.naver.com/cheong_byeon/224155073723"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-080",
+      "group_id": "group-06",
+      "name": "연인 간 스토킹",
+      "aliases": [
+        "전 연인 연락"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-13"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224200245753"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-081",
+      "group_id": "group-06",
+      "name": "이웃 간 스토킹",
+      "aliases": [
+        "이웃 갈등"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-26"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224155073723"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-082",
+      "group_id": "group-07",
+      "name": "학교폭력 피해학생 대리",
+      "aliases": [
+        "학폭 피해"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "school-02",
+        "school-03",
+        "school-04",
+        "school-05",
+        "school-06",
+        "school-07"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224480994654",
+        "https://blog.naver.com/cheong_byeon/224439290470",
+        "https://blog.naver.com/cheong_byeon/224384763336",
+        "https://blog.naver.com/cheong_byeon/224312004496",
+        "https://blog.naver.com/cheong_byeon/224282076986",
+        "https://blog.naver.com/cheong_byeon/224280001158"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/school.html"
+      ],
+      "center_urls": [
+        "https://school.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-083",
+      "group_id": "group-07",
+      "name": "학교폭력 가해관련학생 대리",
+      "aliases": [
+        "학폭 신고당함"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "school-01",
+        "school-09",
+        "school-10",
+        "school-11",
+        "school-12",
+        "school-13"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224493668033",
+        "https://blog.naver.com/cheong_byeon/224140481263",
+        "https://blog.naver.com/cheong_byeon/224140510467",
+        "https://blog.naver.com/cheong_byeon/224140549300",
+        "https://blog.naver.com/cheong_byeon/224140531487"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/school.html"
+      ],
+      "center_urls": [
+        "https://school.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-084",
+      "group_id": "group-07",
+      "name": "맞학교폭력",
+      "aliases": [
+        "맞학폭",
+        "보복 신고"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "school-04",
+        "school-10",
+        "school-12"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224384763336",
+        "https://blog.naver.com/cheong_byeon/224140510467"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/school.html"
+      ],
+      "center_urls": [
+        "https://school.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-085",
+      "group_id": "group-07",
+      "name": "초등학생 학교폭력",
+      "aliases": [
+        "초등 학폭"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "school-04",
+        "school-11"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224384763336",
+        "https://blog.naver.com/cheong_byeon/224140549300"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/school.html"
+      ],
+      "center_urls": [
+        "https://school.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-086",
+      "group_id": "group-07",
+      "name": "사이버 학교폭력",
+      "aliases": [
+        "DM",
+        "사이버 따돌림"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "school-06"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224282076986"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/school.html"
+      ],
+      "center_urls": [
+        "https://school.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-087",
+      "group_id": "group-07",
+      "name": "학교폭력 금품갈취",
+      "aliases": [
+        "돈 뺏김"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "school-06"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224282076986"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/school.html"
+      ],
+      "center_urls": [
+        "https://school.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-088",
+      "group_id": "group-07",
+      "name": "학교폭력 사안조사",
+      "aliases": [
+        "사전조사"
+      ],
+      "evidence_status": "legal_information",
+      "case_ids": [],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224255103834"
+      ],
+      "pillar_urls": [],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-089",
+      "group_id": "group-07",
+      "name": "학교폭력대책심의위원회",
+      "aliases": [
+        "학폭위"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "school-04",
+        "school-05",
+        "school-06",
+        "school-11"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224384763336",
+        "https://blog.naver.com/cheong_byeon/224312004496",
+        "https://blog.naver.com/cheong_byeon/224282076986",
+        "https://blog.naver.com/cheong_byeon/224140549300"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/school.html"
+      ],
+      "center_urls": [
+        "https://school.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-090",
+      "group_id": "group-07",
+      "name": "학교폭력 행정심판",
+      "aliases": [
+        "학폭 행심"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "school-09"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224140481263"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/school.html"
+      ],
+      "center_urls": [
+        "https://school.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-091",
+      "group_id": "group-07",
+      "name": "학교폭력 행정소송",
+      "aliases": [
+        "학폭 행소"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "school-07",
+        "school-08"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224280001158",
+        "https://blog.naver.com/cheong_byeon/224156959525"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/school.html"
+      ],
+      "center_urls": [
+        "https://school.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-092",
+      "group_id": "group-07",
+      "name": "학교폭력 조치 취소",
+      "aliases": [
+        "처분 취소"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "school-08",
+        "school-09"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224156959525",
+        "https://blog.naver.com/cheong_byeon/224140481263"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/school.html"
+      ],
+      "center_urls": [
+        "https://school.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-093",
+      "group_id": "group-07",
+      "name": "학교폭력 조치 상향",
+      "aliases": [
+        "처분 상향"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "school-07"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224280001158"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/school.html"
+      ],
+      "center_urls": [
+        "https://school.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-094",
+      "group_id": "group-07",
+      "name": "학교폭력 전학 조치",
+      "aliases": [
+        "8호",
+        "강제전학"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "school-05"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224312004496"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/school.html"
+      ],
+      "center_urls": [
+        "https://school.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-095",
+      "group_id": "group-07",
+      "name": "학교폭력 손해배상",
+      "aliases": [
+        "학폭 위자료"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "school-01",
+        "school-02"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224493668033",
+        "https://blog.naver.com/cheong_byeon/224480994654"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/school.html"
+      ],
+      "center_urls": [
+        "https://school.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-096",
+      "group_id": "group-07",
+      "name": "가해학생 부모 손해배상책임",
+      "aliases": [
+        "부모 책임"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "school-02"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224480994654"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/school.html"
+      ],
+      "center_urls": [
+        "https://school.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-097",
+      "group_id": "group-07",
+      "name": "학교폭력 관련 형사사건",
+      "aliases": [
+        "학폭 폭행"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "school-13"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224140531487"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/school.html"
+      ],
+      "center_urls": [
+        "https://school.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-098",
+      "group_id": "group-07",
+      "name": "학교폭력 집행정지",
+      "aliases": [
+        "생기부 삭제"
+      ],
+      "evidence_status": "legal_information",
+      "case_ids": [],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224353150843"
+      ],
+      "pillar_urls": [],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-099",
+      "group_id": "group-07",
+      "name": "소년보호사건",
+      "aliases": [
+        "소년법",
+        "소년원"
+      ],
+      "evidence_status": "blog_case",
+      "case_ids": [],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224495109202",
+        "https://blog.naver.com/cheong_byeon/224285844065"
+      ],
+      "pillar_urls": [],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-100",
+      "group_id": "group-07",
+      "name": "소년분류심사원",
+      "aliases": [
+        "위탁",
+        "접견"
+      ],
+      "evidence_status": "blog_case",
+      "case_ids": [],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224495109202",
+        "https://blog.naver.com/cheong_byeon/224450081193"
+      ],
+      "pillar_urls": [],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-101",
+      "group_id": "group-08",
+      "name": "직장 내 괴롭힘",
+      "aliases": [
+        "간호사 태움",
+        "직장 갑질"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "admin-02"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224159334957"
+      ],
+      "pillar_urls": [],
+      "center_urls": [],
+      "fallback_url": "https://cheongbyeon.co.kr/success-admin.html"
+    },
+    {
+      "id": "topic-102",
+      "group_id": "group-08",
+      "name": "직장 내 성희롱",
+      "aliases": [
+        "성희롱 신고"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "admin-06"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [],
+      "center_urls": [],
+      "fallback_url": "https://cheongbyeon.co.kr/success-admin.html"
+    },
+    {
+      "id": "topic-103",
+      "group_id": "group-08",
+      "name": "성희롱 2차 가해",
+      "aliases": [
+        "2차 가해 신고"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "admin-06"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [],
+      "center_urls": [],
+      "fallback_url": "https://cheongbyeon.co.kr/success-admin.html"
+    },
+    {
+      "id": "topic-104",
+      "group_id": "group-08",
+      "name": "산업재해 사망사고",
+      "aliases": [
+        "산재 사망",
+        "유족 합의"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "admin-03"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [],
+      "center_urls": [],
+      "fallback_url": "https://cheongbyeon.co.kr/success-admin.html"
+    },
+    {
+      "id": "topic-105",
+      "group_id": "group-08",
+      "name": "산재 요양급여",
+      "aliases": [
+        "산업재해 신청",
+        "근로복지공단"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "admin-05"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [],
+      "center_urls": [],
+      "fallback_url": "https://cheongbyeon.co.kr/success-admin.html"
+    },
+    {
+      "id": "topic-106",
+      "group_id": "group-09",
+      "name": "공무원 징계",
+      "aliases": [
+        "징계위원회"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "admin-01",
+        "admin-04"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224456511424"
+      ],
+      "pillar_urls": [],
+      "center_urls": [],
+      "fallback_url": "https://cheongbyeon.co.kr/success-admin.html"
+    },
+    {
+      "id": "topic-107",
+      "group_id": "group-09",
+      "name": "경찰공무원 징계",
+      "aliases": [
+        "경찰 징계"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "admin-04"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [],
+      "center_urls": [],
+      "fallback_url": "https://cheongbyeon.co.kr/success-admin.html"
+    },
+    {
+      "id": "topic-108",
+      "group_id": "group-09",
+      "name": "소청심사",
+      "aliases": [
+        "징계 감경"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "admin-04"
+      ],
+      "blog_urls": [],
+      "pillar_urls": [],
+      "center_urls": [],
+      "fallback_url": "https://cheongbyeon.co.kr/success-admin.html"
+    },
+    {
+      "id": "topic-109",
+      "group_id": "group-09",
+      "name": "숙박업소 영업정지",
+      "aliases": [
+        "모텔 영업정지"
+      ],
+      "evidence_status": "legal_information",
+      "case_ids": [],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224167798661"
+      ],
+      "pillar_urls": [],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-110",
+      "group_id": "group-10",
+      "name": "증거보전신청",
+      "aliases": [
+        "증거 확보"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "family-04",
+        "family-09",
+        "school-03",
+        "civil-18"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224341683506",
+        "https://blog.naver.com/cheong_byeon/224140679442",
+        "https://blog.naver.com/cheong_byeon/224439290470",
+        "https://blog.naver.com/cheong_byeon/224367216481"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/family.html",
+        "https://cheongbyeon.co.kr/school.html",
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/",
+        "https://school.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-111",
+      "group_id": "group-10",
+      "name": "호텔 CCTV 증거보전",
+      "aliases": [
+        "모텔 CCTV",
+        "외도 증거"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "family-04",
+        "family-09"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224341683506",
+        "https://blog.naver.com/cheong_byeon/224140679442"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/family.html"
+      ],
+      "center_urls": [
+        "https://divorce.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-112",
+      "group_id": "group-10",
+      "name": "학교 CCTV 증거보전",
+      "aliases": [
+        "학교 영상"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "school-03"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224439290470"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/school.html"
+      ],
+      "center_urls": [
+        "https://school.cheongbyeon.co.kr/"
+      ],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-113",
+      "group_id": "group-10",
+      "name": "형사고소 대비 CCTV 증거보전",
+      "aliases": [
+        "고소 예고",
+        "영상 삭제"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-18"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224367216481"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-114",
+      "group_id": "group-10",
+      "name": "가압류",
+      "aliases": [
+        "채권 보전"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-23"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224168576636",
+        "https://blog.naver.com/cheong_byeon/224198325841",
+        "https://blog.naver.com/cheong_byeon/224441647902"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-115",
+      "group_id": "group-10",
+      "name": "임대차보증금 채권가압류",
+      "aliases": [
+        "보증금 가압류"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-23"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224168576636"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-116",
+      "group_id": "group-10",
+      "name": "급여압류",
+      "aliases": [
+        "월급 압류",
+        "채권추심"
+      ],
+      "evidence_status": "blog_case",
+      "case_ids": [],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224495128661"
+      ],
+      "pillar_urls": [],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-117",
+      "group_id": "group-10",
+      "name": "소송비용액확정신청",
+      "aliases": [
+        "변호사 비용 회수"
+      ],
+      "evidence_status": "legal_information",
+      "case_ids": [],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224441647902",
+        "https://blog.naver.com/cheong_byeon/224480978490"
+      ],
+      "pillar_urls": [],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-118",
+      "group_id": "group-10",
+      "name": "이행권고결정",
+      "aliases": [
+        "소액사건"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "civil-05"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224441557285"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-119",
+      "group_id": "group-11",
+      "name": "형사고소 대리",
+      "aliases": [
+        "고소장"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-05",
+        "criminal-08",
+        "criminal-13",
+        "criminal-24",
+        "criminal-26"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224440846904",
+        "https://blog.naver.com/cheong_byeon/224324811003",
+        "https://blog.naver.com/cheong_byeon/224200245753",
+        "https://blog.naver.com/cheong_byeon/224155073723"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-120",
+      "group_id": "group-11",
+      "name": "경찰 조사 대응",
+      "aliases": [
+        "피의자 조사"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-01",
+        "criminal-02",
+        "criminal-03",
+        "criminal-22"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224494983347",
+        "https://blog.naver.com/cheong_byeon/224494967186",
+        "https://blog.naver.com/cheong_byeon/224490412751",
+        "https://blog.naver.com/cheong_byeon/224172570435"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-121",
+      "group_id": "group-11",
+      "name": "불송치 이의신청 대응",
+      "aliases": [
+        "고소인 이의신청"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-14"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224183624350"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-122",
+      "group_id": "group-11",
+      "name": "형사 항소심",
+      "aliases": [
+        "항소"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-15"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224189160001"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-123",
+      "group_id": "group-11",
+      "name": "영장실질심사",
+      "aliases": [
+        "구속영장 기각"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-11"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224257745338"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-124",
+      "group_id": "group-11",
+      "name": "형사공탁",
+      "aliases": [
+        "공탁"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-06",
+        "criminal-28"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224391047967"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-125",
+      "group_id": "group-11",
+      "name": "형사합의",
+      "aliases": [
+        "피해자 합의"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-18",
+        "criminal-23"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224177904353",
+        "https://blog.naver.com/cheong_byeon/224223724321"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-126",
+      "group_id": "group-11",
+      "name": "정식재판청구",
+      "aliases": [
+        "약식명령 불복"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-09"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224318988084"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-127",
+      "group_id": "group-11",
+      "name": "취업제한명령",
+      "aliases": [
+        "취업제한 면제"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-09"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224318988084"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-128",
+      "group_id": "group-11",
+      "name": "압수물 가환부",
+      "aliases": [
+        "압수 현금 반환"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-10"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224309780244"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    },
+    {
+      "id": "topic-129",
+      "group_id": "group-11",
+      "name": "성범죄 피해자 대리",
+      "aliases": [
+        "피해자 합의"
+      ],
+      "evidence_status": "case_confirmed",
+      "case_ids": [
+        "criminal-05"
+      ],
+      "blog_urls": [
+        "https://blog.naver.com/cheong_byeon/224440846904",
+        "https://blog.naver.com/cheong_byeon/224494978937"
+      ],
+      "pillar_urls": [
+        "https://cheongbyeon.co.kr/criminal.html"
+      ],
+      "center_urls": [],
+      "fallback_url": null
+    }
+  ]
+}
