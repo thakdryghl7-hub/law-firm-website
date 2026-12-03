@@ -9,7 +9,7 @@ TODAY = datetime.date.today().isoformat()
 SITE = 'https://cheongbyeon.co.kr'
 BIZ_ADDR = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'content/business-info.json'), encoding='utf-8'))['address_display']
 
-OK_STATUS = {'approved', 'copy_completed', 'copy_completed_source_limited'}
+OK_STATUS = {'approved', 'copy_completed', 'copy_completed_source_limited', 'published'}
 
 FIELDS = {
     'family': {
@@ -289,7 +289,7 @@ function cb_naverLead(label) {{
         <div class="drow"><dt>관련 안내</dt><dd>
             <div class="flex flex-wrap gap-3">
                 <a href="{pillar_url}" class="ktag {tag_hover} transition">{pillar_label}</a>
-                <a href="{center_url}" target="_blank" rel="noopener" class="ktag {tag_hover} transition">{center_label}</a>
+                <a href="{center_url}" target="_blank" rel="noopener" class="ktag {tag_hover} transition">{center_label}</a>{blog_chip}
             </div>
         </dd></div>
     </dl>
@@ -376,6 +376,7 @@ def build_detail(c, f, cases):
         overview=esc(d['overview']), issues=issues, assistance=esc(d['assistance']),
         result=esc(d['result']), implications=esc(d['implications']),
         kind=kind_of(c['badge']), img=img, img_alt=esc(img_alt), related=related,
+        blog_chip=('\n                <a href="%s" target="_blank" rel="noopener" class="ktag {} transition">이 사건 블로그 글 보기</a>'.format(f['colors']['tag_hover']) % esc(c['blog_url'])) if c.get('blog_url') else '',
         pillar_url=f['pillar']['url'], pillar_label=f['pillar']['label'],
         center_url=f['center']['url'], center_label=f['center']['label'],
         lead_label=f['lead_label'], biz_addr=BIZ_ADDR, **f['colors']

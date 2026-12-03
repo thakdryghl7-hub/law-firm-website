@@ -1,66 +1,105 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""네이버 블로그 RSS 감지 — 신규 게시물과 blog_url이 비어 있는 성공사례를 자동 연결.
+"""네이버 블로그 발행 감지 → 홈페이지 성공사례 자동 발행.
 
-https://rss.blog.naver.com/cheong_byeon.xml 을 읽어, source_post_title(또는 제목)과
-일치하는 글을 찾으면 해당 사례의 blog_url을 채우고 그 분야 페이지를 재빌드한다.
-변경이 있으면 종료 코드 0 + 'CHANGED' 출력(GitHub Actions가 커밋), 없으면 'NOCHANGE'.
+공개 RSS(https://rss.blog.naver.com/cheong_byeon.xml)에서 새 글을 읽어:
+  ① review_status가 awaiting_blog(검수 완료·블로그 대기)인 사례와 제목이 일치하면
+     → blog_url 기록, published 전환, 상세/목록/검색 인덱스/sitemap 빌드 + 산출물 검증
+  ② 이미 발행된 사례 중 blog_url이 비어 있는 것은 링크만 연결·재빌드
+등록되지 않은 게시물은 무시한다(자동 발행 금지). 빌드·검증 실패 시 비정상 종료
+→ GitHub Actions가 커밋하지 않으므로 이전 버전이 유지된다.
+변경 시 'CHANGED' 출력(워크플로가 커밋·배포), 없으면 'NOCHANGE'.
 로그인·비공식 API 없이 공개 RSS만 사용한다.
-"""
-import json, io, os, re, sys, subprocess, urllib.request, xml.etree.ElementTree as ET
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+테스트: --posts-file <xml>  (RSS 대신 로컬 XML 사용)
+"""
+import json, io, os, re, sys, urllib.request, xml.etree.ElementTree as ET
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from publish_case import (ROOT, FIELDS, OK_STATUS, AWAITING, load_json,  # noqa: E402
+                          build_and_verify, log_publish)
+
 RSS = 'https://rss.blog.naver.com/cheong_byeon.xml'
-FIELDS = ['family', 'school', 'criminal', 'civil', 'admin']
-OK_STATUS = {'approved', 'copy_completed', 'copy_completed_source_limited'}
 
 def norm(t):
     return re.sub(r'[\s\W]+', '', str(t or '')).lower()
 
-def main():
-    req = urllib.request.Request(RSS, headers={'User-Agent': 'cheongbyeon-site-bot/1.0'})
-    xml = urllib.request.urlopen(req, timeout=20).read()
-    root = ET.fromstring(xml)
+def parse_posts(xml_bytes):
     posts = []
-    for item in root.iter('item'):
+    for item in ET.fromstring(xml_bytes).iter('item'):
         title = (item.findtext('title') or '').strip()
         link = (item.findtext('link') or '').strip()
-        m = re.match(r'https://blog\.naver\.com/cheong_byeon/(\d+)', link)
-        if title and m:
-            posts.append((norm(title), title, link))
-    if not posts:
-        print('NOCHANGE (RSS 항목 없음)')
-        return
+        if title and re.match(r'https://blog\.naver\.com/cheong_byeon/\d+', link):
+            posts.append({'ntitle': norm(title), 'title': title, 'link': link})
+    return posts
+
+def used_blog_urls():
     used = set()
     for f in FIELDS:
-        for c in json.load(open(os.path.join(ROOT, 'content/success-%s-cases.json' % f), encoding='utf-8'))['cases']:
+        for c in load_json(os.path.join(ROOT, 'content/success-%s-cases.json' % f))['cases']:
             if c.get('blog_url'):
                 used.add(c['blog_url'].strip())
+    return used
+
+def match(c, posts, used):
+    keys = {k for k in (norm(c.get('source_post_title')), norm(c.get('title'))) if k}
+    for p in posts:
+        if p['link'] not in used and p['ntitle'] in keys:
+            return p
+    return None
+
+def sync(posts):
+    used = used_blog_urls()
     changed = []
     for f in FIELDS:
         jp = os.path.join(ROOT, 'content/success-%s-cases.json' % f)
-        doc = json.load(open(jp, encoding='utf-8'))
-        dirty = False
+        doc = load_json(jp)
+        topics = load_json(os.path.join(ROOT, 'content/practice-topics.json'))['topics']
+        dirty_link = False
         for c in doc['cases']:
             if c.get('blog_url'):
                 continue
-            keys = [norm(c.get('source_post_title')), norm(c.get('title'))]
-            for ntitle, title, link in posts:
-                if link in used:
-                    continue
-                if (keys[0] and keys[0] == ntitle) or keys[1] == ntitle:
-                    c['blog_url'] = link
-                    used.add(link)
-                    dirty = True
-                    changed.append('%s ← %s (%s)' % (c['id'], link, title[:40]))
-                    break
-        if dirty:
+            st = c.get('review_status')
+            p = match(c, posts, used)
+            if not p:
+                continue
+            if st == AWAITING:
+                # 블로그 발행 확인 → 홈페이지 자동 발행
+                c['blog_url'] = p['link']
+                c['review_status'] = 'published'
+                used.add(p['link'])
+                io.open(jp, 'w', encoding='utf-8').write(json.dumps(doc, ensure_ascii=False, indent=2) + '\n')
+                touched = any(c['id'] in t['case_ids'] for t in topics)
+                build_and_verify(f, c['id'], c, touched)  # 실패 시 비정상 종료 → 커밋 안 됨
+                log_publish({'id': c['id'], 'action': 'auto_publish_from_blog',
+                             'blog_url': p['link'], 'post_title': p['title'],
+                             'center_feature': bool(c.get('center_feature'))})
+                changed.append('자동 발행: %s ← %s' % (c['id'], p['link']))
+                if c.get('center_feature'):
+                    changed.append('  ↳ 전담센터 대표 사례 반영 지정 — 큐레이션 필요')
+            elif st in OK_STATUS:
+                c['blog_url'] = p['link']
+                used.add(p['link'])
+                dirty_link = True
+                changed.append('링크 연결: %s ← %s' % (c['id'], p['link']))
+        if dirty_link:
             io.open(jp, 'w', encoding='utf-8').write(json.dumps(doc, ensure_ascii=False, indent=2) + '\n')
-            r = subprocess.run([sys.executable, os.path.join(ROOT, 'tools/build_success.py'), f],
-                               capture_output=True, text=True)
-            if r.returncode != 0:
-                print(r.stderr[-1500:])
-                sys.exit(1)
+            from publish_case import run as _run
+            _run([sys.executable, os.path.join(ROOT, 'tools/build_success.py'), f])
+            log_publish({'field': f, 'action': 'rss_link_fill'})
+    return changed
+
+def main():
+    if '--posts-file' in sys.argv:
+        xml = open(sys.argv[sys.argv.index('--posts-file') + 1], 'rb').read()
+    else:
+        req = urllib.request.Request(RSS, headers={'User-Agent': 'cheongbyeon-site-bot/1.0'})
+        xml = urllib.request.urlopen(req, timeout=20).read()
+    posts = parse_posts(xml)
+    if not posts:
+        print('NOCHANGE (RSS 항목 없음)')
+        return
+    changed = sync(posts)
     if changed:
         print('CHANGED')
         print('\n'.join('  ' + c for c in changed))

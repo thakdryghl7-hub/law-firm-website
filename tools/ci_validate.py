@@ -28,7 +28,7 @@ for p in sorted(glob.glob(os.path.join(ROOT, 'content/*.json'))):
         if len(ids) != len(set(ids)):
             errs.append('%s: 중복 id 존재' % os.path.basename(p))
         for c in doc['cases']:
-            if c.get('review_status') in OK_STATUS:
+            if c.get('review_status') in OK_STATUS or c.get('review_status') == 'awaiting_blog':
                 for k in ('title', 'detail', 'seo', 'image'):
                     if not c.get(k):
                         errs.append('%s/%s: 발행 사례에 %s 누락' % (os.path.basename(p), c['id'], k))

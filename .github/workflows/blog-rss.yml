@@ -1,11 +1,25 @@
-# 네이버 블로그 RSS 감지 — 6시간마다 공개 RSS를 확인해, 블로그에 새로 발행된 글을
-# blog_url이 비어 있는 성공사례와 제목으로 매칭해 자동 연결하고 해당 페이지를 재빌드·커밋한다.
-# (네이버 게시 자체는 공식 API가 없어 수동 — 이 워크플로는 발행 '감지'만 담당)
+# 네이버 블로그 발행 감지 → 홈페이지 성공사례 자동 발행.
+# - 10분 주기로 공개 RSS를 확인(깃허브 사정에 따라 수 분 지연될 수 있음).
+#   검수 완료(awaiting_blog) 사례와 제목이 일치하는 새 글이 발행되면
+#   상세/목록/검색 인덱스/sitemap을 빌드·검증한 뒤 커밋 = 배포한다.
+# - 수동 즉시 발행: Actions 탭 → Run workflow 에 case_id와 blog_url을 입력하면
+#   RSS 주기를 기다리지 않고 동일 파이프라인으로 즉시 발행된다.
+# - 빌드·검증 실패 시 커밋하지 않으므로 이전 버전이 그대로 유지된다.
 name: blog-rss-sync
 on:
   schedule:
-    - cron: '23 */6 * * *'
-  workflow_dispatch: {}
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+    inputs:
+      case_id:
+        description: '즉시 발행할 사례 ID (예: school-14) — 비우면 RSS 감지만'
+        required: false
+      blog_url:
+        description: '네이버 글 URL (https://blog.naver.com/cheong_byeon/글번호)'
+        required: false
+concurrency:
+  group: blog-rss-sync
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
@@ -15,20 +29,25 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - name: RSS 확인 및 blog_url 연결
-        id: rss
+      - name: 즉시 발행 (수동 입력 시)
+        if: inputs.case_id != '' && inputs.blog_url != ''
+        run: |
+          python3 tools/publish_case.py --set-blog-url "${{ inputs.case_id }}" "${{ inputs.blog_url }}"
+          echo "changed=yes" >> "$GITHUB_ENV"
+      - name: RSS 감지
+        if: inputs.case_id == ''
         run: |
           OUT=$(python3 tools/check_blog_rss.py)
           echo "$OUT"
-          if echo "$OUT" | head -1 | grep -q CHANGED; then echo "changed=yes" >> "$GITHUB_OUTPUT"; fi
+          if echo "$OUT" | head -1 | grep -q CHANGED; then echo "changed=yes" >> "$GITHUB_ENV"; fi
       - name: 변경 검증
-        if: steps.rss.outputs.changed == 'yes'
+        if: env.changed == 'yes'
         run: python3 tools/ci_validate.py
-      - name: 커밋·배포
-        if: steps.rss.outputs.changed == 'yes'
+      - name: 커밋 · 배포
+        if: env.changed == 'yes'
         run: |
           git config user.name "cheongbyeon-bot"
           git config user.email "actions@users.noreply.github.com"
           git add -A
-          git commit -m "블로그 발행 감지: 성공사례 blog_url 자동 연결 [rss-sync]"
+          git commit -m "블로그 발행 감지 → 성공사례 자동 발행 [rss-sync]"
           git push

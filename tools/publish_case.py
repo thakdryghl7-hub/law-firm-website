@@ -24,7 +24,8 @@ import json, io, os, re, sys, glob, shutil, hashlib, subprocess, tempfile, datet
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FIELDS = ['family', 'school', 'criminal', 'civil', 'admin']
-OK_STATUS = {'approved', 'copy_completed', 'copy_completed_source_limited'}
+OK_STATUS = {'approved', 'copy_completed', 'copy_completed_source_limited', 'published'}
+AWAITING = 'awaiting_blog'  # 검수 완료·블로그 발행 대기(홈페이지 미노출)
 REQ_CASE = ['title', 'badge', 'type_label', 'filter_categories', 'summary', 'detail', 'seo']
 REQ_DETAIL = ['summary_line', 'issues', 'overview', 'assistance', 'result', 'implications']
 REQ_SEO = ['title', 'description', 'image_alt']
@@ -213,7 +214,11 @@ def cmd_intake(pkg_dir, approve, dry):
     case['id'] = case_id
     case['success_case_no'] = no
     case['display_order'] = no
-    case['review_status'] = 'approved' if approve else 'pending_review'
+    if approve:
+        case['review_status'] = 'published' if pkg.get('blog_url') else AWAITING
+    else:
+        case['review_status'] = 'pending_review'
+    case['center_feature'] = bool(pkg.get('center_feature'))
     case.setdefault('blog_url', pkg.get('blog_url'))
     case.setdefault('source_post_title', pkg.get('source_post_title'))
     case['lawyer'] = pkg['lawyer']
@@ -242,11 +247,16 @@ def cmd_intake(pkg_dir, approve, dry):
         io.open(tp, 'w', encoding='utf-8').write(json.dumps(topics, ensure_ascii=False, indent=2) + '\n')
         print('✔ 검색 인덱스 토픽 연결: %s' % ', '.join(pkg['topic_ids']))
 
-    if approve:
+    if case['review_status'] == 'published':
         build_and_verify(field, case_id, case, bool(pkg.get('topic_ids')))
+    elif case['review_status'] == AWAITING:
+        print('· 블로그 발행 대기(awaiting_blog) — 네이버 게시가 감지되면 자동 발행됩니다. 홈페이지 미노출')
     else:
         print('· 검수 대기 상태 — 홈페이지에는 노출되지 않음. 승인 시: --approve-id %s' % case_id)
-    log_publish({'id': case_id, 'action': 'approve+build' if approve else 'register',
+    if case['center_feature']:
+        print('· 전담센터 대표 성공사례 반영 지정됨 — 발행 후 큐레이션 반영 필요(publish-log에 기록)')
+    log_publish({'id': case_id, 'action': case['review_status'],
+                 'center_feature': case['center_feature'],
                  'lawyer': pkg['lawyer'], 'package': os.path.basename(pkg_dir.rstrip('/')),
                  'dry_run': dry})
     if dry:
@@ -270,12 +280,19 @@ def cmd_approve_id(case_id):
         die('사례 없음: ' + case_id)
     if c.get('review_status') in OK_STATUS:
         die('이미 승인·발행된 사례: ' + case_id)
-    c['review_status'] = 'approved'
-    io.open(jp, 'w', encoding='utf-8').write(json.dumps(doc, ensure_ascii=False, indent=2) + '\n')
-    touched = any(case_id in t['case_ids'] for t in load_json(os.path.join(ROOT, 'content/practice-topics.json'))['topics'])
-    build_and_verify(field, case_id, c, touched)
-    log_publish({'id': case_id, 'action': 'approve+build'})
-    print('✔ 승인·발행 완료: %s — 커밋·푸시하면 배포됩니다' % case_id)
+    if c.get('blog_url'):
+        c['review_status'] = 'published'
+        io.open(jp, 'w', encoding='utf-8').write(json.dumps(doc, ensure_ascii=False, indent=2) + '\n')
+        touched = any(case_id in t['case_ids'] for t in load_json(os.path.join(ROOT, 'content/practice-topics.json'))['topics'])
+        build_and_verify(field, case_id, c, touched)
+        log_publish({'id': case_id, 'action': 'approve+publish'})
+        print('✔ 승인·발행 완료: %s — 커밋·푸시하면 배포됩니다' % case_id)
+    else:
+        c['review_status'] = AWAITING
+        io.open(jp, 'w', encoding='utf-8').write(json.dumps(doc, ensure_ascii=False, indent=2) + '\n')
+        log_publish({'id': case_id, 'action': 'approved_awaiting_blog'})
+        print('✔ 승인 완료: %s — 블로그 발행 대기(awaiting_blog). 네이버 게시가 감지되면 자동 발행됩니다' % case_id)
+        print('  (즉시 발행: --set-blog-url %s <글URL>)' % case_id)
 
 def cmd_set_blog_url(case_id, url):
     if not re.match(r'^https://blog\.naver\.com/cheong_byeon/\d+$', url):
@@ -291,11 +308,21 @@ def cmd_set_blog_url(case_id, url):
             if x['id'] != case_id and (x.get('blog_url') or '') == url:
                 die('이미 %s에 등록된 블로그 URL' % x['id'])
     c['blog_url'] = url
-    io.open(jp, 'w', encoding='utf-8').write(json.dumps(doc, ensure_ascii=False, indent=2) + '\n')
-    if c.get('review_status') in OK_STATUS:
+    if c.get('review_status') == AWAITING:
+        c['review_status'] = 'published'
+        io.open(jp, 'w', encoding='utf-8').write(json.dumps(doc, ensure_ascii=False, indent=2) + '\n')
+        touched = any(case_id in t['case_ids'] for t in load_json(os.path.join(ROOT, 'content/practice-topics.json'))['topics'])
+        build_and_verify(field, case_id, c, touched)
+        log_publish({'id': case_id, 'action': 'blog_publish', 'blog_url': url,
+                     'center_feature': bool(c.get('center_feature'))})
+        print('✔ 블로그 발행 확인 → 홈페이지 발행 완료: %s — 커밋·푸시하면 배포됩니다' % case_id)
+    elif c.get('review_status') in OK_STATUS:
+        io.open(jp, 'w', encoding='utf-8').write(json.dumps(doc, ensure_ascii=False, indent=2) + '\n')
         run([sys.executable, os.path.join(ROOT, 'tools/build_success.py'), field])
-    log_publish({'id': case_id, 'action': 'set_blog_url', 'blog_url': url})
-    print('✔ 블로그 URL 등록: %s ← %s' % (case_id, url))
+        log_publish({'id': case_id, 'action': 'set_blog_url', 'blog_url': url})
+        print('✔ 블로그 링크 갱신: %s ← %s' % (case_id, url))
+    else:
+        die('검수 승인 전 상태(%s) — 먼저 --approve-id %s' % (c.get('review_status'), case_id))
 
 def restore_on_fail():
     subprocess.run(['git', 'checkout', '--', '.'], cwd=ROOT)
