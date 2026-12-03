@@ -61,9 +61,11 @@ else:
     r = subprocess.run([sys.executable, 'tools/build_topics.py'], cwd=ROOT, capture_output=True, text=True)
     if r.returncode != 0:
         errs.append('검색 인덱스 빌드 실패: ' + (r.stdout + r.stderr)[-400:])
-    d = subprocess.run(['git', 'diff', '-I', '<lastmod>', '--name-only'], cwd=ROOT, capture_output=True, text=True).stdout.strip()
-    if d:
-        errs.append('빌드 재현 불일치(커밋본 ≠ JSON 재생성): ' + d.replace('\n', ', ')[:300])
+    # --name-only는 -I를 무시하므로 텍스트 diff로 판단(lastmod 날짜 차이는 허용)
+    d = subprocess.run(['git', 'diff', '-I', '<lastmod>'], cwd=ROOT, capture_output=True, text=True).stdout
+    if d.strip():
+        names = ', '.join(sorted(set(re.findall(r'^\+\+\+ b/(.+)$', d, re.M))))
+        errs.append('빌드 재현 불일치(커밋본 ≠ JSON 재생성): ' + names[:300])
     subprocess.run(['git', 'checkout', '--', '.'], cwd=ROOT, capture_output=True)
 
 # 5) 링크 검사 (성공사례 체계)
