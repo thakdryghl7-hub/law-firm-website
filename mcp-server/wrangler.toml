@@ -1,0 +1,13 @@
+# 청변 콘텐츠 발행 MCP 서버 — Cloudflare Workers 배포 설정
+# 배포:  cd mcp-server && npx wrangler deploy
+# 비밀:  npx wrangler secret put GITHUB_TOKEN   (fine-grained PAT: law-firm-website
+#                                               Contents RW + Actions RW 권한만)
+#        npx wrangler secret put MCP_SECRET     (긴 무작위 문자열 — 접속 경로가 됨)
+# KV  :  npx wrangler kv namespace create CB_KV 후 아래 id 교체
+name = "cheongbyeon-mcp"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[[kv_namespaces]]
+binding = "CB_KV"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"

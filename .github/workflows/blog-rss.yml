@@ -18,7 +18,7 @@ on:
         description: '네이버 글 URL (https://blog.naver.com/cheong_byeon/글번호)'
         required: false
 concurrency:
-  group: blog-rss-sync
+  group: content-pipeline
   cancel-in-progress: false
 permissions:
   contents: write

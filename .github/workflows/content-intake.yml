@@ -1,0 +1,36 @@
+# MCP 승인(approve_content) → 콘텐츠 패키지를 기존 v1.1 파이프라인으로 처리.
+# publish_case.py가 검증·중복·ID 부여·awaiting_blog 등록까지 수행하고,
+# 처리된 intake 폴더는 삭제 후 커밋한다. 실패 시 커밋 없음(기존 홈페이지 유지).
+name: content-intake
+on:
+  workflow_dispatch:
+    inputs:
+      package:
+        description: 'intake/ 폴더명 (예: pkg-20261203-ab12c)'
+        required: true
+concurrency:
+  group: content-pipeline
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install --quiet pillow
+      - name: 패키지명 검증
+        run: |
+          [[ "${{ inputs.package }}" =~ ^pkg-[a-z0-9-]+$ ]] || { echo "잘못된 패키지명"; exit 1; }
+      - name: 파이프라인 실행 (등록 → awaiting_blog)
+        run: python3 tools/publish_case.py "intake/${{ inputs.package }}" --approve
+      - name: 반입함 정리 및 커밋
+        run: |
+          git config user.name "cheongbyeon-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git rm -rq "intake/${{ inputs.package }}"
+          git add -A
+          git commit -m "콘텐츠 등록(검수 완료·블로그 발행 대기): ${{ inputs.package }} [mcp-intake]"
+          git push
