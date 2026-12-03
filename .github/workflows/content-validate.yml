@@ -1,0 +1,19 @@
+# 콘텐츠 안전망 — content/·cases/·intake/ 가 바뀌는 모든 푸시·PR에서
+# 데이터 정합성, 개인정보 패턴, 빌드 재현, 링크를 검사한다.
+# 실패하면 커밋에 빨간 X가 표시된다(배포 중단 신호 → 즉시 git revert).
+name: content-validate
+on:
+  push:
+    branches: [main]
+    paths: ['content/**', 'cases/**', 'intake/**', 'success*.html', 'tools/**', 'sitemap.xml']
+  pull_request:
+    paths: ['content/**', 'cases/**', 'intake/**', 'success*.html', 'tools/**', 'sitemap.xml']
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: 데이터·개인정보·빌드 재현 검사
+        run: python3 tools/ci_validate.py

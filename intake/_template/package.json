@@ -1,0 +1,31 @@
+{
+  "field": "family",
+  "lawyer": "김수민",
+  "pii_cleared": false,
+  "source_post_title": "네이버 블로그 글 제목 그대로",
+  "blog_url": null,
+  "topic_ids": [],
+  "case": {
+    "title": "홈페이지 성공사례 제목 (결과 중심 한 줄)",
+    "badge": "핵심 결과 (예: 전부 승소)",
+    "type_label": "사건 유형 · 세부 유형",
+    "filter_categories": ["divorce"],
+    "filter_category_labels": ["이혼"],
+    "summary": "목록 카드에 쓰일 1~2문장 요약",
+    "detail": {
+      "summary_line": "상세 상단 한 줄 요약",
+      "issues": ["쟁점 1", "쟁점 2"],
+      "overview": "사건 개요 — 의뢰인이 처한 상황과 분쟁 경위",
+      "assistance": "청변의 조력 — 어떤 법률적 대응을 했는지",
+      "result": "결과 — 법원 판단·처분 결과",
+      "implications": "시사점 — 같은 상황의 독자에게 주는 의미"
+    },
+    "seo": {
+      "title": "검색용 제목 | 법률사무소 청변",
+      "description": "검색 결과에 보일 120~160자 설명",
+      "image_alt": "증빙 이미지 대체 텍스트 (판결문/결정문 비식별 사본 등)"
+    },
+    "review_status": "pending_review",
+    "source_note": "원고 출처·검증 메모 (선택)"
+  }
+}
