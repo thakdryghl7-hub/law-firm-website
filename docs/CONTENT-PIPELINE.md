@@ -23,7 +23,7 @@ ChatGPT 작성 ──▶ intake/<사건>/ 패키지     (package.json + blog.md 
                      │
         GitHub Actions
           ├─ content-validate: 모든 콘텐츠 변경에 JSON·개인정보·빌드 재현·링크 검사 (안전망)
-          └─ blog-rss-sync: 6시간마다 네이버 RSS 확인 → 새 글을 blog_url에 자동 연결·재빌드·커밋
+          └─ blog-rss-sync: 10분마다 네이버 RSS 확인 → 검수 완료(awaiting_blog) 사례와 매칭된 새 글을 자동 발행(빌드·검증·커밋)
 ```
 
 - **검수 게이트**: `review_status`가 approved 계열이 아니면 빌더가 아예 노출하지 않음(기존 체계 재사용).
@@ -61,5 +61,5 @@ ChatGPT 작성 ──▶ intake/<사건>/ 패키지     (package.json + blog.md 
 
 ## 비용
 
-- GitHub Pages·Actions(공개 저장소): **무료**. RSS 워크플로 하루 4회 × 약 1분 — 공개 저장소는 무제한.
+- GitHub Pages·Actions(공개 저장소): **무료**. RSS 워크플로 10분 주기 × 약 30초 — 공개 저장소는 무제한.
 - 별도 서버·DB 없음. 추가 비용 0원.
