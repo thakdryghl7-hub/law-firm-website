@@ -62,9 +62,10 @@ p.body{font-size:15px;line-height:2.0;color:var(--txt);word-break:keep-all}
 .lawyer .in{position:absolute;inset:12px;padding:56px 56px 0}
 .lawyer.left .in{padding-left:70px;padding-right:62px}
 .lawyer.right .in{padding-left:62px;padding-right:70px}
-.lawyer .ph{margin-top:22px;width:100%;height:300px;overflow:hidden;background:#EDEFF2}
-.lawyer .ph img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
-.lawyer .nmrow{margin-top:24px;display:flex;align-items:baseline;gap:14px}
+.lawyer .toprow{margin-top:22px;display:flex;gap:26px;align-items:flex-end}
+.lawyer .ph{flex:0 0 232px;width:232px;height:290px;overflow:hidden;background:#EDEFF2}
+.lawyer .ph img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.lawyer .nmrow{display:flex;flex-direction:column;gap:10px;padding-bottom:6px}
 .lawyer .nm{font-family:S;font-weight:700;font-size:25px;color:var(--navy)}
 .lawyer .ti{font-weight:600;font-size:10.5px;letter-spacing:.2em;color:var(--gold)}
 .lawyer .grp{margin-top:18px}
@@ -213,8 +214,10 @@ p.body{font-size:15px;line-height:2.0;color:var(--txt);word-break:keep-all}
 <div class="page lawyer left" id="p4">
   <div class="in">
     <div class="lbl">OUR LAWYERS</div>
-    <div class="ph"><img src="assets/kim-sc.jpg"></div>
-    <div class="nmrow"><span class="nm">김성찬 대표변호사</span><span class="ti">REPRESENTATIVE LAWYER</span></div>
+    <div class="toprow">
+      <div class="ph"><img src="assets/kim-sc.jpg"></div>
+      <div class="nmrow"><span class="ti">REPRESENTATIVE LAWYER</span><span class="nm">김성찬<br>대표변호사</span></div>
+    </div>
     <div class="grp">
       <div class="gt">학력</div>
       <ul>
@@ -241,8 +244,10 @@ p.body{font-size:15px;line-height:2.0;color:var(--txt);word-break:keep-all}
 <div class="page lawyer right" id="p5">
   <div class="in">
     <div class="lbl" style="visibility:hidden">OUR LAWYERS</div>
-    <div class="ph"><img src="assets/kim-sm.jpg"></div>
-    <div class="nmrow"><span class="nm">김수민 변호사</span><span class="ti">LAWYER</span></div>
+    <div class="toprow">
+      <div class="ph"><img src="assets/kim-sm.jpg"></div>
+      <div class="nmrow"><span class="ti">LAWYER</span><span class="nm">김수민<br>변호사</span></div>
+    </div>
     <div class="grp">
       <div class="gt">학력</div>
       <ul>
