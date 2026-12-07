@@ -24,12 +24,20 @@ p.body{font-size:15px;line-height:2.0;color:var(--txt);word-break:keep-all}
 
 /* ========== P1 앞표지 ========== */
 #p1{background:linear-gradient(168deg,#091628 0%,#0A192F 52%,#102richB 100%);background:linear-gradient(168deg,#091628 0%,#0A192F 52%,#122A47 100%);color:#fff}
-#p1 .in{position:absolute;inset:12px;display:flex;flex-direction:column;align-items:center;text-align:center}
-#p1 .en{margin-top:120px;font-weight:600;font-size:13px;letter-spacing:.46em;text-indent:.46em;color:#C9B07F}
-#p1 .slo{margin-top:132px;font-family:S;font-weight:600;font-size:40px;line-height:1.85;letter-spacing:.01em}
-#p1 .hr{width:40px;height:1.5px;background:rgba(201,176,127,.9);margin:60px auto 0}
-#p1 .nm{margin-top:56px;font-weight:600;font-size:17px;letter-spacing:.42em;text-indent:.42em;color:rgba(235,240,248,.92)}
-#p1 .sym{position:absolute;bottom:92px;left:50%;transform:translateX(-50%);width:66px;opacity:.95}
+#p1 .in{position:absolute;inset:12px;display:flex;flex-direction:column;align-items:center;text-align:center;overflow:hidden}
+#p1 .frame{position:absolute;inset:26px;border:1px solid rgba(201,176,127,.55);pointer-events:none}
+#p1 .frame::after{content:"";position:absolute;inset:5px;border:1px solid rgba(201,176,127,.22)}
+#p1 .ghost{position:absolute;right:-150px;bottom:-130px;width:560px;opacity:.055;pointer-events:none}
+#p1 .enrow{margin-top:112px;display:flex;align-items:center;gap:18px}
+#p1 .enrow i{display:block;width:34px;height:1px;background:rgba(201,176,127,.6)}
+#p1 .en{font-weight:600;font-size:12.5px;letter-spacing:.44em;text-indent:.44em;color:#C9B07F}
+#p1 .slo{margin-top:148px;font-family:S;font-weight:600;font-size:41px;line-height:1.9;letter-spacing:.01em;position:relative}
+#p1 .slo .g{color:#CBB183}
+#p1 .orn{margin-top:52px;display:flex;align-items:center;gap:14px;justify-content:center}
+#p1 .orn i{display:block;width:52px;height:1px;background:rgba(201,176,127,.5)}
+#p1 .orn b{display:block;width:7px;height:7px;transform:rotate(45deg);border:1px solid rgba(201,176,127,.9)}
+#p1 .nm{margin-top:50px;font-weight:600;font-size:17px;letter-spacing:.42em;text-indent:.42em;color:rgba(235,240,248,.92)}
+#p1 .sym{position:absolute;bottom:86px;left:50%;transform:translateX(-50%);width:62px;opacity:.95}
 
 /* ========== 내지 공통(아이보리 스프레드) ========== */
 .iv{background:var(--ivory)}
@@ -159,9 +167,11 @@ p.body{font-size:15px;line-height:2.0;color:var(--txt);word-break:keep-all}
 <!-- P1 앞표지 -->
 <div class="page" id="p1">
   <div class="in">
-    <div class="en">CHEONGBYEON LAW OFFICE</div>
-    <div class="slo">법률서비스의 품질은<br>변호사의 정성이 결정합니다</div>
-    <div class="hr"></div>
+    <img class="ghost" src="assets/sym-white.png">
+    <div class="frame"></div>
+    <div class="enrow"><i></i><span class="en">CHEONGBYEON LAW OFFICE</span><i></i></div>
+    <div class="slo">법률서비스의 <span class="g">품질</span>은<br>변호사의 <span class="g">정성</span>이 결정합니다</div>
+    <div class="orn"><i></i><b></b><i></i></div>
     <div class="nm">법률사무소 청변</div>
     <img class="sym" src="assets/sym-white.png">
   </div>
