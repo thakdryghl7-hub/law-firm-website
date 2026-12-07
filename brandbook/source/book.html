@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<style>
+/* ============ 법률사무소 청변 브랜드북 A5 12p ============
+   스케일: 1mm = 4px. 페이지(재단여유 포함) 154×216mm = 616×864px
+   재단선: 사방 12px(3mm) 안쪽. 안전여백: 재단선에서 상 44 / 하 48 / 외측 46 / 제본측 60px */
+@font-face{font-family:P;src:url(../fonts/Pretendard-Regular.otf);font-weight:400}
+@font-face{font-family:P;src:url(../fonts/Pretendard-SemiBold.otf);font-weight:600}
+@font-face{font-family:P;src:url(../fonts/Pretendard-ExtraBold.otf);font-weight:800}
+@font-face{font-family:P;src:url(../fonts/Pretendard-Black.otf);font-weight:900}
+@font-face{font-family:S;src:url(../fonts/NotoSerifKR.ttf);font-weight:200 900}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#808080;font-family:P,sans-serif;display:flex;flex-wrap:wrap;gap:24px;padding:20px;width:1340px}
+.page{width:616px;height:864px;position:relative;overflow:hidden;background:#fff;color:#1E2A3C}
+.page{--navy:#0A192F;--navy2:#13253D;--ivory:#F6F3EC;--ivory2:#EFEAE0;--gold:#B49563;--txt:#232F42;--sub:#5C6675}
+
+/* 공통 요소 */
+.lbl{font-weight:600;font-size:13px;letter-spacing:.34em;color:var(--gold)}
+.pnum{position:absolute;bottom:34px;font-size:10.5px;letter-spacing:.08em;color:#9AA2AE;font-weight:600}
+.pnum.l{left:58px}.pnum.r{right:58px}
+h2.ser{font-family:S;font-weight:600;font-size:40px;line-height:1.58;letter-spacing:-.005em;color:var(--navy)}
+p.body{font-size:15px;line-height:2.0;color:var(--txt);word-break:keep-all}
+.rule{width:44px;height:2px;background:var(--gold)}
+
+/* ========== P1 앞표지 ========== */
+#p1{background:linear-gradient(168deg,#091628 0%,#0A192F 52%,#102richB 100%);background:linear-gradient(168deg,#091628 0%,#0A192F 52%,#122A47 100%);color:#fff}
+#p1 .in{position:absolute;inset:12px;display:flex;flex-direction:column;align-items:center;text-align:center}
+#p1 .en{margin-top:120px;font-weight:600;font-size:13px;letter-spacing:.46em;text-indent:.46em;color:#C9B07F}
+#p1 .slo{margin-top:132px;font-family:S;font-weight:600;font-size:40px;line-height:1.85;letter-spacing:.01em}
+#p1 .hr{width:40px;height:1.5px;background:rgba(201,176,127,.9);margin:60px auto 0}
+#p1 .nm{margin-top:56px;font-weight:600;font-size:17px;letter-spacing:.42em;text-indent:.42em;color:rgba(235,240,248,.92)}
+#p1 .sym{position:absolute;bottom:92px;left:50%;transform:translateX(-50%);width:66px;opacity:.95}
+
+/* ========== 내지 공통(아이보리 스프레드) ========== */
+.iv{background:var(--ivory)}
+
+/* P2 철학 (좌) */
+#p2 .in{position:absolute;inset:12px;padding:68px 60px 0 70px}
+#p2 h2.ser{margin-top:26px;font-size:37px}
+#p2 .bd{margin-top:40px;max-width:420px}
+#p2 .bd p{font-size:14.5px;line-height:2.05;color:var(--txt);margin-bottom:22px;word-break:keep-all}
+#p2 .bd p b{font-weight:600;color:var(--navy)}
+#p2 .pnum{bottom:238px}
+#p2 .photo{position:absolute;left:12px;right:12px;bottom:12px;height:218px;overflow:hidden}
+#p2 .photo img{width:100%;height:100%;object-fit:cover;object-position:center 58%}
+#p2 .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(246,243,236,.25),rgba(10,25,47,.06))}
+
+/* P3 핵심가치 (우) */
+#p3 .in{position:absolute;inset:12px;padding:68px 70px 0 62px}
+#p3 h2.ser{margin-top:26px;font-size:34px}
+#p3 .vals{margin-top:48px;display:flex;flex-direction:column;gap:38px}
+#p3 .v{display:flex;gap:22px}
+#p3 .v .no{flex:0 0 40px;font-family:S;font-weight:600;font-size:26px;color:var(--gold);padding-top:2px}
+#p3 .v h3{font-weight:800;font-size:17.5px;color:var(--navy);letter-spacing:.01em}
+#p3 .v h3 em{font-style:normal;font-weight:600;font-size:11px;letter-spacing:.22em;color:var(--gold);margin-left:10px}
+#p3 .v p{margin-top:10px;font-size:13.5px;line-height:1.95;color:var(--txt);word-break:keep-all}
+#p3 .close{margin-top:54px;border-top:1px solid #DDD5C4;padding-top:30px}
+#p3 .close .ser2{font-family:S;font-weight:600;font-size:19px;line-height:1.8;color:var(--navy)}
+#p3 .close .nm{margin-top:14px;font-weight:600;font-size:12px;letter-spacing:.3em;color:var(--sub)}
+
+/* P4/P5 변호사 (화이트 스프레드) */
+.lawyer .in{position:absolute;inset:12px;padding:64px 56px 0}
+.lawyer.left .in{padding-left:70px;padding-right:62px}
+.lawyer.right .in{padding-left:62px;padding-right:70px}
+.lawyer .ph{margin-top:30px;width:100%;height:430px;overflow:hidden;background:#EDEFF2}
+.lawyer .ph img{width:100%;height:100%;object-fit:cover;object-position:center 12%}
+.lawyer .nmrow{margin-top:34px;display:flex;align-items:baseline;gap:14px}
+.lawyer .nm{font-family:S;font-weight:700;font-size:27px;color:var(--navy)}
+.lawyer .ti{font-weight:600;font-size:10.5px;letter-spacing:.2em;color:var(--gold)}
+.lawyer .grp{margin-top:24px}
+.lawyer .gt{font-weight:800;font-size:12px;color:var(--navy);letter-spacing:.12em;border-bottom:1px solid #E2E5EA;padding-bottom:8px}
+.lawyer ul{list-style:none;margin-top:12px}
+.lawyer li{font-size:12.8px;line-height:1.62;color:var(--txt);padding:2.5px 0;display:flex;gap:9px}
+.lawyer li .tag{flex:0 0 18px;font-weight:800;font-size:10.5px;color:var(--gold);padding-top:2px}
+.lawyer li .tag.old{color:#9AA2AE}
+
+/* P6/P7 업무분야 (아이보리 스프레드) */
+.pa .in{position:absolute;inset:12px;padding:60px 56px 0}
+.pa.left .in{padding-left:70px;padding-right:58px}
+.pa.right .in{padding-left:58px;padding-right:70px}
+.pa h2.ser{font-size:25px;line-height:1.7;margin-top:20px}
+.pa .sec{margin-top:30px}
+.pa .sec:first-of-type{margin-top:34px}
+.pa .ht{display:flex;align-items:baseline;gap:12px}
+.pa .ht h3{font-weight:800;font-size:18.5px;color:var(--navy)}
+.pa .ht em{font-style:normal;font-weight:600;font-size:10px;letter-spacing:.18em;color:var(--gold)}
+.pa .intro{margin-top:10px;font-size:12.6px;line-height:1.88;color:var(--txt);word-break:keep-all}
+.pa .works{margin-top:12px;display:grid;grid-template-columns:1fr 1fr;column-gap:26px;row-gap:5px}
+.pa .works span{font-size:12px;color:var(--sub);line-height:1.6;padding-left:13px;position:relative}
+.pa .works span::before{content:"";position:absolute;left:0;top:9px;width:5px;height:1.5px;background:var(--gold)}
+.pa .qrrow{margin-top:13px;display:flex;align-items:center;gap:12px}
+.pa .qrrow img{width:70px;height:70px;padding:5px;background:#fff;border:1px solid #E4DFD2}
+.pa .qrrow .u{font-weight:600;font-size:11.5px;color:var(--navy);letter-spacing:.02em}
+.pa .qrrow .ud{font-size:10.5px;color:var(--sub);margin-top:3px}
+
+/* P8 약속 (화이트) / P9 프로세스 */
+#p8 .in{position:absolute;inset:12px;padding:66px 58px 0 70px}
+#p8 h2.ser{font-size:30px;line-height:1.7;margin-top:22px}
+#p8 .cm{margin-top:44px;display:flex;flex-direction:column;gap:36px}
+#p8 .c .no{font-family:S;font-weight:600;font-size:24px;color:var(--gold)}
+#p8 .c h3{margin-top:8px;font-weight:800;font-size:16.5px;color:var(--navy)}
+#p8 .c p{margin-top:9px;font-size:12.8px;line-height:1.92;color:var(--txt);word-break:keep-all}
+#p9 .in{position:absolute;inset:12px;padding:66px 70px 0 58px}
+#p9 h2.ser{font-size:30px;line-height:1.7;margin-top:22px}
+#p9 .tl{margin-top:44px;position:relative;padding-left:34px}
+#p9 .tl::before{content:"";position:absolute;left:8px;top:8px;bottom:14px;width:1.5px;background:#D9D2C2}
+#p9 .st{position:relative;margin-bottom:31px}
+#p9 .st::before{content:"";position:absolute;left:-31px;top:5px;width:11px;height:11px;border-radius:50%;background:var(--ivory);border:2.5px solid var(--gold)}
+#p9 .st .sn{font-weight:600;font-size:10px;letter-spacing:.22em;color:var(--gold)}
+#p9 .st h3{margin-top:5px;font-weight:800;font-size:15.5px;color:var(--navy)}
+#p9 .st p{margin-top:7px;font-size:12.6px;line-height:1.85;color:var(--txt);word-break:keep-all}
+
+/* P10 공간 (화이트, 사진 중심) */
+#p10 .in{position:absolute;inset:12px;padding:62px 56px 0 70px}
+#p10 h2.ser{font-size:29px;line-height:1.7;margin-top:20px}
+#p10 .bd{margin-top:26px;font-size:13px;line-height:1.95;color:var(--txt);word-break:keep-all;max-width:430px}
+#p10 .g{position:absolute;left:12px;right:12px;bottom:60px}
+#p10 .g .big{width:100%;height:260px;overflow:hidden}
+#p10 .g .big img{width:100%;height:100%;object-fit:cover;object-position:center 55%}
+#p10 .g .row{display:flex;gap:6px;margin-top:6px}
+#p10 .g .row div{flex:1;height:150px;overflow:hidden}
+#p10 .g .row img{width:100%;height:100%;object-fit:cover}
+#p10 .cap{position:absolute;left:70px;bottom:22px;font-weight:600;font-size:10px;letter-spacing:.3em;color:#9AA2AE}
+
+/* P11 온라인 전담센터 */
+#p11 .in{position:absolute;inset:12px;padding:62px 70px 0 58px}
+#p11 h2.ser{font-size:27px;line-height:1.72;margin-top:20px}
+#p11 .intro{margin-top:22px;font-size:12.8px;line-height:1.9;color:var(--txt);word-break:keep-all}
+#p11 .site{margin-top:26px;display:flex;gap:18px;align-items:flex-start;border-top:1px solid #E7E2D4;padding-top:22px}
+#p11 .site:first-of-type{border-top:none;padding-top:0;margin-top:30px}
+#p11 .site img{flex:0 0 86px;width:86px;height:86px;padding:7px;background:#fff;border:1px solid #E4DFD2}
+#p11 .site h3{font-weight:800;font-size:14.5px;color:var(--navy)}
+#p11 .site .u{margin-top:4px;font-weight:600;font-size:11.5px;color:var(--gold);letter-spacing:.02em}
+#p11 .site p{margin-top:7px;font-size:11.8px;line-height:1.75;color:var(--sub);word-break:keep-all}
+#p11 .note{margin-top:24px;font-size:10px;line-height:1.7;color:#9AA2AE;word-break:keep-all}
+
+/* P12 뒷표지 */
+#p12{background:linear-gradient(168deg,#091628 0%,#0A192F 52%,#122A47 100%);color:#fff}
+#p12 .in{position:absolute;inset:12px;padding:86px 70px 0;display:flex;flex-direction:column}
+#p12 .slo{font-family:S;font-weight:600;font-size:26px;line-height:1.95;color:#fff}
+#p12 .brand{margin-top:34px;display:flex;align-items:center;gap:14px}
+#p12 .brand img{height:30px}
+#p12 .sec{margin-top:46px}
+#p12 .st{font-weight:600;font-size:11px;letter-spacing:.3em;color:#C9B07F}
+#p12 .tel{margin-top:12px;font-weight:900;font-size:34px;letter-spacing:.01em}
+#p12 .tels{margin-top:7px;font-size:12.5px;color:rgba(222,230,243,.75)}
+#p12 .adr{margin-top:14px;font-size:13.5px;line-height:1.95;color:rgba(230,237,247,.92)}
+#p12 .adr b{font-weight:800;color:#fff}
+#p12 .foot{position:absolute;left:70px;right:70px;bottom:46px;display:flex;align-items:flex-end;justify-content:space-between}
+#p12 .dom{font-weight:600;font-size:13px;color:#C9B07F;letter-spacing:.04em}
+#p12 .legal{margin-top:10px;font-size:10px;color:rgba(222,230,243,.55)}
+#p12 .qrbox{text-align:center}
+#p12 .qrbox img{width:92px;height:92px;background:#fff;padding:8px;border-radius:4px}
+#p12 .qrbox div{margin-top:8px;font-size:10px;letter-spacing:.14em;color:rgba(222,230,243,.8);font-weight:600}
+</style></head>
+<body>
+
+<!-- P1 앞표지 -->
+<div class="page" id="p1">
+  <div class="in">
+    <div class="en">CHEONGBYEON LAW OFFICE</div>
+    <div class="slo">법률서비스의 품질은<br>변호사의 정성이 결정합니다</div>
+    <div class="hr"></div>
+    <div class="nm">법률사무소 청변</div>
+    <img class="sym" src="assets/sym-white.png">
+  </div>
+</div>
+
+<!-- P2 철학 (좌) -->
+<div class="page iv" id="p2">
+  <div class="in">
+    <div class="lbl">OUR PHILOSOPHY</div>
+    <h2 class="ser">하나의 사건이 아닌,<br>한 사람의 삶을 바라봅니다</h2>
+    <div class="bd">
+      <p>변호사에게는 수많은 사건 중 하나일 수 있지만, 의뢰인에게는 자신의 삶을 좌우하는 중요한 문제일 수 있습니다.</p>
+      <p><b>법률사무소 청변은 이러한 무게를 이해합니다.</b></p>
+      <p>의뢰인이 건네는 작은 자료 하나까지 세심하게 검토하고, 충분한 소통을 통해 사건의 본질을 파악하며, 의뢰인에게 실질적으로 도움이 되는 해결책을 고민합니다.</p>
+      <p>대형로펌에서 쌓은 경험과 전문성에 의뢰인을 향한 정성을 더합니다.<br><b>그것이 청변이 추구하는 법률서비스입니다.</b></p>
+    </div>
+    <div class="pnum l">02</div>
+  </div>
+  <div class="photo"><img src="assets/office-consult.jpg"></div>
+</div>
+
+<!-- P3 핵심가치 (우) -->
+<div class="page iv" id="p3">
+  <div class="in">
+    <div class="lbl">OUR VALUES</div>
+    <h2 class="ser">정성은 과정에서,<br>전문성은 판단에서 드러납니다</h2>
+    <div class="vals">
+      <div class="v"><div class="no">01</div><div>
+        <h3>정성<em>DEDICATION</em></h3>
+        <p>사건의 크기나 유형에 관계없이 의뢰인의 이야기를 충분히 듣습니다. 작은 사실관계와 자료도 놓치지 않도록 세심하게 검토합니다.</p>
+      </div></div>
+      <div class="v"><div class="no">02</div><div>
+        <h3>전문성<em>PROFESSIONALISM</em></h3>
+        <p>법률과 판례에 대한 검토는 물론, 사건의 구체적인 사실관계와 실무적인 해결 가능성을 종합적으로 고려합니다.</p>
+      </div></div>
+      <div class="v"><div class="no">03</div><div>
+        <h3>책임감<em>RESPONSIBILITY</em></h3>
+        <p>최초 상담부터 사건의 종결까지 변호사가 직접 사건을 검토하고 수행합니다. 의뢰인에게 필요한 법률서비스가 무엇인지 끊임없이 고민합니다.</p>
+      </div></div>
+    </div>
+    <div class="close">
+      <div class="ser2">정성을 다하는 변호사,<br>신뢰할 수 있는 법률서비스.</div>
+      <div class="nm">법률사무소 청변</div>
+    </div>
+    <div class="pnum r">03</div>
+  </div>
+</div>
+
+<!-- P4 김성찬 (좌) -->
+<div class="page lawyer left" id="p4">
+  <div class="in">
+    <div class="lbl">OUR LAWYERS</div>
+    <div class="ph"><img src="assets/kim-sc.jpg"></div>
+    <div class="nmrow"><span class="nm">김성찬 대표변호사</span><span class="ti">REPRESENTATIVE LAWYER</span></div>
+    <div class="grp">
+      <div class="gt">학력</div>
+      <ul>
+        <li><span class="tag">·</span>인하대학교 법학전문대학원 졸업</li>
+        <li><span class="tag">·</span>인하대학교 아태물류학부 졸업</li>
+      </ul>
+    </div>
+    <div class="grp">
+      <div class="gt">주요 경력</div>
+      <ul>
+        <li><span class="tag">현</span>법률사무소 청변 대표변호사</li>
+        <li><span class="tag">현</span>인천광역시교육청 학교폭력 제로센터 법률지원단 위촉위원</li>
+        <li><span class="tag">현</span>인천광역시 시민감사관</li>
+        <li><span class="tag">현</span>대법원 국선변호인</li>
+        <li><span class="tag old">전</span>법무법인(유한) 대륜</li>
+        <li><span class="tag old">전</span>주식회사 KT</li>
+      </ul>
+    </div>
+    <div class="pnum l">04</div>
+  </div>
+</div>
+
+<!-- P5 김수민 (우) -->
+<div class="page lawyer right" id="p5">
+  <div class="in">
+    <div class="lbl" style="visibility:hidden">OUR LAWYERS</div>
+    <div class="ph"><img src="assets/kim-sm.jpg"></div>
+    <div class="nmrow"><span class="nm">김수민 변호사</span><span class="ti">LAWYER</span></div>
+    <div class="grp">
+      <div class="gt">학력</div>
+      <ul>
+        <li><span class="tag">·</span>인하대학교 법학전문대학원 졸업</li>
+        <li><span class="tag">·</span>고려대학교 미디어학부 졸업</li>
+      </ul>
+    </div>
+    <div class="grp">
+      <div class="gt">주요 경력</div>
+      <ul>
+        <li><span class="tag">현</span>법률사무소 청변 변호사</li>
+        <li><span class="tag">현</span>인천지방검찰청 피해자 국선변호사</li>
+        <li><span class="tag">현</span>인천광역시 시민감사관</li>
+        <li><span class="tag">현</span>인천 공동주택관리지원위원회 위원</li>
+        <li><span class="tag old">전</span>법무법인 YK</li>
+        <li><span class="tag old">전</span>NHN 사내변호사</li>
+      </ul>
+    </div>
+    <div class="pnum r">05</div>
+  </div>
+</div>
+
+<!-- P6 업무분야 ① (좌) -->
+<div class="page iv pa left" id="p6">
+  <div class="in">
+    <div class="lbl">PRACTICE AREAS</div>
+    <h2 class="ser">삶의 중요한 순간에<br>필요한 법률서비스를 제공합니다</h2>
+    <div class="sec">
+      <div class="ht"><h3>이혼·가사</h3><em>DIVORCE &amp; FAMILY</em></div>
+      <p class="intro">가족관계의 변화는 법률적인 문제를 넘어 삶의 중요한 전환점이 됩니다. 청변은 혼인관계의 해소부터 재산관계 정리, 자녀에 관한 문제까지 의뢰인의 구체적인 상황을 고려하여 대응 방향을 검토합니다.</p>
+      <div class="works">
+        <span>재판상 이혼</span><span>협의이혼 · 조정이혼</span>
+        <span>재산분할</span><span>이혼 위자료</span>
+        <span>친권 · 양육권</span><span>양육비 청구 · 변경</span>
+        <span>상간자 손해배상</span><span>상속재산분할 · 유류분</span>
+      </div>
+      <div class="qrrow"><img src="qr/divorce.png"><div><div class="u">이혼·가사 전담센터</div><div class="ud">divorce.cheongbyeon.co.kr</div></div></div>
+    </div>
+    <div class="sec">
+      <div class="ht"><h3>학교폭력</h3><em>SCHOOL VIOLENCE</em></div>
+      <p class="intro">학교폭력 사건은 학생의 현재 학교생활뿐 아니라 향후 진로와 일상에도 영향을 미칠 수 있습니다. 청변은 사건 초기의 사실관계 검토부터 심의위원회 대응, 조치에 대한 불복절차까지 구체적인 대응 방안을 마련합니다.</p>
+      <div class="works">
+        <span>피해학생 보호 · 권리구제</span><span>가해학생 방어 · 조치 대응</span>
+        <span>학교폭력대책심의위원회 대응</span><span>행정심판 · 행정소송</span>
+        <span>집행정지</span><span>학교폭력 관련 손해배상</span>
+      </div>
+      <div class="qrrow"><img src="qr/school.png"><div><div class="u">학교폭력 전담센터</div><div class="ud">school.cheongbyeon.co.kr</div></div></div>
+    </div>
+    <div class="pnum l">06</div>
+  </div>
+</div>
+
+<!-- P7 업무분야 ② (우) -->
+<div class="page iv pa right" id="p7">
+  <div class="in">
+    <div class="lbl" style="visibility:hidden">PRACTICE AREAS</div>
+    <div class="sec" style="margin-top:28px">
+      <div class="ht"><h3>형사</h3><em>CRIMINAL LAW</em></div>
+      <p class="intro">형사사건은 초기 대응부터 수사와 재판 과정에서의 판단이 중요합니다. 청변은 사건의 사실관계와 증거를 면밀히 검토하고, 의뢰인의 법적 지위와 절차에 맞는 대응 전략을 수립합니다.</p>
+      <div class="works">
+        <span>경찰 · 검찰 수사 대응</span><span>형사고소 · 피해자 대리</span>
+        <span>피의자 · 피고인 변호</span><span>영장실질심사 · 구속 대응</span>
+        <span>형사재판 · 항소심</span><span>형사합의 · 피해회복</span>
+      </div>
+    </div>
+    <div class="sec">
+      <div class="ht"><h3>민사·부동산</h3><em>CIVIL &amp; REAL ESTATE</em></div>
+      <p class="intro">민사분쟁에서는 권리관계에 대한 정확한 분석과 실질적인 권리 실현이 중요합니다. 청변은 소송뿐 아니라 협상, 보전처분과 강제집행까지 구체적인 해결 방법을 함께 고려합니다.</p>
+      <div class="works">
+        <span>부동산 · 임대차 분쟁</span><span>전세사기 · 보증금 반환</span>
+        <span>대여금 · 공사대금</span><span>계약 분쟁 · 손해배상</span>
+        <span>가압류 · 가처분</span><span>강제집행 · 채권 회수</span>
+      </div>
+    </div>
+    <div class="sec">
+      <div class="ht"><h3>노동·행정</h3><em>LABOR &amp; ADMINISTRATIVE LAW</em></div>
+      <p class="intro">근로관계와 행정처분으로 발생하는 법률분쟁에 대해 관련 법령과 절차를 검토하고 대응 방안을 제시합니다.</p>
+      <div class="works">
+        <span>임금 · 퇴직금</span><span>부당해고</span>
+        <span>노동 관련 분쟁</span><span>행정처분 불복</span>
+        <span>행정심판 · 행정소송</span>
+      </div>
+    </div>
+    <div class="pnum r">07</div>
+  </div>
+</div>
+
+<!-- P8 세 가지 약속 (좌) -->
+<div class="page" id="p8">
+  <div class="in">
+    <div class="lbl">OUR COMMITMENT</div>
+    <h2 class="ser">의뢰인과의 신뢰는<br>사건을 대하는 방식에서 시작됩니다</h2>
+    <div class="cm">
+      <div class="c">
+        <div class="no">01</div>
+        <h3>변호사 직접 상담 · 직접 수행</h3>
+        <p>청변에서는 사무장이 아닌 변호사가 직접 상담합니다. 상담 과정에서 파악한 사실관계와 의뢰인의 요청을 바탕으로 변호사가 사건을 직접 검토하고 수행하며, 최초 상담부터 사건의 종결까지 책임감 있는 법률서비스를 제공하기 위해 노력합니다.</p>
+      </div>
+      <div class="c">
+        <div class="no">02</div>
+        <h3>의뢰인의 실질적인 이익을 고려한 사건 수임</h3>
+        <p>모든 법률문제가 반드시 소송으로 해결되어야 하는 것은 아닙니다. 사건의 해결 가능성, 예상되는 비용과 절차, 의뢰인이 얻을 수 있는 실질적인 이익을 종합적으로 고려하여 필요한 법률서비스를 제안합니다.</p>
+      </div>
+      <div class="c">
+        <div class="no">03</div>
+        <h3>의뢰인과의 긴밀한 소통</h3>
+        <p>수임 후 담당 변호사와 소통할 수 있는 전용 사건방을 개설합니다. 사건의 진행 상황을 공유하고 중요한 대응 방향을 의뢰인과 함께 논의하며, 의뢰인이 자신의 사건을 충분히 이해할 수 있도록 소통하는 것을 중요하게 생각합니다.</p>
+      </div>
+    </div>
+    <div class="pnum l">08</div>
+  </div>
+</div>
+
+<!-- P9 사건 수행 방식 (우) -->
+<div class="page" id="p9">
+  <div class="in">
+    <div class="lbl">OUR PROCESS</div>
+    <h2 class="ser">상담에서 사건의 종결까지,<br>모든 과정에 정성을 다합니다</h2>
+    <div class="tl">
+      <div class="st"><div class="sn">STEP 01</div><h3>법률상담</h3>
+        <p>변호사가 직접 의뢰인의 이야기를 듣고 사건의 사실관계와 주요 법률적 쟁점을 파악합니다.</p></div>
+      <div class="st"><div class="sn">STEP 02</div><h3>사건 분석 및 대응 방향 검토</h3>
+        <p>관련 자료와 증거, 법령과 판례를 검토하고 의뢰인의 상황에 맞는 대응 방향을 마련합니다.</p></div>
+      <div class="st"><div class="sn">STEP 03</div><h3>수임 및 사건 진행</h3>
+        <p>수임 범위와 비용을 안내하고, 사건에 필요한 서면 작성, 증거 확보와 절차 대응을 진행합니다.</p></div>
+      <div class="st"><div class="sn">STEP 04</div><h3>진행 상황 공유</h3>
+        <p>담당 변호사와의 전용 사건방을 통해 주요 진행 상황을 공유하고 필요한 사항을 논의합니다.</p></div>
+      <div class="st"><div class="sn">STEP 05</div><h3>사건 종결 및 후속 안내</h3>
+        <p>사건의 결과와 법률적 의미를 설명하고, 필요한 경우 후속 절차와 권리 실현 방법을 안내합니다.</p></div>
+    </div>
+    <div class="pnum r">09</div>
+  </div>
+</div>
+
+<!-- P10 공간 (좌) -->
+<div class="page" id="p10">
+  <div class="in">
+    <div class="lbl">OUR OFFICE</div>
+    <h2 class="ser">편안하게 이야기하고,<br>충분히 상담할 수 있는 공간</h2>
+    <p class="bd">법률적인 문제를 이야기하는 것은 누구에게나 쉽지 않은 일입니다. 청변은 의뢰인이 자신의 이야기를 편안하게 전달하고 변호사와 충분히 논의할 수 있는 상담 환경을 중요하게 생각합니다. 의뢰인의 개인정보와 상담 내용의 비밀을 존중하며, 신뢰를 바탕으로 상담을 진행합니다.</p>
+  </div>
+  <div class="g">
+    <div class="big"><img src="assets/office-consult.jpg"></div>
+    <div class="row">
+      <div><img src="assets/office-consult2.jpg" style="object-position:center 40%"></div>
+      <div><img src="assets/office-logowall.jpg" style="object-position:center 42%"></div>
+    </div>
+  </div>
+  <div class="cap">CHEONGBYEON LAW OFFICE</div>
+  <div class="pnum l" style="color:#fff;opacity:0">10</div>
+</div>
+
+<!-- P11 온라인 전담센터 (우) -->
+<div class="page" id="p11">
+  <div class="in">
+    <div class="lbl">ONLINE LEGAL INFORMATION</div>
+    <h2 class="ser">상담 이후에도 필요한<br>법률정보를 확인하실 수 있습니다</h2>
+    <p class="intro">법률사무소 청변은 공식 홈페이지와 분야별 전담센터를 통해 주요 법률정보와 실제 사건 수행 결과를 소개하고 있습니다.</p>
+    <div class="site">
+      <img src="qr/main.png">
+      <div>
+        <h3>법률사무소 청변 공식 홈페이지</h3>
+        <div class="u">cheongbyeon.co.kr</div>
+        <p>사무소 소개, 변호사 소개, 주요 업무분야와 분야별 성공사례</p>
+      </div>
+    </div>
+    <div class="site">
+      <img src="qr/divorce.png">
+      <div>
+        <h3>이혼·가사 전담센터</h3>
+        <div class="u">divorce.cheongbyeon.co.kr</div>
+        <p>이혼, 재산분할, 위자료, 양육권과 가사분쟁에 관한 법률정보와 성공사례</p>
+      </div>
+    </div>
+    <div class="site">
+      <img src="qr/school.png">
+      <div>
+        <h3>학교폭력 전담센터</h3>
+        <div class="u">school.cheongbyeon.co.kr</div>
+        <p>피해학생·가해학생 대응, 학교폭력 조치와 불복절차에 관한 법률정보와 성공사례</p>
+      </div>
+    </div>
+    <p class="note">※ 홈페이지에 소개된 사건 결과는 개별 사건의 구체적인 사실관계에 따른 것으로, 다른 사건에서 동일한 결과를 보장하지 않습니다.</p>
+    <div class="pnum r">11</div>
+  </div>
+</div>
+
+<!-- P12 뒷표지 -->
+<div class="page" id="p12">
+  <div class="in">
+    <div class="slo">당신의 이야기에 귀 기울이고,<br>당신의 문제를 함께 해결합니다</div>
+    <div class="brand"><img src="assets/logo-white.png"></div>
+    <div class="sec">
+      <div class="st">상담 문의</div>
+      <div class="tel">010-9911-2793</div>
+      <div class="tels">24시간 연중무휴 상담 문의</div>
+    </div>
+    <div class="sec">
+      <div class="st">오시는 길</div>
+      <div class="adr">
+        인천광역시 서구 가정로 451,<br>벨라미센텀시티2차 <b>7층 741호</b><br>
+        인천2호선 가정역 6번 출구 도보 1분 · 건물 내 주차 가능
+      </div>
+    </div>
+  </div>
+  <div class="foot">
+    <div>
+      <div class="dom">cheongbyeon.co.kr</div>
+      <div class="legal">광고책임변호사 김성찬 · 법률사무소 청변</div>
+    </div>
+    <div class="qrbox"><img src="qr/contact.png"><div>상담 신청</div></div>
+  </div>
+</div>
+
+</body></html>
