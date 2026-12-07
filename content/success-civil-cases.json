@@ -1,0 +1,1241 @@
+{
+  "_설명": "사건별 원고 작성본. 기존 ID 및 순서 유지. 증빙 이미지 독립 검증 미실시. civil-13 당사자 지위 불일치 확인 필요.",
+  "collection": {
+    "field": "civil",
+    "field_label": "민사 · 부동산",
+    "list_page": "success-civil.html",
+    "filters": [
+      {
+        "key": "lease",
+        "label": "임대차 · 보증금",
+        "count": 5
+      },
+      {
+        "key": "estate",
+        "label": "부동산 · 전세사기",
+        "count": 4
+      },
+      {
+        "key": "money",
+        "label": "대여금 · 부당이득",
+        "count": 7
+      },
+      {
+        "key": "damages",
+        "label": "손해배상",
+        "count": 3
+      },
+      {
+        "key": "preserve",
+        "label": "사해행위 · 보전처분",
+        "count": 3
+      },
+      {
+        "key": "biz",
+        "label": "공사 · 영업 분쟁",
+        "count": 2
+      }
+    ]
+  },
+  "numbering_rule": "SUCCESS CASE 번호는 전체 목록 순서(display_order) 기준으로 고정 부여, 필터 적용 시에도 번호 유지",
+  "cases": [
+    {
+      "success_case_no": 1,
+      "display_order": 1,
+      "legacy_case_id": "Case #2",
+      "id": "civil-01",
+      "title": "지주택 가입계약 무효 및 1.4억 반환",
+      "title_existing": "지주택 가입계약 무효 및 1.4억 반환",
+      "badge": "전액 회수",
+      "type_label": "지역주택조합 · 분담금 반환",
+      "filter_categories": [
+        "estate"
+      ],
+      "filter_category_labels": [
+        "부동산 · 전세사기"
+      ],
+      "image": {
+        "file": "2.jpg",
+        "path": "https://cheongbyeon.co.kr/2.jpg",
+        "alt_existing": "민사 부동산 전액 회수 판결문: 지주택 가입계약 무효 및 1.4억 반환"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224150853438",
+      "hover_summary_existing": "조합의 기망행위를 입증하여 분담금 및 지연이자 전액 확보",
+      "summary": {
+        "overview": "지역주택조합 가입 후 사업 진행이 지연되고 환불 요구가 거절된 사건입니다.",
+        "assistance": "청변은 환불보장 약정의 효력에 관한 조합의 주장을 분석하고 그 약정을 신뢰하여 체결한 가입계약 자체의 무효를 주장하였습니다.",
+        "result": "법원은 두 의뢰인에게 합계 1억 3,900만 원과 지연이자를 지급하라고 판결하였습니다."
+      },
+      "detail": {
+        "summary_line": "지역주택조합 가입 후 사업 진행이 지연되고 환불 요구가 거절된 사건입니다. 법원은 두 의뢰인에게 합계 1억 3,900만 원과 지연이자를 지급하라고 판결하였습니다.",
+        "issues": [
+          "가입계약의 효력",
+          "환불보장 약정"
+        ],
+        "overview": "지역주택조합 가입 후 사업 진행이 지연되고 환불 요구가 거절된 사건입니다.",
+        "assistance": "청변은 환불보장 약정의 효력에 관한 조합의 주장을 분석하고 그 약정을 신뢰하여 체결한 가입계약 자체의 무효를 주장하였습니다.",
+        "result": "법원은 두 의뢰인에게 합계 1억 3,900만 원과 지연이자를 지급하라고 판결하였습니다.",
+        "implications": "가입 당시 설명과 계약 체결 경위는 분담금 반환청구의 중요한 검토 대상입니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "인천 가좌지구 지역주택조합 가입계약, 분담금 및 지연이자 반환받는 법",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "지주택 가입계약 무효 및 1.4억 반환 | 법률사무소 청변",
+        "description": "지역주택조합 가입 후 사업 진행이 지연되고 환불 요구가 거절된 사건입니다. 법원은 두 의뢰인에게 합계 1억 3,900만 원과 지연이자를 지급하라고 판결하였습니다.",
+        "image_alt": "지주택 가입계약 무효 및 1.4억 반환 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 2,
+      "display_order": 2,
+      "legacy_case_id": "Case #3",
+      "id": "civil-02",
+      "title": "사해행위취소 3.7억 청구 방어 승소",
+      "title_existing": "사해행위취소 3.7억 청구 방어 승소",
+      "badge": "전부 기각",
+      "type_label": "사해행위취소 · 방어",
+      "filter_categories": [
+        "preserve"
+      ],
+      "filter_category_labels": [
+        "사해행위 · 보전처분"
+      ],
+      "image": {
+        "file": "3.jpg",
+        "path": "https://cheongbyeon.co.kr/3.jpg",
+        "alt_existing": "민사 부동산 전부 기각 판결문: 사해행위취소 3.7억 청구 방어 승소"
+      },
+      "blog_url": null,
+      "hover_summary_existing": "증여 당시 수익자의 선의를 입증하여 원고 청구 기각",
+      "summary": {
+        "overview": "3억 7,000만 원 규모의 사해행위취소 청구에 대응한 사건입니다.",
+        "assistance": "청변은 증여 당시 수익자가 선의였다는 점을 입증하는 데 주력하였습니다.",
+        "result": "원고의 청구가 기각되었습니다."
+      },
+      "detail": {
+        "summary_line": "3억 7,000만 원 규모의 사해행위취소 청구에 대응한 사건입니다. 원고의 청구가 기각되었습니다.",
+        "issues": [
+          "수익자의 선의",
+          "사해행위취소 요건"
+        ],
+        "overview": "3억 7,000만 원 규모의 사해행위취소 청구에 대응한 사건입니다.",
+        "assistance": "청변은 증여 당시 수익자가 선의였다는 점을 입증하는 데 주력하였습니다.",
+        "result": "원고의 청구가 기각되었습니다.",
+        "implications": "재산 이전 당시의 사정과 수익자의 인식은 사해행위취소 사건에서 중요한 쟁점입니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "기존 홈페이지 추출본 한정",
+      "source_post_title": null,
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "사해행위취소 3.7억 청구 방어 승소 | 법률사무소 청변",
+        "description": "3억 7,000만 원 규모의 사해행위취소 청구에 대응한 사건입니다. 원고의 청구가 기각되었습니다.",
+        "image_alt": "사해행위취소 3.7억 청구 방어 승소 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 3,
+      "display_order": 3,
+      "legacy_case_id": "Case #4",
+      "id": "civil-03",
+      "title": "공사대금 지체상금 90% 감액 방어",
+      "title_existing": "공사대금 지체상금 90% 감액 방어",
+      "badge": "90% 감액",
+      "type_label": "공사대금 · 지체상금 감액",
+      "filter_categories": [
+        "biz"
+      ],
+      "filter_category_labels": [
+        "공사 · 영업 분쟁"
+      ],
+      "image": {
+        "file": "4.jpg",
+        "path": "https://cheongbyeon.co.kr/4.jpg",
+        "alt_existing": "민사 부동산 90% 감액 판결문: 공사대금 지체상금 90% 감액 방어"
+      },
+      "blog_url": null,
+      "hover_summary_existing": "상대측 귀책사유를 입증하여 막대한 손해배상액을 감액",
+      "summary": {
+        "overview": "공사대금 분쟁에서 지체상금 청구에 대응한 사건입니다.",
+        "assistance": "청변은 공사 지연에 관한 상대방의 귀책사유를 입증하여 청구액을 다투었습니다.",
+        "result": "지체상금이 약 90% 감액되었습니다."
+      },
+      "detail": {
+        "summary_line": "공사대금 분쟁에서 지체상금 청구에 대응한 사건입니다. 지체상금이 약 90% 감액되었습니다.",
+        "issues": [
+          "공사 지연의 귀책",
+          "지체상금 산정"
+        ],
+        "overview": "공사대금 분쟁에서 지체상금 청구에 대응한 사건입니다.",
+        "assistance": "청변은 공사 지연에 관한 상대방의 귀책사유를 입증하여 청구액을 다투었습니다.",
+        "result": "지체상금이 약 90% 감액되었습니다.",
+        "implications": "공사 지연의 원인과 계약상 책임을 구체적으로 구분해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "기존 홈페이지 추출본 한정",
+      "source_post_title": null,
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "공사대금 지체상금 90% 감액 방어 | 법률사무소 청변",
+        "description": "공사대금 분쟁에서 지체상금 청구에 대응한 사건입니다. 지체상금이 약 90% 감액되었습니다.",
+        "image_alt": "공사대금 지체상금 90% 감액 방어 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 4,
+      "display_order": 4,
+      "legacy_case_id": "Case #5",
+      "id": "civil-04",
+      "title": "임대차보증금 3.1억 무변론 판결 승소",
+      "title_existing": "임대차보증금 3.1억 무변론 판결 승소",
+      "badge": "전부 승소",
+      "type_label": "임대차보증금 반환",
+      "filter_categories": [
+        "lease"
+      ],
+      "filter_category_labels": [
+        "임대차 · 보증금"
+      ],
+      "image": {
+        "file": "5.jpg",
+        "path": "https://cheongbyeon.co.kr/5.jpg",
+        "alt_existing": "민사 부동산 전부 승소 판결문: 임대차보증금 3.1억 무변론 판결 승소"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224161310262",
+      "hover_summary_existing": "신속한 법적 조치로 임대인의 보증금 반환 의무 확정",
+      "summary": {
+        "overview": "임대차보증금 3억 1,000만 원을 반환받기 위해 소송을 진행한 사건입니다.",
+        "assistance": "청변은 신속하게 법적 절차를 진행하여 임대인의 보증금 반환 의무를 확정하는 데 주력하였습니다.",
+        "result": "무변론 판결로 보증금 반환청구에서 승소하였습니다."
+      },
+      "detail": {
+        "summary_line": "임대차보증금 3억 1,000만 원을 반환받기 위해 소송을 진행한 사건입니다. 무변론 판결로 보증금 반환청구에서 승소하였습니다.",
+        "issues": [
+          "보증금 반환 의무",
+          "무변론 판결"
+        ],
+        "overview": "임대차보증금 3억 1,000만 원을 반환받기 위해 소송을 진행한 사건입니다.",
+        "assistance": "청변은 신속하게 법적 절차를 진행하여 임대인의 보증금 반환 의무를 확정하는 데 주력하였습니다.",
+        "result": "무변론 판결로 보증금 반환청구에서 승소하였습니다.",
+        "implications": "반환 판결과 실제 회수는 구분되므로 집행 가능성도 검토해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "사용자 동일 사건 확인 및 기존 추출본",
+      "source_post_title": "인천 전세사기 피해자였던 변호사가 알려주는 보증금 빠르게 돌려받는 법 (HUG 이행청구, 전세금반환소송)",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "임대차보증금 3.1억 무변론 판결 승소 | 법률사무소 청변",
+        "description": "임대차보증금 3억 1,000만 원을 반환받기 위해 소송을 진행한 사건입니다. 무변론 판결로 보증금 반환청구에서 승소하였습니다.",
+        "image_alt": "임대차보증금 3.1억 무변론 판결 승소 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 5,
+      "display_order": 5,
+      "legacy_case_id": "Case #89",
+      "id": "civil-05",
+      "title": "카카오톡 금전 지급 약정 — 이행권고결정 확정",
+      "title_existing": "차용증 없는 대여금 — 카카오톡 증거로 이행권고결정",
+      "badge": "이행권고 확정",
+      "type_label": "대여금 · 이행권고",
+      "filter_categories": [
+        "money"
+      ],
+      "filter_category_labels": [
+        "대여금 · 부당이득"
+      ],
+      "image": {
+        "file": "89.jpg",
+        "path": "https://cheongbyeon.co.kr/89.jpg",
+        "alt_existing": "민사 부동산 이행권고 확정 판결문: 차용증 없는 대여금 — 카카오톡 증거로 이행권고결정"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224441557285",
+      "hover_summary_existing": "카카오톡 대화만으로 대여 사실을 입증, 이행권고결정 확정으로 신속 회수",
+      "summary": {
+        "overview": "별도의 계약서 없이 카카오톡으로 금전 지급 약속이 이루어진 사건입니다.",
+        "assistance": "청변은 카카오톡 대화를 근거로 금전 지급 약정의 성립을 주장하고 이행권고결정 절차를 진행하였습니다.",
+        "result": "이행권고결정이 확정되었습니다."
+      },
+      "detail": {
+        "summary_line": "별도의 계약서 없이 카카오톡으로 금전 지급 약속이 이루어진 사건입니다. 이행권고결정이 확정되었습니다.",
+        "issues": [
+          "금전 지급 약정의 증명",
+          "이행권고결정"
+        ],
+        "overview": "별도의 계약서 없이 카카오톡으로 금전 지급 약속이 이루어진 사건입니다.",
+        "assistance": "청변은 카카오톡 대화를 근거로 금전 지급 약정의 성립을 주장하고 이행권고결정 절차를 진행하였습니다.",
+        "result": "이행권고결정이 확정되었습니다.",
+        "implications": "계약서가 없어도 구체적인 금액과 승낙이 담긴 대화는 중요한 증거가 될 수 있습니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "카카오톡 대화만으로 빌려준 돈 받을 수 있을까요?_약정금 청구와 이행권고결정_인천 민사변호사",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "카카오톡 금전 지급 약정 — 이행권고결정 확정 | 법률사무소 청변",
+        "description": "별도의 계약서 없이 카카오톡으로 금전 지급 약속이 이루어진 사건입니다. 이행권고결정이 확정되었습니다.",
+        "image_alt": "카카오톡 금전 지급 약정 — 이행권고결정 확정 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 6,
+      "display_order": 6,
+      "legacy_case_id": "Case #86",
+      "id": "civil-06",
+      "title": "아파트 매도 후 누수 — 하자담보책임 청구 방어",
+      "title_existing": "아파트 매도 후 누수 — 하자담보책임 청구 방어",
+      "badge": "방어 승소",
+      "type_label": "하자담보책임 · 방어",
+      "filter_categories": [
+        "estate",
+        "damages"
+      ],
+      "filter_category_labels": [
+        "부동산 · 전세사기",
+        "손해배상"
+      ],
+      "image": {
+        "file": "86.jpg",
+        "path": "https://cheongbyeon.co.kr/86.jpg",
+        "alt_existing": "민사 부동산 방어 승소 판결문: 아파트 매도 후 누수 — 하자담보책임 청구 방어"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224427491311",
+      "hover_summary_existing": "매매계약 취소·해제까지 청구당한 사안에서 하자 인식 시점과 범위를 다투어 매도인 책임 방어",
+      "summary": {
+        "overview": "아파트 매매 이후 누수 문제로 매도인에게 하자담보책임과 계약 취소·해제 등이 청구된 사건입니다.",
+        "assistance": "청변은 하자 인식 시점과 책임 범위를 중심으로 매도인에 대한 청구를 다투었습니다.",
+        "result": "매도인 측의 책임을 방어하였습니다."
+      },
+      "detail": {
+        "summary_line": "아파트 매매 이후 누수 문제로 매도인에게 하자담보책임과 계약 취소·해제 등이 청구된 사건입니다. 매도인 측의 책임을 방어하였습니다.",
+        "issues": [
+          "하자담보책임",
+          "하자 인식 시점"
+        ],
+        "overview": "아파트 매매 이후 누수 문제로 매도인에게 하자담보책임과 계약 취소·해제 등이 청구된 사건입니다.",
+        "assistance": "청변은 하자 인식 시점과 책임 범위를 중심으로 매도인에 대한 청구를 다투었습니다.",
+        "result": "매도인 측의 책임을 방어하였습니다.",
+        "implications": "매매 당시 하자의 존재와 인식 여부, 청구의 법적 근거를 구분해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "아파트 매도 후 누수 발견, 매매계약 취소·해제 청구당했다면? 매도인 하자담보책임 방어 성공사례_인천 청라 루원시티 부동산 변호사",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "아파트 매도 후 누수 — 하자담보책임 청구 방어 | 법률사무소 청변",
+        "description": "아파트 매매 이후 누수 문제로 매도인에게 하자담보책임과 계약 취소·해제 등이 청구된 사건입니다. 매도인 측의 책임을 방어하였습니다.",
+        "image_alt": "아파트 매도 후 누수 — 하자담보책임 청구 방어 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 7,
+      "display_order": 7,
+      "legacy_case_id": "Case #87",
+      "id": "civil-07",
+      "title": "윗집 누수 손해배상 — 수리비에 위자료까지 승소",
+      "title_existing": "윗집 누수 손해배상 — 수리비에 위자료까지 승소",
+      "badge": "위자료 승소",
+      "type_label": "누수 손해배상 · 위자료",
+      "filter_categories": [
+        "damages"
+      ],
+      "filter_category_labels": [
+        "손해배상"
+      ],
+      "image": {
+        "file": "87.jpg",
+        "path": "https://cheongbyeon.co.kr/87.jpg",
+        "alt_existing": "민사 부동산 위자료 승소 판결문: 윗집 누수 손해배상 — 수리비에 위자료까지 승소"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224292869100",
+      "hover_summary_existing": "소액 누수 사건에서 반복된 침수 피해를 입증, 수리비와 위자료까지 인용",
+      "summary": {
+        "overview": "윗집 누수로 반복적인 침수 피해를 입은 의뢰인의 손해배상 사건입니다.",
+        "assistance": "청변은 반복된 피해와 수리비 및 정신적 손해에 관한 사정을 소명하였습니다.",
+        "result": "수리비와 위자료가 인용되었습니다."
+      },
+      "detail": {
+        "summary_line": "윗집 누수로 반복적인 침수 피해를 입은 의뢰인의 손해배상 사건입니다. 수리비와 위자료가 인용되었습니다.",
+        "issues": [
+          "누수 피해의 범위",
+          "위자료"
+        ],
+        "overview": "윗집 누수로 반복적인 침수 피해를 입은 의뢰인의 손해배상 사건입니다.",
+        "assistance": "청변은 반복된 피해와 수리비 및 정신적 손해에 관한 사정을 소명하였습니다.",
+        "result": "수리비와 위자료가 인용되었습니다.",
+        "implications": "누수 사건에서는 피해 경과와 수리 내역을 체계적으로 정리할 필요가 있습니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "인천 누수 변호사_수리비 100만 원 받자고 소송하는 것이 맞을까요?뻔뻔한 윗집 상대로 위자료까지 받아낸 승소 후기(소액 누수 피해 사건)",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "윗집 누수 손해배상 — 수리비에 위자료까지 승소 | 법률사무소 청변",
+        "description": "윗집 누수로 반복적인 침수 피해를 입은 의뢰인의 손해배상 사건입니다. 수리비와 위자료가 인용되었습니다.",
+        "image_alt": "윗집 누수 손해배상 — 수리비에 위자료까지 승소 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 8,
+      "display_order": 8,
+      "legacy_case_id": "Case #88",
+      "id": "civil-08",
+      "title": "전 연인의 대여금·보관금 청구 방어 승소",
+      "title_existing": "전 연인의 대여금·보관금 청구 방어 승소",
+      "badge": "방어 승소",
+      "type_label": "대여금 청구 방어",
+      "filter_categories": [
+        "money"
+      ],
+      "filter_category_labels": [
+        "대여금 · 부당이득"
+      ],
+      "image": {
+        "file": "88.jpg",
+        "path": "https://cheongbyeon.co.kr/88.jpg",
+        "alt_existing": "민사 부동산 방어 승소 판결문: 전 연인의 대여금·보관금 청구 방어 승소"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224273344637",
+      "hover_summary_existing": "교제 중 금전 지급이 증여였음을 입증하여 대여금 청구 기각",
+      "summary": {
+        "overview": "교제 중 지급된 금전을 두고 전 연인이 대여금 및 보관금 반환을 청구한 사건입니다.",
+        "assistance": "청변은 금전 지급의 경위와 성격을 분석하여 증여에 해당한다는 점을 주장하였습니다.",
+        "result": "대여금 청구가 기각되었습니다."
+      },
+      "detail": {
+        "summary_line": "교제 중 지급된 금전을 두고 전 연인이 대여금 및 보관금 반환을 청구한 사건입니다. 대여금 청구가 기각되었습니다.",
+        "issues": [
+          "금전 지급의 법적 성격",
+          "반환 약정"
+        ],
+        "overview": "교제 중 지급된 금전을 두고 전 연인이 대여금 및 보관금 반환을 청구한 사건입니다.",
+        "assistance": "청변은 금전 지급의 경위와 성격을 분석하여 증여에 해당한다는 점을 주장하였습니다.",
+        "result": "대여금 청구가 기각되었습니다.",
+        "implications": "송금 사실만으로 대여관계가 당연히 인정되는 것은 아닙니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "헤어지니 돈 갚으라는 전 연인, 돌려주지 않아도 괜찮습니다_청라 변호사(대여금, 보관금 승소사례)",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "전 연인의 대여금·보관금 청구 방어 승소 | 법률사무소 청변",
+        "description": "교제 중 지급된 금전을 두고 전 연인이 대여금 및 보관금 반환을 청구한 사건입니다. 대여금 청구가 기각되었습니다.",
+        "image_alt": "전 연인의 대여금·보관금 청구 방어 승소 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 9,
+      "display_order": 9,
+      "legacy_case_id": "Case #90",
+      "id": "civil-09",
+      "title": "30년 전 채무 소장 — 소취하로 조기 종결",
+      "title_existing": "30년 전 채무 소장 — 소취하로 조기 종결",
+      "badge": "소취하 종결",
+      "type_label": "소멸시효 · 소취하",
+      "filter_categories": [
+        "money"
+      ],
+      "filter_category_labels": [
+        "대여금 · 부당이득"
+      ],
+      "image": {
+        "file": "90.jpg",
+        "path": "https://cheongbyeon.co.kr/90.jpg",
+        "alt_existing": "민사 부동산 소취하 종결 판결문: 30년 전 채무 소장 — 소취하로 조기 종결"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224245597374",
+      "hover_summary_existing": "소멸시효 완성을 다투어 원고 스스로 소를 취하하게 만든 방어 사례",
+      "summary": {
+        "overview": "약 30년 전 채무를 이유로 소장을 받은 의뢰인의 방어 사건입니다.",
+        "assistance": "청변은 소멸시효 완성 여부를 중심으로 상대방의 청구를 다투었습니다.",
+        "result": "원고가 소를 취하하여 사건이 종결되었습니다."
+      },
+      "detail": {
+        "summary_line": "약 30년 전 채무를 이유로 소장을 받은 의뢰인의 방어 사건입니다. 원고가 소를 취하하여 사건이 종결되었습니다.",
+        "issues": [
+          "소멸시효",
+          "소취하"
+        ],
+        "overview": "약 30년 전 채무를 이유로 소장을 받은 의뢰인의 방어 사건입니다.",
+        "assistance": "청변은 소멸시효 완성 여부를 중심으로 상대방의 청구를 다투었습니다.",
+        "result": "원고가 소를 취하하여 사건이 종결되었습니다.",
+        "implications": "오래된 채무 청구는 채무 인정이나 합의에 앞서 시효와 관련 자료를 검토해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "30년 전 알 수 없는 채무로 소장을 받으셨나요? 절대 먼저 합의하지 마세요! (소취하로 소송 조기에 종료시키는 법)_인천 서구 청라 변호사",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "30년 전 채무 소장 — 소취하로 조기 종결 | 법률사무소 청변",
+        "description": "약 30년 전 채무를 이유로 소장을 받은 의뢰인의 방어 사건입니다. 원고가 소를 취하하여 사건이 종결되었습니다.",
+        "image_alt": "30년 전 채무 소장 — 소취하로 조기 종결 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 10,
+      "display_order": 10,
+      "legacy_case_id": "Case #1",
+      "id": "civil-10",
+      "title": "인천관광공사 상대 임대차 확인 승소",
+      "title_existing": "인천관광공사 상대 임대차 확인 승소",
+      "badge": "전부 승소",
+      "type_label": "임대차 지위 확인",
+      "filter_categories": [
+        "lease"
+      ],
+      "filter_category_labels": [
+        "임대차 · 보증금"
+      ],
+      "image": {
+        "file": "1.jpg",
+        "path": "https://cheongbyeon.co.kr/1.jpg",
+        "alt_existing": "민사 부동산 전부 승소 판결문: 인천관광공사 상대 임대차 확인 승소"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224143752723",
+      "hover_summary_existing": "부당한 계약해지 주장에 대응하여 임차인의 권리 완벽 소명",
+      "summary": {
+        "overview": "공공기관인 임대인이 차임 연체를 이유로 상가 임대차계약을 해지한 사건입니다.",
+        "assistance": "청변은 연 단위 차임 지급 약정의 특성과 임차인에게 불리한 해지 특약의 효력을 다투었습니다.",
+        "result": "법원은 임대차계약이 존재함을 확인하고 소송비용을 피고 부담으로 정하였습니다."
+      },
+      "detail": {
+        "summary_line": "공공기관인 임대인이 차임 연체를 이유로 상가 임대차계약을 해지한 사건입니다. 법원은 임대차계약이 존재함을 확인하고 소송비용을 피고 부담으로 정하였습니다.",
+        "issues": [
+          "차임 연체와 계약 해지",
+          "강행규정 위반 특약"
+        ],
+        "overview": "공공기관인 임대인이 차임 연체를 이유로 상가 임대차계약을 해지한 사건입니다.",
+        "assistance": "청변은 연 단위 차임 지급 약정의 특성과 임차인에게 불리한 해지 특약의 효력을 다투었습니다.",
+        "result": "법원은 임대차계약이 존재함을 확인하고 소송비용을 피고 부담으로 정하였습니다.",
+        "implications": "계약서의 해지 특약도 관련 강행규정에 비추어 검토해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "월세 3번 밀리면 나가라? 인천 관광공사 상대로 계약 해지 무효 판결 받은 성공사례 (상가임대차법 승소)",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "인천관광공사 상대 임대차 확인 승소 | 법률사무소 청변",
+        "description": "공공기관인 임대인이 차임 연체를 이유로 상가 임대차계약을 해지한 사건입니다. 법원은 임대차계약이 존재함을 확인하고 소송비용을 피고 부담으로 정하였습니다.",
+        "image_alt": "인천관광공사 상대 임대차 확인 승소 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 11,
+      "display_order": 11,
+      "legacy_case_id": "Case #6",
+      "id": "civil-11",
+      "title": "영업양도 미해당 및 경업금지 방어",
+      "title_existing": "영업양도 미해당 및 경업금지 방어",
+      "badge": "전부 기각",
+      "type_label": "영업양도 · 경업금지 방어",
+      "filter_categories": [
+        "biz"
+      ],
+      "filter_category_labels": [
+        "공사 · 영업 분쟁"
+      ],
+      "image": {
+        "file": "6.jpg",
+        "path": "https://cheongbyeon.co.kr/6.jpg",
+        "alt_existing": "민사 부동산 전부 기각 판결문: 영업양도 미해당 및 경업금지 방어"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224155849401",
+      "hover_summary_existing": "단순 점포 인수를 영업양도로 볼 수 없음을 입증하여 승소",
+      "summary": {
+        "overview": "점포를 넘긴 뒤 동종 영업을 시작한 의뢰인에게 경업금지 위반 손해배상이 청구된 사건입니다.",
+        "assistance": "청변은 상호 변경, 고객 명부 미이전 및 양수도 대금의 성격을 근거로 단순 시설 인수에 불과하다고 주장하였습니다.",
+        "result": "법원은 영업양도를 인정하기 부족하다고 판단하여 청구를 기각하였습니다."
+      },
+      "detail": {
+        "summary_line": "점포를 넘긴 뒤 동종 영업을 시작한 의뢰인에게 경업금지 위반 손해배상이 청구된 사건입니다. 법원은 영업양도를 인정하기 부족하다고 판단하여 청구를 기각하였습니다.",
+        "issues": [
+          "영업양도와 시설 양도",
+          "경업금지의무"
+        ],
+        "overview": "점포를 넘긴 뒤 동종 영업을 시작한 의뢰인에게 경업금지 위반 손해배상이 청구된 사건입니다.",
+        "assistance": "청변은 상호 변경, 고객 명부 미이전 및 양수도 대금의 성격을 근거로 단순 시설 인수에 불과하다고 주장하였습니다.",
+        "result": "법원은 영업양도를 인정하기 부족하다고 판단하여 청구를 기각하였습니다.",
+        "implications": "점포 거래의 명칭보다 실제 이전된 영업의 내용이 중요합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "권리금 받고 옆 동네에 가게 차리면? 경업금지 소송 이기는 방법",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "영업양도 미해당 및 경업금지 방어 | 법률사무소 청변",
+        "description": "점포를 넘긴 뒤 동종 영업을 시작한 의뢰인에게 경업금지 위반 손해배상이 청구된 사건입니다. 법원은 영업양도를 인정하기 부족하다고 판단하여 청구를 기각하였습니다.",
+        "image_alt": "영업양도 미해당 및 경업금지 방어 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 12,
+      "display_order": 12,
+      "legacy_case_id": "Case #7",
+      "id": "civil-12",
+      "title": "빌라 전세사기 임대인들 공동책임 인정",
+      "title_existing": "빌라 전세사기 임대인들 공동책임 인정",
+      "badge": "전부 승소",
+      "type_label": "전세사기 · 공동책임",
+      "filter_categories": [
+        "estate"
+      ],
+      "filter_category_labels": [
+        "부동산 · 전세사기"
+      ],
+      "image": {
+        "file": "7.jpg",
+        "path": "https://cheongbyeon.co.kr/7.jpg",
+        "alt_existing": "민사 부동산 전부 승소 판결문: 빌라 전세사기 임대인들 공동책임 인정"
+      },
+      "blog_url": null,
+      "hover_summary_existing": "복수의 임대인을 상대로 보증금 7,700만원 반환 판결",
+      "summary": {
+        "overview": "빌라 전세사기 피해로 복수 임대인을 상대로 보증금 반환을 청구한 사건입니다.",
+        "assistance": "청변은 복수 임대인의 공동책임을 주장하며 보증금 반환청구를 진행하였습니다.",
+        "result": "7,700만 원 반환 판결을 받았습니다."
+      },
+      "detail": {
+        "summary_line": "빌라 전세사기 피해로 복수 임대인을 상대로 보증금 반환을 청구한 사건입니다. 7,700만 원 반환 판결을 받았습니다.",
+        "issues": [
+          "복수 임대인의 책임",
+          "보증금 반환"
+        ],
+        "overview": "빌라 전세사기 피해로 복수 임대인을 상대로 보증금 반환을 청구한 사건입니다.",
+        "assistance": "청변은 복수 임대인의 공동책임을 주장하며 보증금 반환청구를 진행하였습니다.",
+        "result": "7,700만 원 반환 판결을 받았습니다.",
+        "implications": "임대차계약의 당사자와 각 당사자의 책임 범위를 확인해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "기존 홈페이지 추출본 한정",
+      "source_post_title": null,
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "빌라 전세사기 임대인들 공동책임 인정 | 법률사무소 청변",
+        "description": "빌라 전세사기 피해로 복수 임대인을 상대로 보증금 반환을 청구한 사건입니다. 7,700만 원 반환 판결을 받았습니다.",
+        "image_alt": "빌라 전세사기 임대인들 공동책임 인정 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 13,
+      "display_order": 13,
+      "legacy_case_id": "Case #8",
+      "id": "civil-13",
+      "title": "보이스피싱 피해자 상대 채무부존재확인 청구 기각",
+      "title_existing": "보이스피싱 연루 계좌 부당이득금 방어",
+      "badge": "전부 기각",
+      "type_label": "부당이득 반환 방어",
+      "filter_categories": [
+        "money"
+      ],
+      "filter_category_labels": [
+        "대여금 · 부당이득"
+      ],
+      "image": {
+        "file": "8.jpg",
+        "path": "https://cheongbyeon.co.kr/8.jpg",
+        "alt_existing": "민사 부동산 전부 기각 판결문: 보이스피싱 연루 계좌 부당이득금 방어"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224431016484",
+      "hover_summary_existing": "선의의 명의자로서 민사상 책임이 없음을 소명하여 승소",
+      "summary": {
+        "overview": "보이스피싱 피해금이 제3자의 계좌로 흘러간 뒤 계좌 명의인이 피해자를 상대로 채무부존재확인 소송을 제기한 사건입니다.",
+        "assistance": "청변은 의뢰인이 상대방 계좌의 지급정지를 신청하지 않았다는 점과 거래의 정당성에 관한 입증책임을 다투었습니다.",
+        "result": "법원은 원고의 청구를 기각하고 소송비용도 원고 부담으로 정하였습니다."
+      },
+      "detail": {
+        "summary_line": "보이스피싱 피해금이 제3자의 계좌로 흘러간 뒤 계좌 명의인이 피해자를 상대로 채무부존재확인 소송을 제기한 사건입니다. 법원은 원고의 청구를 기각하고 소송비용도 원고 부담으로 정하였습니다.",
+        "issues": [
+          "채무부존재확인",
+          "정당한 거래의 입증"
+        ],
+        "overview": "보이스피싱 피해금이 제3자의 계좌로 흘러간 뒤 계좌 명의인이 피해자를 상대로 채무부존재확인 소송을 제기한 사건입니다.",
+        "assistance": "청변은 의뢰인이 상대방 계좌의 지급정지를 신청하지 않았다는 점과 거래의 정당성에 관한 입증책임을 다투었습니다.",
+        "result": "법원은 원고의 청구를 기각하고 소송비용도 원고 부담으로 정하였습니다.",
+        "implications": "보이스피싱 피해자가 소송을 당한 경우 청구의 성격과 입증책임을 먼저 확인해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": "기존 호버와 블로그의 당사자 지위가 달라 증빙 확인 필요",
+      "source_note": "블로그 원문(2026-12-02 재대조)으로 당사자 지위 확인 완료 — 의뢰인은 보이스피싱 피해자(피고), 계좌 명의인의 채무부존재확인 청구 기각·소송비용 원고 부담. 기존 호버 문구의 지위 표기가 부정확했던 것.",
+      "source_post_title": "보이스피싱 피해금 돌려받으려 했더니 소장이 날아왔습니다_인천 보이스피싱 소송 변호사",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "보이스피싱 피해자 상대 채무부존재확인 청구 기각 | 법률사무소 청변",
+        "description": "보이스피싱 피해금이 제3자의 계좌로 흘러간 뒤 계좌 명의인이 피해자를 상대로 채무부존재확인 소송을 제기한 사건입니다. 법원은 원고의 청구를 기각하고 소송비용도 원고 부담으로 정하였습니다.",
+        "image_alt": "보이스피싱 피해자 상대 채무부존재확인 청구 기각 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 14,
+      "display_order": 14,
+      "legacy_case_id": "Case #9",
+      "id": "civil-14",
+      "title": "자동차 교통사고 손해배상 청구 승소",
+      "title_existing": "자동차 교통사고 손해배상 청구 승소",
+      "badge": "전부 승소",
+      "type_label": "교통사고 손해배상",
+      "filter_categories": [
+        "damages"
+      ],
+      "filter_category_labels": [
+        "손해배상"
+      ],
+      "image": {
+        "file": "9.jpg",
+        "path": "https://cheongbyeon.co.kr/9.jpg",
+        "alt_existing": "민사 부동산 전부 승소 판결문: 자동차 교통사고 손해배상 청구 승소"
+      },
+      "blog_url": null,
+      "hover_summary_existing": "인적/물적 피해액에 대한 정당한 배상금 산정 및 확보",
+      "summary": {
+        "overview": "자동차 교통사고로 발생한 인적·물적 피해에 대한 손해배상 사건입니다.",
+        "assistance": "청변은 피해액과 배상 범위를 산정하여 손해배상을 청구하였습니다.",
+        "result": "손해배상청구에서 승소하였습니다."
+      },
+      "detail": {
+        "summary_line": "자동차 교통사고로 발생한 인적·물적 피해에 대한 손해배상 사건입니다. 손해배상청구에서 승소하였습니다.",
+        "issues": [
+          "손해액 산정",
+          "배상 범위"
+        ],
+        "overview": "자동차 교통사고로 발생한 인적·물적 피해에 대한 손해배상 사건입니다.",
+        "assistance": "청변은 피해액과 배상 범위를 산정하여 손해배상을 청구하였습니다.",
+        "result": "손해배상청구에서 승소하였습니다.",
+        "implications": "사고로 인한 손해 항목과 이를 뒷받침하는 자료를 구분하여 정리해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "기존 홈페이지 추출본 한정",
+      "source_post_title": null,
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "자동차 교통사고 손해배상 청구 승소 | 법률사무소 청변",
+        "description": "자동차 교통사고로 발생한 인적·물적 피해에 대한 손해배상 사건입니다. 손해배상청구에서 승소하였습니다.",
+        "image_alt": "자동차 교통사고 손해배상 청구 승소 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 15,
+      "display_order": 15,
+      "legacy_case_id": "Case #10",
+      "id": "civil-15",
+      "title": "건물인도 및 연체 차임 청구 전부 승소",
+      "title_existing": "건물인도 및 연체 차임 청구 전부 승소",
+      "badge": "전부 승소",
+      "type_label": "건물인도 · 연체차임",
+      "filter_categories": [
+        "lease"
+      ],
+      "filter_category_labels": [
+        "임대차 · 보증금"
+      ],
+      "image": {
+        "file": "10.jpg",
+        "path": "https://cheongbyeon.co.kr/10.jpg",
+        "alt_existing": "민사 부동산 전부 승소 판결문: 건물인도 및 연체 차임 청구 전부 승소"
+      },
+      "blog_url": null,
+      "hover_summary_existing": "월세 연체 임차인을 상대로 부동산 인도 및 금전 채권 확보",
+      "summary": {
+        "overview": "차임이 연체된 임차인을 상대로 건물 인도와 연체 차임을 청구한 사건입니다.",
+        "assistance": "청변은 건물 인도 및 금전채권에 관한 청구를 함께 진행하였습니다.",
+        "result": "청구 전부 승소 판결을 받았습니다."
+      },
+      "detail": {
+        "summary_line": "차임이 연체된 임차인을 상대로 건물 인도와 연체 차임을 청구한 사건입니다. 청구 전부 승소 판결을 받았습니다.",
+        "issues": [
+          "건물 인도",
+          "연체 차임"
+        ],
+        "overview": "차임이 연체된 임차인을 상대로 건물 인도와 연체 차임을 청구한 사건입니다.",
+        "assistance": "청변은 건물 인도 및 금전채권에 관한 청구를 함께 진행하였습니다.",
+        "result": "청구 전부 승소 판결을 받았습니다.",
+        "implications": "임대차 종료와 금전채권의 범위를 함께 검토할 필요가 있습니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "기존 홈페이지 추출본 한정",
+      "source_post_title": null,
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "건물인도 및 연체 차임 청구 전부 승소 | 법률사무소 청변",
+        "description": "차임이 연체된 임차인을 상대로 건물 인도와 연체 차임을 청구한 사건입니다. 청구 전부 승소 판결을 받았습니다.",
+        "image_alt": "건물인도 및 연체 차임 청구 전부 승소 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 16,
+      "display_order": 16,
+      "legacy_case_id": "Case #11",
+      "id": "civil-16",
+      "title": "소유권이전등기 청구 방어 승소",
+      "title_existing": "소유권이전등기 청구 방어 승소",
+      "badge": "전부 승소",
+      "type_label": "소유권이전등기 방어",
+      "filter_categories": [
+        "estate"
+      ],
+      "filter_category_labels": [
+        "부동산 · 전세사기"
+      ],
+      "image": {
+        "file": "11.jpg",
+        "path": "https://cheongbyeon.co.kr/11.jpg",
+        "alt_existing": "민사 부동산 전부 승소 판결문: 소유권이전등기 청구 방어 승소"
+      },
+      "blog_url": null,
+      "hover_summary_existing": "법적 근거 없는 소유권 주장으로부터 의뢰인의 등기 보호",
+      "summary": {
+        "overview": "의뢰인 명의 부동산에 대한 소유권이전등기 청구가 제기된 사건입니다.",
+        "assistance": "청변은 상대방의 소유권이전등기 청구에 법적 근거가 없다는 점을 다투었습니다.",
+        "result": "소유권이전등기 청구 방어에 성공하였습니다."
+      },
+      "detail": {
+        "summary_line": "의뢰인 명의 부동산에 대한 소유권이전등기 청구가 제기된 사건입니다. 소유권이전등기 청구 방어에 성공하였습니다.",
+        "issues": [
+          "등기청구권의 발생 근거",
+          "소유권 보호"
+        ],
+        "overview": "의뢰인 명의 부동산에 대한 소유권이전등기 청구가 제기된 사건입니다.",
+        "assistance": "청변은 상대방의 소유권이전등기 청구에 법적 근거가 없다는 점을 다투었습니다.",
+        "result": "소유권이전등기 청구 방어에 성공하였습니다.",
+        "implications": "등기 이전 청구는 그 원인이 되는 계약이나 권리관계를 확인해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "기존 홈페이지 추출본 한정",
+      "source_post_title": null,
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "소유권이전등기 청구 방어 승소 | 법률사무소 청변",
+        "description": "의뢰인 명의 부동산에 대한 소유권이전등기 청구가 제기된 사건입니다. 소유권이전등기 청구 방어에 성공하였습니다.",
+        "image_alt": "소유권이전등기 청구 방어 승소 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 17,
+      "display_order": 17,
+      "legacy_case_id": "Case #12",
+      "id": "civil-17",
+      "title": "차량 렌트/매입 대금 채무부존재 조정",
+      "title_existing": "차량 렌트/매입 대금 채무부존재 조정",
+      "badge": "조정 성립",
+      "type_label": "채무부존재 · 조정",
+      "filter_categories": [
+        "money"
+      ],
+      "filter_category_labels": [
+        "대여금 · 부당이득"
+      ],
+      "image": {
+        "file": "12.jpg",
+        "path": "https://cheongbyeon.co.kr/12.jpg",
+        "alt_existing": "민사 부동산 조정 성립 판결문: 차량 렌트/매입 대금 채무부존재 조정"
+      },
+      "blog_url": null,
+      "hover_summary_existing": "복잡한 채권관계를 정리하여 유리한 조건으로 분쟁 종결",
+      "summary": {
+        "overview": "차량 렌트 및 매입 대금에 관한 채무의 존재가 다투어진 사건입니다.",
+        "assistance": "청변은 복잡한 채권관계를 정리하고 조정 절차에서 분쟁 해결을 추진하였습니다.",
+        "result": "조정이 성립되었습니다."
+      },
+      "detail": {
+        "summary_line": "차량 렌트 및 매입 대금에 관한 채무의 존재가 다투어진 사건입니다. 조정이 성립되었습니다.",
+        "issues": [
+          "채무의 존부",
+          "조정"
+        ],
+        "overview": "차량 렌트 및 매입 대금에 관한 채무의 존재가 다투어진 사건입니다.",
+        "assistance": "청변은 복잡한 채권관계를 정리하고 조정 절차에서 분쟁 해결을 추진하였습니다.",
+        "result": "조정이 성립되었습니다.",
+        "implications": "복수 계약이 얽힌 금전 분쟁에서는 채권의 발생 원인과 범위를 구분해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "기존 홈페이지 추출본 한정",
+      "source_post_title": null,
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "차량 렌트/매입 대금 채무부존재 조정 | 법률사무소 청변",
+        "description": "차량 렌트 및 매입 대금에 관한 채무의 존재가 다투어진 사건입니다. 조정이 성립되었습니다.",
+        "image_alt": "차량 렌트/매입 대금 채무부존재 조정 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 18,
+      "display_order": 18,
+      "legacy_case_id": "Case #13",
+      "id": "civil-18",
+      "title": "CCTV 삭제 전 긴급 증거보전 성공",
+      "title_existing": "CCTV 삭제 전 긴급 증거보전 성공",
+      "badge": "인용 결정",
+      "type_label": "증거보전",
+      "filter_categories": [
+        "preserve"
+      ],
+      "filter_category_labels": [
+        "사해행위 · 보전처분"
+      ],
+      "image": {
+        "file": "13.jpg",
+        "path": "https://cheongbyeon.co.kr/13.jpg",
+        "alt_existing": "민사 부동산 인용 결정 판결문: CCTV 삭제 전 긴급 증거보전 성공"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224367216481",
+      "hover_summary_existing": "소송 핵심 증거인 영상의 멸실을 막아 법적 우위 점유",
+      "summary": {
+        "overview": "형사 고소를 예고받은 상황에서 핵심 CCTV 영상이 삭제될 위험에 놓인 사건입니다.",
+        "assistance": "청변은 메시지와 통화기록 등 자료를 분석하여 영상으로 증명할 사실과 증거보전의 필요성을 소명하였습니다. 민사 증거보전신청을 진행하였습니다.",
+        "result": "시설 측이 법원에 영상을 직접 제출하였습니다."
+      },
+      "detail": {
+        "summary_line": "형사 고소를 예고받은 상황에서 핵심 CCTV 영상이 삭제될 위험에 놓인 사건입니다. 시설 측이 법원에 영상을 직접 제출하였습니다.",
+        "issues": [
+          "증거보전의 필요성",
+          "영상 삭제 위험"
+        ],
+        "overview": "형사 고소를 예고받은 상황에서 핵심 CCTV 영상이 삭제될 위험에 놓인 사건입니다.",
+        "assistance": "청변은 메시지와 통화기록 등 자료를 분석하여 영상으로 증명할 사실과 증거보전의 필요성을 소명하였습니다. 민사 증거보전신청을 진행하였습니다.",
+        "result": "시설 측이 법원에 영상을 직접 제출하였습니다.",
+        "implications": "수사 개시 전에도 예상되는 민사 분쟁과 증거의 관련성을 검토하여 증거보전 절차를 활용할 수 있습니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "사용자 동일 사건 확인 및 기존 추출본",
+      "source_post_title": "고소하겠다고 연락을 받았는데, 조사 받기 전에 CCTV가 지워지면 어쩌죠?_인천 청라 형사변호사",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "CCTV 삭제 전 긴급 증거보전 성공 | 법률사무소 청변",
+        "description": "형사 고소를 예고받은 상황에서 핵심 CCTV 영상이 삭제될 위험에 놓인 사건입니다. 시설 측이 법원에 영상을 직접 제출하였습니다.",
+        "image_alt": "CCTV 삭제 전 긴급 증거보전 성공 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 19,
+      "display_order": 19,
+      "legacy_case_id": "Case #14",
+      "id": "civil-19",
+      "title": "임대차보증금 1.7억 원 반환 판결",
+      "title_existing": "임대차보증금 1.7억 원 반환 판결",
+      "badge": "전부 승소",
+      "type_label": "임대차보증금 반환",
+      "filter_categories": [
+        "lease"
+      ],
+      "filter_category_labels": [
+        "임대차 · 보증금"
+      ],
+      "image": {
+        "file": "14.jpg",
+        "path": "https://cheongbyeon.co.kr/14.jpg",
+        "alt_existing": "민사 부동산 전부 승소 판결문: 임대차보증금 1.7억 원 반환 판결"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224140594093",
+      "hover_summary_existing": "계약해지 효력을 부인하는 임대인 상대로 전부 승소",
+      "summary": {
+        "overview": "임대차계약 해지 통보 이후에도 1억 7,000만 원의 보증금을 반환받지 못한 사건입니다.",
+        "assistance": "청변은 문자와 통화 녹취를 제출하여 묵시적 갱신 이후 해지 통보의 효력을 주장하고 보증금 반환소송을 진행하였습니다.",
+        "result": "법원은 보증금 1억 7,000만 원 전액 지급 및 소송비용 피고 부담을 명하였습니다."
+      },
+      "detail": {
+        "summary_line": "임대차계약 해지 통보 이후에도 1억 7,000만 원의 보증금을 반환받지 못한 사건입니다. 법원은 보증금 1억 7,000만 원 전액 지급 및 소송비용 피고 부담을 명하였습니다.",
+        "issues": [
+          "계약 해지의 효력",
+          "보증금 반환"
+        ],
+        "overview": "임대차계약 해지 통보 이후에도 1억 7,000만 원의 보증금을 반환받지 못한 사건입니다.",
+        "assistance": "청변은 문자와 통화 녹취를 제출하여 묵시적 갱신 이후 해지 통보의 효력을 주장하고 보증금 반환소송을 진행하였습니다.",
+        "result": "법원은 보증금 1억 7,000만 원 전액 지급 및 소송비용 피고 부담을 명하였습니다.",
+        "implications": "해지 통보의 증거와 집행 가능성을 함께 확인해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "블로그 내보내기 및 기존 추출본",
+      "source_post_title": "가압류 풀고 돈 줄게... 거짓말한 집주인, 1억 7천만 원 보증금 반환 전액 승소",
+      "pillar_confirmed_text": "임대차보증금 반환 소송에서 1억 7천만 원 전액 지급 판결을 받은 사례",
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "임대차보증금 1.7억 원 반환 판결 | 법률사무소 청변",
+        "description": "임대차계약 해지 통보 이후에도 1억 7,000만 원의 보증금을 반환받지 못한 사건입니다. 법원은 보증금 1억 7,000만 원 전액 지급 및 소송비용 피고 부담을 명하였습니다.",
+        "image_alt": "임대차보증금 1.7억 원 반환 판결 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 20,
+      "display_order": 20,
+      "legacy_case_id": "Case #15",
+      "id": "civil-20",
+      "title": "임대차보증금 1.58억 원 반환 확정",
+      "title_existing": "임대차보증금 1.58억 원 반환 확정",
+      "badge": "전부 승소",
+      "type_label": "임대차보증금 반환",
+      "filter_categories": [
+        "lease"
+      ],
+      "filter_category_labels": [
+        "임대차 · 보증금"
+      ],
+      "image": {
+        "file": "15.jpg",
+        "path": "https://cheongbyeon.co.kr/15.jpg",
+        "alt_existing": "민사 부동산 전부 승소 판결문: 임대차보증금 1.58억 원 반환 확정"
+      },
+      "blog_url": null,
+      "hover_summary_existing": "지연손해금과 함께 보증금 전액에 대한 집행권원 확보",
+      "summary": {
+        "overview": "임대차보증금 1억 5,800만 원의 반환을 구한 사건입니다.",
+        "assistance": "청변은 보증금과 지연손해금에 관한 반환청구를 진행하였습니다.",
+        "result": "보증금 전액 및 지연손해금에 관한 집행권원을 확보하였습니다."
+      },
+      "detail": {
+        "summary_line": "임대차보증금 1억 5,800만 원의 반환을 구한 사건입니다. 보증금 전액 및 지연손해금에 관한 집행권원을 확보하였습니다.",
+        "issues": [
+          "보증금 반환",
+          "지연손해금"
+        ],
+        "overview": "임대차보증금 1억 5,800만 원의 반환을 구한 사건입니다.",
+        "assistance": "청변은 보증금과 지연손해금에 관한 반환청구를 진행하였습니다.",
+        "result": "보증금 전액 및 지연손해금에 관한 집행권원을 확보하였습니다.",
+        "implications": "집행권원 확보 이후에도 실제 회수를 위한 재산 확인이 필요할 수 있습니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "기존 홈페이지 추출본 한정",
+      "source_post_title": null,
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "임대차보증금 1.58억 원 반환 확정 | 법률사무소 청변",
+        "description": "임대차보증금 1억 5,800만 원의 반환을 구한 사건입니다. 보증금 전액 및 지연손해금에 관한 집행권원을 확보하였습니다.",
+        "image_alt": "임대차보증금 1.58억 원 반환 확정 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 21,
+      "display_order": 21,
+      "legacy_case_id": "Case #16",
+      "id": "civil-21",
+      "title": "불법행위 부당이득금 손배 청구 방어",
+      "title_existing": "불법행위 부당이득금 손배 청구 방어",
+      "badge": "전부 기각",
+      "type_label": "부당이득 · 손배 방어",
+      "filter_categories": [
+        "money"
+      ],
+      "filter_category_labels": [
+        "대여금 · 부당이득"
+      ],
+      "image": {
+        "file": "16.jpg",
+        "path": "https://cheongbyeon.co.kr/16.jpg",
+        "alt_existing": "민사 부동산 전부 기각 판결문: 불법행위 부당이득금 손배 청구 방어"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224164333175",
+      "hover_summary_existing": "명의 대여가 불법 가담이 아님을 입증하여 청구 기각",
+      "summary": {
+        "overview": "대출을 알아보던 중 계좌 정보가 보이스피싱에 이용되어 부당이득반환 및 손해배상 청구를 당한 사건입니다.",
+        "assistance": "청변은 계좌 거래 내역을 분석하여 의뢰인에게 실질적인 이득이 귀속되지 않았다는 점을 주장하였습니다. 대화 내역을 제출하여 의뢰인이 사기범에게 속았다는 경위를 소명하였습니다.",
+        "result": "법원은 원고의 청구를 기각하고 소송비용을 원고 부담으로 정하였습니다."
+      },
+      "detail": {
+        "summary_line": "대출을 알아보던 중 계좌 정보가 보이스피싱에 이용되어 부당이득반환 및 손해배상 청구를 당한 사건입니다. 법원은 원고의 청구를 기각하고 소송비용을 원고 부담으로 정하였습니다.",
+        "issues": [
+          "실질적 이득의 귀속",
+          "불법행위 책임"
+        ],
+        "overview": "대출을 알아보던 중 계좌 정보가 보이스피싱에 이용되어 부당이득반환 및 손해배상 청구를 당한 사건입니다.",
+        "assistance": "청변은 계좌 거래 내역을 분석하여 의뢰인에게 실질적인 이득이 귀속되지 않았다는 점을 주장하였습니다. 대화 내역을 제출하여 의뢰인이 사기범에게 속았다는 경위를 소명하였습니다.",
+        "result": "법원은 원고의 청구를 기각하고 소송비용을 원고 부담으로 정하였습니다.",
+        "implications": "계좌 명의만으로 책임이 확정되는 것은 아니며 거래 경위와 인식 등을 검토해야 합니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "사용자 동일 사건 확인 및 기존 추출본",
+      "source_post_title": "내 통장이 보이스피싱 범죄에 쓰였다면? 보이스피싱에 연루되어 소송 당했다면 반드시 체크해보세요",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "불법행위 부당이득금 손배 청구 방어 | 법률사무소 청변",
+        "description": "대출을 알아보던 중 계좌 정보가 보이스피싱에 이용되어 부당이득반환 및 손해배상 청구를 당한 사건입니다. 법원은 원고의 청구를 기각하고 소송비용을 원고 부담으로 정하였습니다.",
+        "image_alt": "불법행위 부당이득금 손배 청구 방어 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 22,
+      "display_order": 22,
+      "legacy_case_id": "Case #17",
+      "id": "civil-22",
+      "title": "청구이의 항소심 판결 변경 (강제집행 금액 감액)",
+      "title_existing": "청구이의 항소심 판결 변경 (강제집행 금액 감액)",
+      "badge": "일부 승소",
+      "type_label": "청구이의 · 집행 감액",
+      "filter_categories": [
+        "money"
+      ],
+      "filter_category_labels": [
+        "대여금 · 부당이득"
+      ],
+      "image": {
+        "file": "17.jpg",
+        "path": "https://cheongbyeon.co.kr/17.jpg",
+        "alt_existing": "민사 부동산 일부 승소 판결문: 청구이의 항소심 판결 변경 (강제집행 금액 감액)"
+      },
+      "blog_url": null,
+      "hover_summary_existing": "공정증서에 기초한 부당한 강제집행에 대응하여 집행력 대폭 차단 및 결론 변경",
+      "summary": {
+        "overview": "공정증서에 기초한 강제집행에 대하여 청구이의 소송의 항소심에서 다툰 사건입니다.",
+        "assistance": "청변은 집행의 근거와 범위를 다투어 원심 판단의 변경을 구하였습니다.",
+        "result": "항소심에서 강제집행 금액이 감액되었습니다."
+      },
+      "detail": {
+        "summary_line": "공정증서에 기초한 강제집행에 대하여 청구이의 소송의 항소심에서 다툰 사건입니다. 항소심에서 강제집행 금액이 감액되었습니다.",
+        "issues": [
+          "청구이의",
+          "집행력의 범위"
+        ],
+        "overview": "공정증서에 기초한 강제집행에 대하여 청구이의 소송의 항소심에서 다툰 사건입니다.",
+        "assistance": "청변은 집행의 근거와 범위를 다투어 원심 판단의 변경을 구하였습니다.",
+        "result": "항소심에서 강제집행 금액이 감액되었습니다.",
+        "implications": "집행권원이 존재하더라도 집행을 다툴 수 있는 사유와 절차를 검토할 필요가 있습니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "기존 홈페이지 추출본 한정",
+      "source_post_title": null,
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "청구이의 항소심 판결 변경 (강제집행 금액 감액) | 법률사무소 청변",
+        "description": "공정증서에 기초한 강제집행에 대하여 청구이의 소송의 항소심에서 다툰 사건입니다. 항소심에서 강제집행 금액이 감액되었습니다.",
+        "image_alt": "청구이의 항소심 판결 변경 (강제집행 금액 감액) 관련 사건 결과 자료"
+      }
+    },
+    {
+      "success_case_no": 23,
+      "display_order": 23,
+      "legacy_case_id": "Case #18",
+      "id": "civil-23",
+      "title": "사해행위취소 피보전채권으로 가압류 인용",
+      "title_existing": "사해행위취소 피보전채권으로 가압류 인용",
+      "badge": "인용 결정",
+      "type_label": "사해행위 · 가압류",
+      "filter_categories": [
+        "preserve"
+      ],
+      "filter_category_labels": [
+        "사해행위 · 보전처분"
+      ],
+      "image": {
+        "file": "18.jpg",
+        "path": "https://cheongbyeon.co.kr/18.jpg",
+        "alt_existing": "민사 부동산 인용 결정 판결문: 사해행위취소 피보전채권으로 가압류 인용"
+      },
+      "blog_url": "https://blog.naver.com/cheong_byeon/224168576636",
+      "hover_summary_existing": "채무자의 책임재산 은닉에 대비하여 제3채무자에 대한 보증금 반환청구채권 확보",
+      "summary": {
+        "overview": "채무자의 재산 처분으로 향후 채권 회수가 어려워질 우려가 있었던 사건입니다.",
+        "assistance": "청변은 배우자 명의 임대차보증금에 관한 정황을 확인하고 사해행위취소소송을 준비하면서 피보전권리와 보전 필요성을 소명하였습니다.",
+        "result": "임대차보증금 반환채권에 대한 가압류가 인용되었습니다."
+      },
+      "detail": {
+        "summary_line": "채무자의 재산 처분으로 향후 채권 회수가 어려워질 우려가 있었던 사건입니다. 임대차보증금 반환채권에 대한 가압류가 인용되었습니다.",
+        "issues": [
+          "사해행위취소 관련 피보전권리",
+          "보전 필요성"
+        ],
+        "overview": "채무자의 재산 처분으로 향후 채권 회수가 어려워질 우려가 있었던 사건입니다.",
+        "assistance": "청변은 배우자 명의 임대차보증금에 관한 정황을 확인하고 사해행위취소소송을 준비하면서 피보전권리와 보전 필요성을 소명하였습니다.",
+        "result": "임대차보증금 반환채권에 대한 가압류가 인용되었습니다.",
+        "implications": "가압류 인용은 본안 승소나 실제 채권 회수와 구별됩니다."
+      },
+      "review_status": "approved",
+      "비고": null,
+      "source_note": "사용자 동일 사건 확인 및 기존 추출본",
+      "source_post_title": "가압류 신청서 혼자서 작성 가능할까요? 채무자에게 돈 받을 수 있는 현실적인 방법(사해행위취소소송)",
+      "pillar_confirmed_text": null,
+      "related_links": [
+        "https://cheongbyeon.co.kr/civil.html"
+      ],
+      "seo": {
+        "title": "사해행위취소 피보전채권으로 가압류 인용 | 법률사무소 청변",
+        "description": "채무자의 재산 처분으로 향후 채권 회수가 어려워질 우려가 있었던 사건입니다. 임대차보증금 반환채권에 대한 가압류가 인용되었습니다.",
+        "image_alt": "사해행위취소 피보전채권으로 가압류 인용 관련 사건 결과 자료"
+      }
+    }
+  ]
+}

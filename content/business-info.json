@@ -1,0 +1,98 @@
+{
+  "comment": "법률사무소 청변 공식 사업체 정보 — 단일 원본. 주소·전화·지도 등이 바뀌면 이 파일만 수정하고 tools/build_business.py 를 실행한다.",
+  "name": "법률사무소 청변",
+  "name_en": "Law Office Cheongbyeon",
+  "office_id": "https://cheongbyeon.co.kr/#office",
+  "description": "인천광역시 서해구 가정동 루원시티에 위치한 법률사무소. 이혼·가사·상속, 학교폭력, 형사, 민사·부동산, 노동·행정 사건에 대해 대한민국 전국을 대상으로 법률서비스를 제공합니다.",
+  "address_display": "인천광역시 서해구 가정로 451, 벨라미센텀시티2차 741호",
+  "address": {
+    "addressCountry": "KR",
+    "addressRegion": "인천광역시",
+    "addressLocality": "서해구",
+    "streetAddress": "가정로 451, 벨라미센텀시티2차 741호",
+    "postalCode": "22832"
+  },
+  "location_note": "인천광역시 서해구 가정동 루원시티 소재",
+  "phone_display": "010-9911-2793",
+  "phone_intl": "+82-10-9911-2793",
+  "tel_href": "tel:010-9911-2793",
+  "landline": null,
+  "url": "https://cheongbyeon.co.kr/",
+  "logo": "https://cheongbyeon.co.kr/logo.png",
+  "image": "https://cheongbyeon.co.kr/og-image.png",
+  "blog": "https://blog.naver.com/cheong_byeon",
+  "kakao_channel": "http://pf.kakao.com/_zwxnAX",
+  "naver_place_id": "2066065099",
+  "map_url": "https://map.naver.com/p/entry/place/2066065099",
+  "map_short_url": "https://naver.me/GZ6iGKiQ",
+  "geo": null,
+  "geo_note": "좌표 미확인 — 네이버 스마트플레이스에서 확인된 위도·경도를 받으면 {\"latitude\":.., \"longitude\":..} 형태로 입력",
+  "area_served": "대한민국",
+  "transit": "인천지하철 2호선 가정역 6번 출구 도보 1분",
+  "parking": "건물 내 주차 가능 · 방문 상담 시 주차 지원",
+  "consult_hours_note": "24시간 전화·온라인 상담 접수",
+  "visit_hours": null,
+  "visit_hours_note": "실제 방문 상담 가능 시간 미확인 — 확정 시 openingHoursSpecification 추가",
+  "business_reg": "595-78-00598",
+  "sameAs": [
+    "https://blog.naver.com/cheong_byeon",
+    "http://pf.kakao.com/_zwxnAX",
+    "https://map.naver.com/p/entry/place/2066065099"
+  ],
+  "sameAs_pending": [
+    "구글 비즈니스 프로필 (URL 미확인)",
+    "카카오맵 공식 사업체 프로필 (URL 미확인)",
+    "ChatGPT Business Hub 공개 사업체 프로필 (공개 URL 미확인)",
+    "인스타그램 공식 계정 (URL 미확인)",
+    "유튜브 공식 계정 (URL 미확인)"
+  ],
+  "centers": {
+    "school": {
+      "id": "https://school.cheongbyeon.co.kr/#center",
+      "name": "법률사무소 청변 학교폭력 전담센터",
+      "alternateName": "인천 학교폭력 전담센터",
+      "url": "https://school.cheongbyeon.co.kr/",
+      "serviceType": "학교폭력 법률서비스",
+      "description": "법률사무소 청변이 운영하는 학교폭력 전담 법률서비스. 학교폭력 사안조사부터 학교폭력대책심의위원회, 행정심판·행정소송, 민사 손해배상까지 종합적으로 대응하며, 인천 5개 교육지원청(동부·서부·남부·북부·강화) 학교폭력대책심의위원회 사건 수행 경험을 보유하고 있습니다."
+    },
+    "divorce": {
+      "id": "https://divorce.cheongbyeon.co.kr/#center",
+      "name": "법률사무소 청변 이혼 · 가사 전담센터",
+      "alternateName": "인천 이혼 전담센터",
+      "url": "https://divorce.cheongbyeon.co.kr/",
+      "serviceType": "이혼·가사 법률서비스",
+      "description": "법률사무소 청변이 운영하는 이혼·가사 전담 법률서비스. 이혼·재산분할·위자료·상간소송·양육권·양육비 사건에 대한 법률적 조력을 제공합니다."
+    }
+  },
+  "lawyers": [
+    {
+      "id": "https://cheongbyeon.co.kr/#kim-sungchan",
+      "name": "김성찬",
+      "jobTitle": "대표변호사",
+      "url": "https://cheongbyeon.co.kr/about.html#kim",
+      "image": "https://cheongbyeon.co.kr/%EB%B3%80%ED%98%B8%EC%82%AC_%ED%94%84%EB%A1%9C%ED%95%84.jpg",
+      "alumniOf": ["인하대학교 법학전문대학원", "인하대학교 아태물류학부"],
+      "memberOf": ["인천광역시교육청 학교폭력 제로센터 법률지원단"],
+      "knowsAbout": ["학교폭력", "형사", "부동산", "행정"],
+      "description": "법률사무소 청변 대표변호사. 인천광역시교육청 학교폭력 제로센터 법률지원단 위촉위원, 제12기 인천광역시 시민감사관, 인천지방법원 국선변호인, 인천가정법원 국선보조인, 대법원 국선변호인으로 활동하고 있습니다."
+    },
+    {
+      "id": "https://cheongbyeon.co.kr/#kim-sumin",
+      "name": "김수민",
+      "jobTitle": "변호사",
+      "url": "https://cheongbyeon.co.kr/about.html#sumin",
+      "image": "https://cheongbyeon.co.kr/%EA%B9%80%EC%88%98%EB%AF%BC_%ED%94%84%EB%A1%9C%ED%95%84.jpg",
+      "alumniOf": ["인하대학교 법학전문대학원", "고려대학교 미디어학부"],
+      "memberOf": [],
+      "knowsAbout": ["이혼", "가사", "상속", "민사"],
+      "description": "법률사무소 청변 소속변호사. 인천지방검찰청 피해자 국선변호사, 인천광역시 시민감사관, 인천 공동주택관리지원위원회 위원, 인천 서구 정보공개심의위원회 위원으로 활동하고 있습니다."
+    }
+  ],
+  "services": [
+    {"name": "이혼·가사·상속", "url": "https://cheongbyeon.co.kr/family.html"},
+    {"name": "학교폭력", "url": "https://cheongbyeon.co.kr/school.html"},
+    {"name": "형사", "url": "https://cheongbyeon.co.kr/criminal.html"},
+    {"name": "민사·부동산", "url": "https://cheongbyeon.co.kr/civil.html"},
+    {"name": "노동·행정", "url": "https://cheongbyeon.co.kr/success-admin.html"}
+  ]
+}
