@@ -78,7 +78,8 @@
         .jover .jmore{color:#94a3b8;font-weight:700;font-size:.85rem}
 
         /* ── 성공사례 목록 (2026-12 최종 개편) ── */
-        .fbar{position:sticky;top:129px;z-index:98;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #e5e7eb}
+        .fbar{display:none}
+        .fbar-unused{position:sticky;top:129px;z-index:98;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #e5e7eb}
         @media(min-width:768px){.fbar{top:142px}}
         .fbar-in{display:flex;gap:.5rem;align-items:center;overflow-x:auto;padding:.7rem 1.2rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}
         .fbar-in::-webkit-scrollbar{display:none}
@@ -281,13 +282,7 @@ function cb_naverLead(label) {
 <div class="fbar">
     <div class="fbar-in container mx-auto justify-start md:justify-center">
 <!-- FILTERS:BEGIN -->
-      <button class="fbtn active" type="button" data-f="all">전체</button>
-      <button class="fbtn" type="button" data-f="invest">수사 단계 · 불송치/불기소</button>
-      <button class="fbtn" type="button" data-f="leniency">기소유예</button>
-      <button class="fbtn" type="button" data-f="trial">재판 · 집행유예/감형</button>
-      <button class="fbtn" type="button" data-f="victim">형사 고소 대리</button>
-      <button class="fbtn" type="button" data-f="sex">성범죄 대응</button>
-      <button class="fbtn" type="button" data-f="traffic">음주 · 교통</button>
+
 <!-- FILTERS:END -->
     </div>
 </div>

@@ -78,7 +78,8 @@
         .jover .jmore{color:#F9A8D4;font-weight:700;font-size:.85rem}
 
         /* ── 성공사례 목록 (2026-12 최종 개편) ── */
-        .fbar{position:sticky;top:129px;z-index:98;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #e5e7eb}
+        .fbar{display:none}
+        .fbar-unused{position:sticky;top:129px;z-index:98;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #e5e7eb}
         @media(min-width:768px){.fbar{top:142px}}
         .fbar-in{display:flex;gap:.5rem;align-items:center;overflow-x:auto;padding:.7rem 1.2rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}
         .fbar-in::-webkit-scrollbar{display:none}
@@ -272,12 +273,7 @@ function cb_naverLead(label) {
 <div class="fbar">
     <div class="fbar-in container mx-auto justify-start md:justify-center">
 <!-- FILTERS:BEGIN -->
-      <button class="fbtn active" type="button" data-f="all">전체</button>
-      <button class="fbtn" type="button" data-f="divorce">이혼 · 재산분할</button>
-      <button class="fbtn" type="button" data-f="wira">위자료 · 상간소송</button>
-      <button class="fbtn" type="button" data-f="custody">양육권 · 양육비</button>
-      <button class="fbtn" type="button" data-f="inherit">상속</button>
-      <button class="fbtn" type="button" data-f="etc">후견 · 성본 등 기타</button>
+
 <!-- FILTERS:END -->
     </div>
 </div>

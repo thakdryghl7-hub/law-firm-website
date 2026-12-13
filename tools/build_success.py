@@ -420,10 +420,8 @@ def main():
     # ① 목록 페이지
     lp = os.path.join(ROOT, f['list_page'])
     page = io.open(lp, encoding='utf-8').read()
-    fb = ['      <button class="fbtn active" type="button" data-f="all">전체</button>']
-    for fl in doc['collection']['filters']:
-        fb.append('      <button class="fbtn" type="button" data-f="%s">%s</button>' % (fl['key'], esc(fl['label'])))
-    page = splice(page, '<!-- FILTERS:BEGIN -->', '<!-- FILTERS:END -->', '\n'.join(fb))
+    # 필터 탭 제거(사용자 결정 2026-12): 마커 사이를 비워 버튼 미노출
+    page = splice(page, '<!-- FILTERS:BEGIN -->', '<!-- FILTERS:END -->', '')
     page = splice(page, '<!-- SUCCESS-CASES:BEGIN -->', '<!-- SUCCESS-CASES:END -->', build_cards(cases))
     page = splice(page, '<!-- LD-CASES:BEGIN -->', '<!-- LD-CASES:END -->', build_list_ld(f, cases))
     io.open(lp, 'w', encoding='utf-8').write(page)
