@@ -107,14 +107,14 @@ def build_cards(cases):
                 <span class="bdg">%s</span>
             </span>
             <span class="meta">
-                <span class="no">Success Case %s</span>
+                <span class="no">Success Case</span>
                 <h2>%s</h2>
                 <span class="tp">%s</span>
                 <span class="mmore">사건 자세히 보기 +</span>
             </span>
             <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
         </a>''' % (c['id'], ' '.join(c['filter_categories']), no,
-                   c['image']['file'], esc(alt), esc(c['badge']), no, esc(c['title']), esc(c['type_label'])))
+                   c['image']['file'], esc(alt), esc(c['badge']), esc(c['title']), esc(c['type_label'])))
     return '        <div class="cgrid">\n' + '\n'.join(cards) + '\n        </div>'
 
 def build_list_ld(f, cases):
@@ -266,7 +266,7 @@ function cb_naverLead(label) {{
             <a href="/success.html" class="hover:text-white">성공사례</a> <span class="mx-1">›</span>
             <a href="/{list_page}" class="hover:text-white">{list_label}</a>
         </nav>
-        <p class="font-extrabold text-[.72rem] tracking-[.18em] uppercase" style="color:{c_badge}">Success Case {no}</p>
+        <p class="font-extrabold text-[.72rem] tracking-[.18em] uppercase" style="color:{c_badge}">Success Case</p>
         <h1 class="text-[1.6rem] md:text-[2.1rem] font-extrabold leading-[1.35] text-white break-keep mt-2">{title}</h1>
         <div class="flex flex-wrap items-center gap-2 mt-5">
             <span class="ktag" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.22);color:#E2E8F0">{type_label}</span>

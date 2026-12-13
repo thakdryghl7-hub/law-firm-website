@@ -161,8 +161,10 @@
       "description": "법률사무소 청변이 수행한 실제 사건 수행 기록 — 학교폭력 성공사례",
       "mainEntity": {
         "@type": "ItemList",
-        "numberOfItems": 14,
+        "numberOfItems": 16,
         "itemListElement": [
+        {"@type": "ListItem", "position": 15, "name": "CCTV 확보와 사전조사 대응, 모든 신고 학교폭력 아님 결정", "url": "https://cheongbyeon.co.kr/cases/school-15.html"},
+        {"@type": "ListItem", "position": 16, "name": "분류심사원 위탁 소년, 장기 소년원 송치 피하고 가정 복귀", "url": "https://cheongbyeon.co.kr/cases/school-16.html"},
         {"@type": "ListItem", "position": 14, "name": "가해학생의 집행정지 신청, 피해학생 보조참가로 기각", "url": "https://cheongbyeon.co.kr/cases/school-14.html"},
         {"@type": "ListItem", "position": 1, "name": "학교폭력 민사 위자료 청구액 약 70% 감액", "url": "https://cheongbyeon.co.kr/cases/school-01.html"},
         {"@type": "ListItem", "position": 2, "name": "학교폭력 손해배상 1,500만 원 지급 조정 성립", "url": "https://cheongbyeon.co.kr/cases/school-02.html"},
@@ -277,13 +279,39 @@ function cb_naverLead(label) {
     <div class="container mx-auto px-6 max-w-6xl" id="caselist">
 <!-- SUCCESS-CASES:BEGIN -->
         <div class="cgrid">
+        <a class="scard" href="/cases/school-15.html" data-cats="defense committee" id="case-15">
+            <span class="cimg">
+                <img src="93.jpg" alt="학교폭력 아님(조치결정 없음) 결정 통지서 비식별 사본" loading="lazy">
+                <span class="bdg">조치 없음</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case</span>
+                <h2>CCTV 확보와 사전조사 대응, 모든 신고 학교폭력 아님 결정</h2>
+                <span class="tp">사전조사 대응 · 조치 없음 방어</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
+        <a class="scard" href="/cases/school-16.html" data-cats="criminal" id="case-16">
+            <span class="cimg">
+                <img src="94.jpg" alt="소년보호처분 결정 내역 비식별 사본" loading="lazy">
+                <span class="bdg">장기송치 회피</span>
+            </span>
+            <span class="meta">
+                <span class="no">Success Case</span>
+                <h2>분류심사원 위탁 소년, 장기 소년원 송치 피하고 가정 복귀</h2>
+                <span class="tp">소년보호 · 보호처분</span>
+                <span class="mmore">사건 자세히 보기 +</span>
+            </span>
+            <span class="sover" aria-hidden="true"><span class="splus">+</span><span class="stxt">사건 자세히 보기</span></span>
+        </a>
         <a class="scard" href="/cases/school-14.html" data-cats="appeal" id="case-14">
             <span class="cimg">
                 <img src="92.jpg" alt="학교폭력 집행정지 기각 결정문 비식별 사본" loading="lazy">
                 <span class="bdg">기각 결정</span>
             </span>
             <span class="meta">
-                <span class="no">Success Case 14</span>
+                <span class="no">Success Case</span>
                 <h2>가해학생의 집행정지 신청, 피해학생 보조참가로 기각</h2>
                 <span class="tp">행정소송 · 집행정지 방어</span>
                 <span class="mmore">사건 자세히 보기 +</span>
@@ -296,7 +324,7 @@ function cb_naverLead(label) {
                 <span class="bdg">70% 감액</span>
             </span>
             <span class="meta">
-                <span class="no">Success Case 01</span>
+                <span class="no">Success Case</span>
                 <h2>학교폭력 민사 위자료 청구액 약 70% 감액</h2>
                 <span class="tp">민사 손해배상 · 가해학생 측</span>
                 <span class="mmore">사건 자세히 보기 +</span>
@@ -309,7 +337,7 @@ function cb_naverLead(label) {
                 <span class="bdg">조정 성립</span>
             </span>
             <span class="meta">
-                <span class="no">Success Case 02</span>
+                <span class="no">Success Case</span>
                 <h2>학교폭력 손해배상 1,500만 원 지급 조정 성립</h2>
                 <span class="tp">민사 손해배상 · 피해학생 측</span>
                 <span class="mmore">사건 자세히 보기 +</span>
@@ -322,7 +350,7 @@ function cb_naverLead(label) {
                 <span class="bdg">증거보전 인용</span>
             </span>
             <span class="meta">
-                <span class="no">Success Case 03</span>
+                <span class="no">Success Case</span>
                 <h2>학교 CCTV 열람 거부, 증거보전으로 삭제 전 영상 확보</h2>
                 <span class="tp">증거보전 · CCTV</span>
                 <span class="mmore">사건 자세히 보기 +</span>
@@ -335,7 +363,7 @@ function cb_naverLead(label) {
                 <span class="bdg">3호 처분</span>
             </span>
             <span class="meta">
-                <span class="no">Success Case 04</span>
+                <span class="no">Success Case</span>
                 <h2>초등학교 신체폭력 인정 및 졸업 시까지 보복금지 조치</h2>
                 <span class="tp">심의위원회 · 피해학생 측</span>
                 <span class="mmore">사건 자세히 보기 +</span>
@@ -348,7 +376,7 @@ function cb_naverLead(label) {
                 <span class="bdg">8호 전학</span>
             </span>
             <span class="meta">
-                <span class="no">Success Case 05</span>
+                <span class="no">Success Case</span>
                 <h2>지속적인 학교폭력 피해, 제8호 전학 조치</h2>
                 <span class="tp">심의위원회 · 피해학생 측</span>
                 <span class="mmore">사건 자세히 보기 +</span>
@@ -361,7 +389,7 @@ function cb_naverLead(label) {
                 <span class="bdg">3·4호 조치</span>
             </span>
             <span class="meta">
-                <span class="no">Success Case 06</span>
+                <span class="no">Success Case</span>
                 <h2>사이버 따돌림·소액 갈취, 가해학생 4명에 사회봉사·학교봉사 조치</h2>
                 <span class="tp">심의위원회 · 피해학생 측</span>
                 <span class="mmore">사건 자세히 보기 +</span>
@@ -374,7 +402,7 @@ function cb_naverLead(label) {
                 <span class="bdg">처분 상향</span>
             </span>
             <span class="meta">
-                <span class="no">Success Case 07</span>
+                <span class="no">Success Case</span>
                 <h2>학교폭력 행정소송 승소 후 재심의, 제1호에서 제4호로 상향</h2>
                 <span class="tp">행정소송 · 재심의</span>
                 <span class="mmore">사건 자세히 보기 +</span>
@@ -387,7 +415,7 @@ function cb_naverLead(label) {
                 <span class="bdg">처분 취소</span>
             </span>
             <span class="meta">
-                <span class="no">Success Case 08</span>
+                <span class="no">Success Case</span>
                 <h2>피해학생 대리, 제1호 서면사과 조치 행정소송으로 취소</h2>
                 <span class="tp">행정소송 · 처분 취소</span>
                 <span class="mmore">사건 자세히 보기 +</span>
@@ -400,7 +428,7 @@ function cb_naverLead(label) {
                 <span class="bdg">처분 취소</span>
             </span>
             <span class="meta">
-                <span class="no">Success Case 09</span>
+                <span class="no">Success Case</span>
                 <h2>변호사 조력권 침해를 이유로 제4호 사회봉사 조치 취소</h2>
                 <span class="tp">행정심판 · 처분 취소</span>
                 <span class="mmore">사건 자세히 보기 +</span>
@@ -413,7 +441,7 @@ function cb_naverLead(label) {
                 <span class="bdg">조치 없음</span>
             </span>
             <span class="meta">
-                <span class="no">Success Case 10</span>
+                <span class="no">Success Case</span>
                 <h2>스토킹성 학교폭력 맞신고 방어, 의뢰인 학교폭력 아님 결정</h2>
                 <span class="tp">맞신고 방어 · 조치 없음</span>
                 <span class="mmore">사건 자세히 보기 +</span>
@@ -426,7 +454,7 @@ function cb_naverLead(label) {
                 <span class="bdg">조치 없음</span>
             </span>
             <span class="meta">
-                <span class="no">Success Case 11</span>
+                <span class="no">Success Case</span>
                 <h2>초등학생 학교폭력 신고, 모든 신고 행위 학교폭력 아님 결정</h2>
                 <span class="tp">심의위원회 방어 · 조치 없음</span>
                 <span class="mmore">사건 자세히 보기 +</span>
@@ -439,7 +467,7 @@ function cb_naverLead(label) {
                 <span class="bdg">조치 없음</span>
             </span>
             <span class="meta">
-                <span class="no">Success Case 12</span>
+                <span class="no">Success Case</span>
                 <h2>쌍방 학교폭력 신고 사건, 의뢰인 조치 없음 결정</h2>
                 <span class="tp">심의위원회 방어 · 조치 없음</span>
                 <span class="mmore">사건 자세히 보기 +</span>
@@ -452,7 +480,7 @@ function cb_naverLead(label) {
                 <span class="bdg">교육조건부 기소유예</span>
             </span>
             <span class="meta">
-                <span class="no">Success Case 13</span>
+                <span class="no">Success Case</span>
                 <h2>학교폭력 관련 폭행 형사사건, 교육조건부 기소유예</h2>
                 <span class="tp">형사 · 소년사건</span>
                 <span class="mmore">사건 자세히 보기 +</span>
