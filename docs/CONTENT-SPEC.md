@@ -166,3 +166,62 @@ ChatGPT의 산출물은 **패키지 폴더 1개**입니다. 이것을 Claude(자
 4. 사건번호·실명·학교명이 본문·이미지·파일명 어디에도 없는가
 5. source_post_title = 네이버에 올릴 글 제목 그대로인가
 6. review_status는 "pending_review", pii_cleared는 변호사 확인 전 false인가
+
+
+---
+
+# v1.2 확장 — GEO/AEO 필드 및 법률정보(가이드) 패키지
+
+v1.1 패키지는 그대로 유효하다. 아래는 **추가 선택 필드**와 **가이드 패키지**의 규격이다.
+목적: 블로그 콘텐츠를 만들 때 홈페이지용 법률정보 원고·관련 사례 링크·작성자·구조화 데이터·사이트맵 반영분까지 한 번에 생성한다.
+
+## A. case 객체 추가 필드 (성공사례용, 모두 선택)
+
+```jsonc
+"qa": {                              // 상세 페이지 상단 Q&A 블록 (있을 때만 노출)
+  "question": "의뢰인이 실제로 물었던 질문 1문장 (블로그 제목이 질문형이면 그대로)",
+  "answer": "2~3문장 결론 — 결과와 결정적 이유. detail.result와 모순 금지",
+  "review_status": "derived_pending_review"   // 변호사 확정 시 approved로
+},
+"related_guides": [                  // 관련 법률정보 링크 (있을 때만 '관련 법률정보' 섹션 노출)
+  {"url": "/guides/<slug>.html", "label": "가이드 제목"}
+]
+```
+규칙: qa.question은 실제 질문(블로그 제목 등 변호사가 쓴 문장)만. 사실관계를 새로 만들지 않는다.
+
+## B. 가이드(법률정보) 패키지 — content/guides.json 항목 1개
+
+가이드는 intake 폴더 대신 **guides.json에 항목을 추가**하는 방식으로 발행한다.
+빌드: `python3 tools/build_guides.py` → guides/<slug>.html + guides/index.html + sitemap 자동 반영.
+
+```jsonc
+{
+  "id": "guide-<분야>-NN",
+  "slug": "url-슬러그",              // guides/<slug>.html
+  "status": "approved",              // approved만 빌드됨
+  "category": "criminal|school|family|civil|admin",
+  "eyebrow": "영문 소제목", "crumb": "브레드크럼 짧은 제목",
+  "title": "페이지 제목(질문을 품은 서술형)",
+  "author": "kim-sungchan | kim-sumin",   // 원본 블로그 글의 실제 작성 변호사
+  "date_published": "YYYY-MM-DD", "date_modified": "YYYY-MM-DD",
+  "seo": {"title": "...| 법률사무소 청변", "description": "120~160자"},
+  "lead": {"question": "핵심 질문 1문장", "answer": "2~4문장 결론"},
+  "sections": [{"h": "소제목", "body": "<p>…</p> (HTML, 조문 인용은 <div class=\"law\">)"}],
+  "related_cases": ["https://blog.naver.com/cheong_byeon/<글번호>" 또는 "<case-id>"],
+     // 빌드가 사례 레지스트리로만 해석. 미등록이면 자동 건너뜀(추측 금지)
+  "related_pages": [{"url": "...", "label": "..."}],
+  "sources": [{"url": "블로그 원문", "title": "원문 제목"}]   // citation으로 JSON-LD에 들어감
+}
+```
+
+작성 규칙(성공사례와 동일하게 적용):
+- 본문·조문·판례·수치는 **원본 블로그 글이나 확인된 자료에 있는 것만** 쓴다. 임의 생성 금지.
+- 의뢰인·관계자 비식별 유지. 주소·연락처 등 변동 정보는 쓰지 않는다(공통 템플릿이 처리).
+- 양방향 링크: 가이드의 related_cases에 넣은 사례에는 사례 JSON의 related_guides도 함께 채운다.
+
+## C. ChatGPT 패키지 산출물에 추가할 것 (블로그 글 제작 시)
+
+기존 산출물(package.json + blog.md + images/)에 더해, 다음을 함께 생성하면 Claude가 그대로 반영한다.
+1. `guide.json` (선택) — 해당 주제의 법률정보 페이지 신설·갱신분 (위 B 스키마)
+2. package.json의 `qa`, `related_guides` 필드
+3. 블로그 글 본문 마지막에 홈페이지 관련 사례·가이드 링크 1~2개 (역링크)

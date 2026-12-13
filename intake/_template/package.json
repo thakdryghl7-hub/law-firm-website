@@ -9,12 +9,19 @@
     "title": "홈페이지 성공사례 제목 (결과 중심 한 줄)",
     "badge": "핵심 결과 (예: 전부 승소)",
     "type_label": "사건 유형 · 세부 유형",
-    "filter_categories": ["divorce"],
-    "filter_category_labels": ["이혼"],
+    "filter_categories": [
+      "divorce"
+    ],
+    "filter_category_labels": [
+      "이혼"
+    ],
     "summary": "목록 카드에 쓰일 1~2문장 요약",
     "detail": {
       "summary_line": "상세 상단 한 줄 요약",
-      "issues": ["쟁점 1", "쟁점 2"],
+      "issues": [
+        "쟁점 1",
+        "쟁점 2"
+      ],
       "overview": "사건 개요 — 의뢰인이 처한 상황과 분쟁 경위",
       "assistance": "청변의 조력 — 어떤 법률적 대응을 했는지",
       "result": "결과 — 법원 판단·처분 결과",
@@ -26,6 +33,12 @@
       "image_alt": "증빙 이미지 대체 텍스트 (판결문/결정문 비식별 사본 등)"
     },
     "review_status": "pending_review",
-    "source_note": "원고 출처·검증 메모 (선택)"
+    "source_note": "원고 출처·검증 메모 (선택)",
+    "qa": {
+      "question": "(선택) 의뢰인의 실제 질문 1문장 — 없으면 이 블록 삭제",
+      "answer": "(선택) 2~3문장 결론",
+      "review_status": "derived_pending_review"
+    },
+    "related_guides": []
   }
 }
