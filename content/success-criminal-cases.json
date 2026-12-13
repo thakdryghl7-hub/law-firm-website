@@ -95,7 +95,13 @@
     "answer": "경찰은 혐의없음으로 불송치 결정하였습니다.",
     "source": "blog_title+result_derived",
     "review_status": "derived_pending_review"
-   }
+   },
+   "related_guides": [
+    {
+     "url": "/guides/police-investigation.html",
+     "label": "경찰 조사 출석 요구를 받았다면 — 첫 진술이 결과를 좌우합니다"
+    }
+   ]
   },
   {
    "success_case_no": 2,
@@ -212,7 +218,13 @@
     "answer": "세 혐의 모두 혐의없음 불송치 결정되었습니다.",
     "source": "blog_title+result_derived",
     "review_status": "derived_pending_review"
-   }
+   },
+   "related_guides": [
+    {
+     "url": "/guides/police-investigation.html",
+     "label": "경찰 조사 출석 요구를 받았다면 — 첫 진술이 결과를 좌우합니다"
+    }
+   ]
   },
   {
    "success_case_no": 4,
@@ -930,7 +942,13 @@
     "answer": "의견서 제출 10일 만에 경찰의 혐의없음 불송치 결정이 내려졌습니다.",
     "source": "blog_title+result_derived",
     "review_status": "derived_pending_review"
-   }
+   },
+   "related_guides": [
+    {
+     "url": "/guides/police-investigation.html",
+     "label": "경찰 조사 출석 요구를 받았다면 — 첫 진술이 결과를 좌우합니다"
+    }
+   ]
   },
   {
    "success_case_no": 17,
@@ -1254,7 +1272,13 @@
     "answer": "기소유예 처분을 받았습니다.",
     "source": "blog_title+result_derived",
     "review_status": "derived_pending_review"
-   }
+   },
+   "related_guides": [
+    {
+     "url": "/guides/police-investigation.html",
+     "label": "경찰 조사 출석 요구를 받았다면 — 첫 진술이 결과를 좌우합니다"
+    }
+   ]
   },
   {
    "success_case_no": 23,

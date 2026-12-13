@@ -90,7 +90,13 @@
     "answer": "법원은 의뢰인 30%, 상대방 70%의 책임비율을 인정하여 구상금 청구를 전부 인용하였습니다.",
     "source": "blog_title+result_derived",
     "review_status": "derived_pending_review"
-   }
+   },
+   "related_guides": [
+    {
+     "url": "/guides/affair-lawsuit.html",
+     "label": "상간 소송 — 위자료는 어떻게 정해지고, 증거는 어떻게 확보해야 하나"
+    }
+   ]
   },
   {
    "success_case_no": 2,
@@ -148,7 +154,13 @@
     "answer": "법원은 망인의 동의 없는 이체를 불법행위로 판단하여 공동상속인들의 청구를 모두 인용하였습니다.",
     "source": "blog_title+result_derived",
     "review_status": "derived_pending_review"
-   }
+   },
+   "related_guides": [
+    {
+     "url": "/guides/divorce-preparation.html",
+     "label": "이혼 준비, 무엇부터 해야 할까 — 절차 선택과 재산분할의 핵심"
+    }
+   ]
   },
   {
    "success_case_no": 3,
@@ -206,7 +218,13 @@
     "answer": "소장 접수 후 약 3개월 만에 이혼 판결을 받았습니다.",
     "source": "blog_title+result_derived",
     "review_status": "derived_pending_review"
-   }
+   },
+   "related_guides": [
+    {
+     "url": "/guides/divorce-preparation.html",
+     "label": "이혼 준비, 무엇부터 해야 할까 — 절차 선택과 재산분할의 핵심"
+    }
+   ]
   },
   {
    "success_case_no": 4,
@@ -258,6 +276,16 @@
    "related_links": [
     "https://cheongbyeon.co.kr/family.html",
     "https://divorce.cheongbyeon.co.kr/"
+   ],
+   "related_guides": [
+    {
+     "url": "/guides/affair-lawsuit.html",
+     "label": "상간 소송 — 위자료는 어떻게 정해지고, 증거는 어떻게 확보해야 하나"
+    },
+    {
+     "url": "/guides/evidence-preservation.html",
+     "label": "고소 예고를 받았는데 CCTV가 지워질 것 같다면 — 증거보전신청"
+    }
    ]
   },
   {
@@ -310,6 +338,12 @@
    "related_links": [
     "https://cheongbyeon.co.kr/family.html",
     "https://divorce.cheongbyeon.co.kr/"
+   ],
+   "related_guides": [
+    {
+     "url": "/guides/divorce-preparation.html",
+     "label": "이혼 준비, 무엇부터 해야 할까 — 절차 선택과 재산분할의 핵심"
+    }
    ]
   },
   {
@@ -472,6 +506,12 @@
    "related_links": [
     "https://cheongbyeon.co.kr/family.html",
     "https://divorce.cheongbyeon.co.kr/"
+   ],
+   "related_guides": [
+    {
+     "url": "/guides/divorce-preparation.html",
+     "label": "이혼 준비, 무엇부터 해야 할까 — 절차 선택과 재산분할의 핵심"
+    }
    ]
   },
   {
@@ -530,7 +570,17 @@
     "answer": "법원은 신청 2일 만에 증거보전 결정을 내렸습니다.",
     "source": "blog_title+result_derived",
     "review_status": "derived_pending_review"
-   }
+   },
+   "related_guides": [
+    {
+     "url": "/guides/affair-lawsuit.html",
+     "label": "상간 소송 — 위자료는 어떻게 정해지고, 증거는 어떻게 확보해야 하나"
+    },
+    {
+     "url": "/guides/evidence-preservation.html",
+     "label": "고소 예고를 받았는데 CCTV가 지워질 것 같다면 — 증거보전신청"
+    }
+   ]
   },
   {
    "success_case_no": 10,
@@ -588,7 +638,13 @@
     "answer": "법원은 4,000만 원 전액을 인용하고 지연손해금과 소송비용도 피고가 부담하도록 판결하였습니다.",
     "source": "blog_title+result_derived",
     "review_status": "derived_pending_review"
-   }
+   },
+   "related_guides": [
+    {
+     "url": "/guides/affair-lawsuit.html",
+     "label": "상간 소송 — 위자료는 어떻게 정해지고, 증거는 어떻게 확보해야 하나"
+    }
+   ]
   },
   {
    "success_case_no": 11,

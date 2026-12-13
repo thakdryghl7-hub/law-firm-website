@@ -1017,7 +1017,13 @@
     "answer": "시설 측이 법원에 영상을 직접 제출하였습니다.",
     "source": "blog_title+result_derived",
     "review_status": "derived_pending_review"
-   }
+   },
+   "related_guides": [
+    {
+     "url": "/guides/evidence-preservation.html",
+     "label": "고소 예고를 받았는데 CCTV가 지워질 것 같다면 — 증거보전신청"
+    }
+   ]
   },
   {
    "success_case_no": 19,
