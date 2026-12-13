@@ -63,3 +63,9 @@ ChatGPT 작성 ──▶ intake/<사건>/ 패키지     (package.json + blog.md 
 
 - GitHub Pages·Actions(공개 저장소): **무료**. RSS 워크플로 10분 주기 × 약 30초 — 공개 저장소는 무제한.
 - 별도 서버·DB 없음. 추가 비용 0원.
+
+## 블로그 썸네일 표준 템플릿 (2026-12 확정)
+
+- 템플릿: `tools/thumbnail/template.html` (A안 — 프로필 사진 + 하단 네이비 그라데이션 밴드, 그라데이션은 가슴 라인부터)
+- 생성: `node tools/make_thumbnail.mjs 출력.png --title "첫줄<br><em>강조</em>,<br>둘째줄" [--kicker] [--sub] [--photo]`
+- 출력 2000×2000(1:1), 키워드는 `<em>`으로 하늘색 강조, 기본 사진은 김성찬 대표변호사(로고 포함) 프로필

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!-- 청변 블로그 썸네일 표준 템플릿 (2026-12 확정 · A안 하단 네이비 밴드)
+     tools/make_thumbnail.py 가 {{PHOTO}} {{KICKER}} {{TITLE}} {{SUB}} 를 치환해 사용 -->
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  *{box-sizing:border-box;margin:0}
+  body{font-family:'Pretendard Variable',Pretendard,sans-serif;background:#ddd;word-break:keep-all;-webkit-font-smoothing:antialiased}
+  .thumb{position:relative;width:1000px;height:1000px;overflow:hidden;background:#F4F5F7}
+  .thumb img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 12%}
+  .veil{position:absolute;left:0;right:0;bottom:0;height:42%;background:linear-gradient(180deg,rgba(10,25,47,0) 0%,rgba(10,25,47,.8) 30%,rgba(10,25,47,.97) 62%)}
+  .tx{position:absolute;left:0;right:0;bottom:0;padding:0 64px 44px;text-align:center}
+  .kick{display:inline-block;background:#7FB4FF;color:#0A192F;font-weight:800;font-size:20px;letter-spacing:.02em;border-radius:999px;padding:7px 22px;margin-bottom:20px}
+  h1{color:#fff;font-size:53px;font-weight:800;line-height:1.28;letter-spacing:-.02em;text-shadow:0 2px 14px rgba(10,25,47,.45)}
+  h1 em{font-style:normal;color:#7FB4FF}
+  .sub{margin-top:18px;color:#B9C6D8;font-size:23px;font-weight:600;letter-spacing:.01em}
+</style>
+</head>
+<body>
+<div class="thumb" id="thumb">
+  <img class="ph" src="{{PHOTO}}" alt="">
+  <div class="veil"></div>
+  <div class="tx">
+    <div class="kick">{{KICKER}}</div>
+    <h1>{{TITLE}}</h1>
+    <div class="sub">{{SUB}}</div>
+  </div>
+</div>
+</body>
+</html>
