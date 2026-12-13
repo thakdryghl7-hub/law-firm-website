@@ -49,6 +49,11 @@
         .ktag{display:inline-block;border:1px solid #E2E8F0;background:#fff;color:#475569;font-size:.8rem;font-weight:700;padding:.3rem .8rem;border-radius:.5rem}
         .relrow a{color:#047857;font-weight:700;text-decoration:none}
         .relrow a:hover{text-decoration:underline}
+        .qalead{background:#F7F9FC;border:1px solid #E2E8F0;border-left:4px solid #047857;border-radius:.75rem;padding:1.4rem 1.6rem;margin-bottom:2.2rem}
+        .qalead .q{font-weight:800;color:#0f172a;font-size:1.05rem;line-height:1.7;margin:0}
+        .qalead .q::before{content:"Q. ";color:#047857}
+        .qalead .a{margin:.7rem 0 0;color:#334155;line-height:1.95;font-size:.96rem}
+        .qalead .a::before{content:"A. ";font-weight:800;color:#047857}
     </style>
 
     <script type="application/ld+json">
@@ -130,11 +135,11 @@ function cb_naverLead(label) {
 
 <nav class="bg-white shadow-md w-full z-[999] fixed top-0 border-b border-gray-200">
     <div class="container mx-auto px-4 py-3 md:py-4 flex flex-col md:flex-row justify-between items-center">
-        <a href="/" class="flex items-center mb-3 md:mb-0">
+        <a href="/index.html" class="flex items-center mb-3 md:mb-0">
             <img src="/logo.png" alt="법률사무소 청변 로고" class="h-8 md:h-12 w-auto">
         </a>
         <div class="flex flex-wrap justify-center items-center gap-x-4 gap-y-2 md:gap-8 font-bold text-slate-700 text-sm md:text-base">
-            <a href="/" class="py-1 md:py-2 hover:text-blue-900 transition">홈</a>
+            <a href="/index.html" class="py-1 md:py-2 hover:text-blue-900 transition">홈</a>
             <div class="nav-dropdown">
                 <a href="/family.html" class="py-1 md:py-2 hover:text-blue-900 transition inline-flex items-center gap-1 cursor-pointer">
                     업무분야 <i class="fas fa-chevron-down text-[10px]"></i>
@@ -183,7 +188,7 @@ function cb_naverLead(label) {
 </header>
 
 <main class="max-w-4xl mx-auto px-6 pt-12 pb-16">
-    <dl class="drows">
+    <section class="qalead" aria-label="핵심 질문과 답변"><p class="q">DM을 통한 소액 갈취도 학교폭력으로 인정받을 수 있을까요?</p><p class="a">가해학생 3명에게 제4호 사회봉사, 나머지 1명에게 제3호 학교봉사 조치가 내려졌으며 특별교육도 부과되었습니다.</p></section><dl class="drows">
         <div class="drow"><dt>사건의 개요</dt><dd>피해학생은 단체 대화방에서 폭언을 듣고 금전 지급을 강요받았습니다. 여러 학생이 관여한 사안으로 각 학생의 행위와 피해 경위를 구분할 필요가 있었습니다.</dd></div>
         <div class="drow"><dt>사건의 핵심 쟁점</dt><dd><ul><li>소액 갈취 과정의 강압성</li><li>다수 학생의 개별 행위 입증</li></ul></dd></div>
         <div class="drow"><dt>청변의 조력</dt><dd>청변은 금액 자체보다 금전 요구 과정의 강압성과 공포에 주목하였습니다. 대화방과 개인 메시지, 계좌이체 내역을 시간순·쟁점별·학생별로 정리하여 의견서를 작성하였습니다. 사전조사 단계부터 진술과 핵심 증거를 준비하였습니다.</dd></div>

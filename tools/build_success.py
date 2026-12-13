@@ -191,6 +191,11 @@ DETAIL_TMPL = '''<!DOCTYPE html>
         .ktag{{display:inline-block;border:1px solid #E2E8F0;background:#fff;color:#475569;font-size:.8rem;font-weight:700;padding:.3rem .8rem;border-radius:.5rem}}
         .relrow a{{color:{c_dark};font-weight:700;text-decoration:none}}
         .relrow a:hover{{text-decoration:underline}}
+        .qalead{{background:#F7F9FC;border:1px solid #E2E8F0;border-left:4px solid {c_dark};border-radius:.75rem;padding:1.4rem 1.6rem;margin-bottom:2.2rem}}
+        .qalead .q{{font-weight:800;color:#0f172a;font-size:1.05rem;line-height:1.7;margin:0}}
+        .qalead .q::before{{content:"Q. ";color:{c_dark}}}
+        .qalead .a{{margin:.7rem 0 0;color:#334155;line-height:1.95;font-size:.96rem}}
+        .qalead .a::before{{content:"A. ";font-weight:800;color:{c_dark}}}
     </style>
 
     <script type="application/ld+json">
@@ -271,7 +276,7 @@ function cb_naverLead(label) {{
 </header>
 
 <main class="max-w-4xl mx-auto px-6 pt-12 pb-16">
-    <dl class="drows">
+    {qa_block}<dl class="drows">
         <div class="drow"><dt>사건의 개요</dt><dd>{overview}</dd></div>
         <div class="drow"><dt>사건의 핵심 쟁점</dt><dd><ul>{issues}</ul></dd></div>
         <div class="drow"><dt>청변의 조력</dt><dd>{assistance}</dd></div>
@@ -285,7 +290,7 @@ function cb_naverLead(label) {{
             </figure>
         </dd></div>
         <div class="drow"><dt>사건의 시사점</dt><dd>{implications}</dd></div>
-        <div class="drow relrow"><dt>관련 성공사례</dt><dd><ul>{related}</ul></dd></div>
+        <div class="drow relrow"><dt>관련 성공사례</dt><dd><ul>{related}</ul></dd></div>{guides_row}
         <div class="drow"><dt>관련 안내</dt><dd>
             <div class="flex flex-wrap gap-3">
                 <a href="{pillar_url}" class="ktag {tag_hover} transition">{pillar_label}</a>
@@ -340,6 +345,19 @@ def build_detail(c, f, cases):
     tags = tags_of(c)
     tag_chips = '\n            '.join('<span class="ktag">#%s</span>' % esc(t) for t in tags)
     issues = ''.join('<li>%s</li>' % esc(i) for i in d['issues'])
+    qa = c.get('qa') or {}
+    if qa.get('question') and qa.get('answer'):
+        qa_block = ('<section class="qalead" aria-label="핵심 질문과 답변">'
+                    '<p class="q">%s</p><p class="a">%s</p></section>'
+                    ) % (esc(qa['question']), esc(qa['answer']))
+    else:
+        qa_block = ''
+    guides = c.get('related_guides') or []
+    if guides:
+        gl = ''.join('<li><a href="%s">%s</a></li>' % (esc(g['url']), esc(g['label'])) for g in guides)
+        guides_row = '\n        <div class="drow relrow"><dt>관련 법률정보</dt><dd><ul>%s</ul></dd></div>' % gl
+    else:
+        guides_row = ''
     rel = related_cases(c, cases)
     related = ''.join('<li><a href="/cases/%s.html">%s</a></li>' % (r['id'], esc(r['title'])) for r in rel) or '<li>준비 중입니다.</li>'
     ld = {
@@ -376,6 +394,7 @@ def build_detail(c, f, cases):
         overview=esc(d['overview']), issues=issues, assistance=esc(d['assistance']),
         result=esc(d['result']), implications=esc(d['implications']),
         kind=kind_of(c['badge']), img=img, img_alt=esc(img_alt), related=related,
+        qa_block=qa_block, guides_row=guides_row,
         blog_chip=('\n                <a href="%s" target="_blank" rel="noopener" class="ktag {} transition">이 사건 블로그 글 보기</a>'.format(f['colors']['tag_hover']) % esc(c['blog_url'])) if c.get('blog_url') else '',
         pillar_url=f['pillar']['url'], pillar_label=f['pillar']['label'],
         center_url=f['center']['url'], center_label=f['center']['label'],

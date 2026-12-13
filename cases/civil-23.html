@@ -49,6 +49,11 @@
         .ktag{display:inline-block;border:1px solid #E2E8F0;background:#fff;color:#475569;font-size:.8rem;font-weight:700;padding:.3rem .8rem;border-radius:.5rem}
         .relrow a{color:#1e3a8a;font-weight:700;text-decoration:none}
         .relrow a:hover{text-decoration:underline}
+        .qalead{background:#F7F9FC;border:1px solid #E2E8F0;border-left:4px solid #1e3a8a;border-radius:.75rem;padding:1.4rem 1.6rem;margin-bottom:2.2rem}
+        .qalead .q{font-weight:800;color:#0f172a;font-size:1.05rem;line-height:1.7;margin:0}
+        .qalead .q::before{content:"Q. ";color:#1e3a8a}
+        .qalead .a{margin:.7rem 0 0;color:#334155;line-height:1.95;font-size:.96rem}
+        .qalead .a::before{content:"A. ";font-weight:800;color:#1e3a8a}
     </style>
 
     <script type="application/ld+json">
@@ -130,11 +135,11 @@ function cb_naverLead(label) {
 
 <nav class="bg-white shadow-md w-full z-[999] fixed top-0 border-b border-gray-200">
     <div class="container mx-auto px-4 py-3 md:py-4 flex flex-col md:flex-row justify-between items-center">
-        <a href="/" class="flex items-center mb-3 md:mb-0">
+        <a href="/index.html" class="flex items-center mb-3 md:mb-0">
             <img src="/logo.png" alt="법률사무소 청변 로고" class="h-8 md:h-12 w-auto">
         </a>
         <div class="flex flex-wrap justify-center items-center gap-x-4 gap-y-2 md:gap-8 font-bold text-slate-700 text-sm md:text-base">
-            <a href="/" class="py-1 md:py-2 hover:text-blue-900 transition">홈</a>
+            <a href="/index.html" class="py-1 md:py-2 hover:text-blue-900 transition">홈</a>
             <div class="nav-dropdown">
                 <a href="/family.html" class="py-1 md:py-2 hover:text-blue-900 transition inline-flex items-center gap-1 cursor-pointer">
                     업무분야 <i class="fas fa-chevron-down text-[10px]"></i>
@@ -183,7 +188,7 @@ function cb_naverLead(label) {
 </header>
 
 <main class="max-w-4xl mx-auto px-6 pt-12 pb-16">
-    <dl class="drows">
+    <section class="qalead" aria-label="핵심 질문과 답변"><p class="q">가압류 신청서 혼자서 작성 가능할까요?</p><p class="a">임대차보증금 반환채권에 대한 가압류가 인용되었습니다.</p></section><dl class="drows">
         <div class="drow"><dt>사건의 개요</dt><dd>채무자의 재산 처분으로 향후 채권 회수가 어려워질 우려가 있었던 사건입니다.</dd></div>
         <div class="drow"><dt>사건의 핵심 쟁점</dt><dd><ul><li>사해행위취소 관련 피보전권리</li><li>보전 필요성</li></ul></dd></div>
         <div class="drow"><dt>청변의 조력</dt><dd>청변은 배우자 명의 임대차보증금에 관한 정황을 확인하고 사해행위취소소송을 준비하면서 피보전권리와 보전 필요성을 소명하였습니다.</dd></div>
