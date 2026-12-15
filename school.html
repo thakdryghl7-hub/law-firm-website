@@ -278,34 +278,39 @@
     </script>
 <!-- BIZ-LD:BEGIN -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "LegalService",
-      "@id": "https://cheongbyeon.co.kr/#office",
-      "name": "법률사무소 청변",
-      "url": "https://cheongbyeon.co.kr/",
-      "image": "https://cheongbyeon.co.kr/og-image.png",
-      "telephone": "+82-10-9911-2793",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "KR",
-        "addressRegion": "인천광역시",
-        "addressLocality": "서해구",
-        "streetAddress": "가정로 451, 벨라미센텀시티2차 741호",
-        "postalCode": "22832"
-      },
-      "hasMap": "https://map.naver.com/p/entry/place/2066065099",
-      "areaServed": {
-        "@type": "Country",
-        "name": "대한민국"
-      },
-      "sameAs": [
-        "https://blog.naver.com/cheong_byeon",
-        "http://pf.kakao.com/_zwxnAX",
-        "https://map.naver.com/p/entry/place/2066065099"
-      ]
-    }
-    </script>
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "Organization",
+    "LegalService"
+  ],
+  "@id": "https://cheongbyeon.co.kr/#office",
+  "name": "법률사무소 청변",
+  "url": "https://cheongbyeon.co.kr/",
+  "image": "https://cheongbyeon.co.kr/og-image.png",
+  "telephone": "+82-10-9911-2793",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "KR",
+    "addressRegion": "인천광역시",
+    "addressLocality": "서해구",
+    "streetAddress": "가정로 451, 벨라미센텀시티2차 741호",
+    "postalCode": "22832"
+  },
+  "hasMap": "https://map.naver.com/p/entry/place/2066065099",
+  "areaServed": {
+    "@type": "Country",
+    "name": "대한민국"
+  },
+  "sameAs": [
+    "https://blog.naver.com/cheong_byeon",
+    "https://cheongbyeon.tistory.com/",
+    "https://pf.kakao.com/_zwxnAX",
+    "https://map.naver.com/p/entry/place/2066065099"
+  ],
+  "legalName": "법률사무소 청변"
+}
+</script>
 <!-- BIZ-LD:END -->
 </head>
 <body class="bg-gray-50 text-gray-800">
@@ -630,7 +635,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="#0A192F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z"/></svg>
         <span class="qlbl">상담신청</span>
     </a>
-    <a href="http://pf.kakao.com/_zwxnAX/chat" target="_blank" rel="noopener" class="qbtn" onclick="cb_naverLead('kakao_float')">
+    <a href="https://pf.kakao.com/_zwxnAX/chat" target="_blank" rel="noopener" class="qbtn" onclick="cb_naverLead('kakao_float')">
         <svg viewBox="0 0 24 24"><path d="M12 3C6.48 3 2 6.54 2 10.9c0 2.8 1.86 5.26 4.66 6.66l-.84 3.12c-.07.28.24.5.48.34l3.74-2.48c.64.09 1.3.14 1.96.14 5.52 0 10-3.54 10-7.9S17.52 3 12 3z" fill="#391B1B"/><path d="M12 4.2c-4.85 0-8.8 3.03-8.8 6.7 0 2.37 1.6 4.46 4.03 5.65l-.63 2.34 2.84-1.88c.5.07 1.03.1 1.56.1 4.85 0 8.8-3.02 8.8-6.21S16.85 4.2 12 4.2z" fill="#FEE500"/></svg>
         <span class="qlbl">카톡상담</span>
     </a>

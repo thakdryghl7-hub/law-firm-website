@@ -195,57 +195,89 @@
 
 <!-- BIZ-LD:BEGIN -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "LegalService",
-      "@id": "https://cheongbyeon.co.kr/#office",
-      "name": "법률사무소 청변",
-      "url": "https://cheongbyeon.co.kr/",
-      "image": "https://cheongbyeon.co.kr/og-image.png",
-      "telephone": "+82-10-9911-2793",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "KR",
-        "addressRegion": "인천광역시",
-        "addressLocality": "서해구",
-        "streetAddress": "가정로 451, 벨라미센텀시티2차 741호",
-        "postalCode": "22832"
-      },
-      "hasMap": "https://map.naver.com/p/entry/place/2066065099",
-      "areaServed": {
-        "@type": "Country",
-        "name": "대한민국"
-      },
-      "sameAs": [
-        "https://blog.naver.com/cheong_byeon",
-        "http://pf.kakao.com/_zwxnAX",
-        "https://map.naver.com/p/entry/place/2066065099"
-      ]
-    }
-    </script>
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "Organization",
+    "LegalService"
+  ],
+  "@id": "https://cheongbyeon.co.kr/#office",
+  "name": "법률사무소 청변",
+  "url": "https://cheongbyeon.co.kr/",
+  "image": "https://cheongbyeon.co.kr/og-image.png",
+  "telephone": "+82-10-9911-2793",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "KR",
+    "addressRegion": "인천광역시",
+    "addressLocality": "서해구",
+    "streetAddress": "가정로 451, 벨라미센텀시티2차 741호",
+    "postalCode": "22832"
+  },
+  "hasMap": "https://map.naver.com/p/entry/place/2066065099",
+  "areaServed": {
+    "@type": "Country",
+    "name": "대한민국"
+  },
+  "sameAs": [
+    "https://blog.naver.com/cheong_byeon",
+    "https://cheongbyeon.tistory.com/",
+    "https://pf.kakao.com/_zwxnAX",
+    "https://map.naver.com/p/entry/place/2066065099"
+  ],
+  "legalName": "법률사무소 청변"
+}
+</script>
 <!-- BIZ-LD:END -->
 <!-- LD-CASES:BEGIN -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      "about": {"@id": "https://cheongbyeon.co.kr/#office"},
-      "name": "청변 성공사례 - 법률사무소 청변",
-      "url": "https://cheongbyeon.co.kr/success.html",
-      "description": "법률사무소 청변이 수행한 전 분야 사건의 실제 수행 기록",
-      "mainEntity": {
-        "@type": "ItemList",
-        "numberOfItems": 5,
-        "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "학교폭력 성공사례", "url": "https://cheongbyeon.co.kr/success-school.html"},
-          {"@type": "ListItem", "position": 2, "name": "민사·부동산 성공사례", "url": "https://cheongbyeon.co.kr/success-civil.html"},
-          {"@type": "ListItem", "position": 3, "name": "형사 성공사례", "url": "https://cheongbyeon.co.kr/success-criminal.html"},
-          {"@type": "ListItem", "position": 4, "name": "이혼·가사 성공사례", "url": "https://cheongbyeon.co.kr/success-family.html"},
-          {"@type": "ListItem", "position": 5, "name": "노동·행정 성공사례", "url": "https://cheongbyeon.co.kr/success-admin.html"}
-        ]
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "about": {
+    "@id": "https://cheongbyeon.co.kr/#office"
+  },
+  "name": "청변 성공사례 - 법률사무소 청변",
+  "url": "https://cheongbyeon.co.kr/success.html",
+  "description": "법률사무소 청변이 수행한 전 분야 사건의 실제 수행 기록",
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": 5,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "학교폭력 성공사례",
+        "url": "https://cheongbyeon.co.kr/success-school.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "민사·부동산 성공사례",
+        "url": "https://cheongbyeon.co.kr/success-civil.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "형사 성공사례",
+        "url": "https://cheongbyeon.co.kr/success-criminal.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "이혼·가사 성공사례",
+        "url": "https://cheongbyeon.co.kr/success-family.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "노동·행정 성공사례",
+        "url": "https://cheongbyeon.co.kr/success-admin.html"
       }
-    }
-    </script>
+    ]
+  }
+}
+</script>
 <!-- LD-CASES:END -->
 <!-- 네이버 검색광고 전환추적 공통 스크립트 -->
 <script type="text/javascript" src="//wcs.naver.net/wcslog.js"></script>

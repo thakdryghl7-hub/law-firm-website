@@ -370,8 +370,8 @@ def build_detail(c, f, cases):
                 "image": '%s/%s' % (SITE, img),
                 "inLanguage": "ko",
                 "about": c['type_label'],
-                "author": {"@type": "LegalService", "@id": SITE + '/#office', "name": "법률사무소 청변", "url": SITE + '/'},
-                "publisher": {"@type": "LegalService", "@id": SITE + '/#office', "name": "법률사무소 청변", "url": SITE + '/'},
+                "author": {"@type": ["Organization", "LegalService"], "@id": SITE + '/#office', "name": "법률사무소 청변", "url": SITE + '/'},
+                "publisher": {"@type": ["Organization", "LegalService"], "@id": SITE + '/#office', "name": "법률사무소 청변", "url": SITE + '/'},
                 "mainEntityOfPage": url
             },
             {

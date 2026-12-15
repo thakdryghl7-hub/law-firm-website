@@ -20,116 +20,121 @@
 
 <!-- BIZ-LD:BEGIN -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "Organization",
+    "LegalService"
+  ],
+  "@id": "https://cheongbyeon.co.kr/#office",
+  "name": "법률사무소 청변",
+  "alternateName": "Law Office Cheongbyeon",
+  "url": "https://cheongbyeon.co.kr/",
+  "logo": "https://cheongbyeon.co.kr/logo.png",
+  "image": "https://cheongbyeon.co.kr/og-image.png",
+  "description": "인천광역시 서해구 가정동 루원시티에 위치한 법률사무소. 이혼·가사·상속, 학교폭력, 형사, 민사·부동산, 노동·행정 사건에 대해 대한민국 전국을 대상으로 법률서비스를 제공합니다.",
+  "telephone": "+82-10-9911-2793",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "KR",
+    "addressRegion": "인천광역시",
+    "addressLocality": "서해구",
+    "streetAddress": "가정로 451, 벨라미센텀시티2차 741호",
+    "postalCode": "22832"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "opens": "00:00",
+    "closes": "23:59"
+  },
+  "hasMap": "https://map.naver.com/p/entry/place/2066065099",
+  "areaServed": {
+    "@type": "Country",
+    "name": "대한민국"
+  },
+  "sameAs": [
+    "https://blog.naver.com/cheong_byeon",
+    "https://cheongbyeon.tistory.com/",
+    "https://pf.kakao.com/_zwxnAX",
+    "https://map.naver.com/p/entry/place/2066065099"
+  ],
+  "knowsAbout": [
+    "학교폭력",
+    "이혼",
+    "가사",
+    "상속",
+    "형사",
+    "민사",
+    "부동산",
+    "노동",
+    "행정"
+  ],
+  "employee": [
     {
-      "@context": "https://schema.org",
-      "@type": "LegalService",
-      "@id": "https://cheongbyeon.co.kr/#office",
-      "name": "법률사무소 청변",
-      "alternateName": "Law Office Cheongbyeon",
-      "url": "https://cheongbyeon.co.kr/",
-      "logo": "https://cheongbyeon.co.kr/logo.png",
-      "image": "https://cheongbyeon.co.kr/og-image.png",
-      "description": "인천광역시 서해구 가정동 루원시티에 위치한 법률사무소. 이혼·가사·상속, 학교폭력, 형사, 민사·부동산, 노동·행정 사건에 대해 대한민국 전국을 대상으로 법률서비스를 제공합니다.",
-      "telephone": "+82-10-9911-2793",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "KR",
-        "addressRegion": "인천광역시",
-        "addressLocality": "서해구",
-        "streetAddress": "가정로 451, 벨라미센텀시티2차 741호",
-        "postalCode": "22832"
-      },
-      "openingHoursSpecification": {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-        "opens": "00:00",
-        "closes": "23:59"
-      },
-      "hasMap": "https://map.naver.com/p/entry/place/2066065099",
-      "areaServed": {
-        "@type": "Country",
-        "name": "대한민국"
-      },
-      "sameAs": [
-        "https://blog.naver.com/cheong_byeon",
-        "http://pf.kakao.com/_zwxnAX",
-        "https://map.naver.com/p/entry/place/2066065099"
-      ],
-      "knowsAbout": [
-        "학교폭력",
-        "이혼",
-        "가사",
-        "상속",
-        "형사",
-        "민사",
-        "부동산",
-        "노동",
-        "행정"
-      ],
-      "employee": [
-        {
-          "@type": "Person",
-          "@id": "https://cheongbyeon.co.kr/#kim-sungchan",
-          "name": "김성찬",
-          "jobTitle": "대표변호사",
-          "url": "https://cheongbyeon.co.kr/about.html#kim"
-        },
-        {
-          "@type": "Person",
-          "@id": "https://cheongbyeon.co.kr/#kim-sumin",
-          "name": "김수민",
-          "jobTitle": "변호사",
-          "url": "https://cheongbyeon.co.kr/about.html#sumin"
-        }
-      ],
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "법률서비스",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "이혼·가사·상속 법률서비스",
-              "url": "https://cheongbyeon.co.kr/family.html"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "학교폭력 법률서비스",
-              "url": "https://cheongbyeon.co.kr/school.html"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "형사 법률서비스",
-              "url": "https://cheongbyeon.co.kr/criminal.html"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "민사·부동산 법률서비스",
-              "url": "https://cheongbyeon.co.kr/civil.html"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "노동·행정 법률서비스",
-              "url": "https://cheongbyeon.co.kr/success-admin.html"
-            }
-          }
-        ]
-      }
+      "@id": "https://cheongbyeon.co.kr/#kim-sungchan"
+    },
+    {
+      "@id": "https://cheongbyeon.co.kr/#kim-sumin"
     }
-    </script>
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "법률서비스",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "이혼·가사·상속 법률서비스",
+          "url": "https://cheongbyeon.co.kr/family.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "학교폭력 법률서비스",
+          "url": "https://cheongbyeon.co.kr/school.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "형사 법률서비스",
+          "url": "https://cheongbyeon.co.kr/criminal.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "민사·부동산 법률서비스",
+          "url": "https://cheongbyeon.co.kr/civil.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "노동·행정 법률서비스",
+          "url": "https://cheongbyeon.co.kr/success-admin.html"
+        }
+      }
+    ]
+  },
+  "legalName": "법률사무소 청변"
+}
+</script>
 <!-- BIZ-LD:END -->
     <link rel="icon" href="/favicon.jpg" type="image/jpeg">
     <link rel="apple-touch-icon" href="/favicon.jpg">
@@ -556,7 +561,7 @@ function cb_naverLead(label) {
         <svg viewBox="0 0 24 24" fill="none" stroke="#0A192F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z"/></svg>
         <span class="qlbl">상담신청</span>
     </a>
-    <a href="http://pf.kakao.com/_zwxnAX/chat" target="_blank" rel="noopener" class="qbtn" onclick="cb_naverLead('kakao_float')">
+    <a href="https://pf.kakao.com/_zwxnAX/chat" target="_blank" rel="noopener" class="qbtn" onclick="cb_naverLead('kakao_float')">
         <svg viewBox="0 0 24 24"><path d="M12 3C6.48 3 2 6.54 2 10.9c0 2.8 1.86 5.26 4.66 6.66l-.84 3.12c-.07.28.24.5.48.34l3.74-2.48c.64.09 1.3.14 1.96.14 5.52 0 10-3.54 10-7.9S17.52 3 12 3z" fill="#391B1B"/><path d="M12 4.2c-4.85 0-8.8 3.03-8.8 6.7 0 2.37 1.6 4.46 4.03 5.65l-.63 2.34 2.84-1.88c.5.07 1.03.1 1.56.1 4.85 0 8.8-3.02 8.8-6.21S16.85 4.2 12 4.2z" fill="#FEE500"/></svg>
         <span class="qlbl">카톡상담</span>
     </a>
