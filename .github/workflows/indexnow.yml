@@ -1,0 +1,16 @@
+# IndexNow — 세 사이트의 sitemap URL을 Bing에 제출해 색인을 가속한다.
+# 콘텐츠 커밋마다 + 주 1회 + 수동 실행. ChatGPT 검색은 Bing 색인을 쓰므로 노출에 직결.
+name: indexnow
+on:
+  push:
+    branches: [main]
+    paths: ['content/**', 'cases/**', 'guides/**', '*.html', 'sitemap.xml']
+  schedule:
+    - cron: '41 20 * * 1'
+  workflow_dispatch: {}
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/indexnow_ping.py
