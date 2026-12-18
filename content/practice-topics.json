@@ -1514,7 +1514,8 @@
       ],
       "evidence_status": "case_confirmed",
       "case_ids": [
-        "school-13"
+        "school-13",
+        "criminal-33"
       ],
       "blog_urls": [
         "https://blog.naver.com/cheong_byeon/224140531487",
@@ -1538,7 +1539,8 @@
       "evidence_status": "case_confirmed",
       "case_ids": [
         "criminal-03",
-        "criminal-16"
+        "criminal-16",
+        "criminal-33"
       ],
       "blog_urls": [
         "https://blog.naver.com/cheong_byeon/224490412751",
@@ -1866,7 +1868,8 @@
       ],
       "evidence_status": "case_confirmed",
       "case_ids": [
-        "criminal-13"
+        "criminal-13",
+        "criminal-33"
       ],
       "blog_urls": [
         "https://blog.naver.com/cheong_byeon/224200245753"

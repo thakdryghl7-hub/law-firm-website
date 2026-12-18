@@ -5,6 +5,27 @@
       "action": "set_blog_url",
       "blog_url": "https://blog.naver.com/cheong_byeon/224512844584",
       "at": "2026-12-13T05:39:03+00:00"
+    },
+    {
+      "id": "criminal-33",
+      "action": "pending_review",
+      "center_feature": false,
+      "lawyer": "김성찬·김수민",
+      "package": "criminal-stalking-counterclaim",
+      "dry_run": false,
+      "at": "2026-12-18T09:12:15+00:00"
+    },
+    {
+      "id": "criminal-33",
+      "action": "approved_awaiting_blog",
+      "at": "2026-12-18T09:12:15+00:00"
+    },
+    {
+      "id": "criminal-33",
+      "action": "blog_publish",
+      "blog_url": "https://blog.naver.com/cheong_byeon/224521927744",
+      "center_feature": false,
+      "at": "2026-12-18T09:12:16+00:00"
     }
   ]
 }
