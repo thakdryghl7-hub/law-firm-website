@@ -42,10 +42,10 @@ const title = arg('title');
 if (!out || !title) { console.error('사용법: node tools/make_thumbnail.mjs 출력.png --title "…"'); process.exit(1); }
 const fontdir = ensureFonts();
 let html = fs.readFileSync(TPL, 'utf8')
-  .replace('{{PHOTO}}', 'file://' + path.resolve(arg('photo', path.join(HERE, 'thumbnail', 'profile-kim-logo.jpg'))))
-  .replace('{{KICKER}}', arg('kicker', '인천 학폭변호사'))
-  .replace('{{TITLE}}', title)
-  .replace('{{SUB}}', arg('sub', '법률사무소 청변 · 학교폭력 전담센터'));
+  .replaceAll('{{PHOTO}}', 'file://' + path.resolve(arg('photo', path.join(HERE, 'thumbnail', 'profile-kim-logo.jpg'))))
+  .replaceAll('{{KICKER}}', arg('kicker', '인천 학폭변호사'))
+  .replaceAll('{{TITLE}}', title)
+  .replaceAll('{{SUB}}', arg('sub', '법률사무소 청변 · 학교폭력 전담센터'));
 const tmp = path.join(os.tmpdir(), 'cb-thumb-' + Date.now() + '.html');
 fs.writeFileSync(tmp, html);
 const browser = await chromium.launch();
