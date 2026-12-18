@@ -282,12 +282,14 @@ function cb_naverLead(label) {{
         <div class="drow"><dt>청변의 조력</dt><dd>{assistance}</dd></div>
         <div class="drow"><dt>사건의 결과</dt><dd><strong>{result}</strong></dd></div>
         <div class="drow"><dt>실제 {kind}</dt><dd>
+            <div class="flex flex-wrap gap-4 items-start">
             <figure class="m-0">
                 <a href="/{img}" target="_blank" rel="noopener" class="block max-w-xs rounded-xl overflow-hidden border border-slate-200 shadow-md">
                     <img src="/{img}" alt="{img_alt}" loading="lazy" class="w-full">
                 </a>
                 <figcaption class="text-xs text-slate-400 mt-3 break-keep">실제 {kind} — 개인정보는 가렸습니다 · 클릭하면 크게 볼 수 있습니다</figcaption>
-            </figure>
+            </figure>{extra_figs}
+            </div>
         </dd></div>
         <div class="drow"><dt>사건의 시사점</dt><dd>{implications}</dd></div>
         <div class="drow relrow"><dt>관련 성공사례</dt><dd><ul>{related}</ul></dd></div>{guides_row}
@@ -360,6 +362,17 @@ def build_detail(c, f, cases):
         guides_row = ''
     rel = related_cases(c, cases)
     related = ''.join('<li><a href="/cases/%s.html">%s</a></li>' % (r['id'], esc(r['title'])) for r in rel) or '<li>준비 중입니다.</li>'
+    # 추가 증빙 이미지(상세 전용): case JSON의 extra_images = [{file, alt, caption?}]
+    extra_figs = ''.join(
+        '\n            <figure class="m-0">\n'
+        '                <a href="/%(f)s" target="_blank" rel="noopener" class="block max-w-xs rounded-xl overflow-hidden border border-slate-200 shadow-md">\n'
+        '                    <img src="/%(f)s" alt="%(a)s" loading="lazy" class="w-full">\n'
+        '                </a>\n'
+        '                <figcaption class="text-xs text-slate-400 mt-3 break-keep">%(c)s</figcaption>\n'
+        '            </figure>'
+        % {'f': e['file'], 'a': esc(e['alt']),
+           'c': esc(e.get('caption') or ('실제 %s — 개인정보는 가렸습니다' % kind_of(c['badge'])))}
+        for e in (c.get('extra_images') or []))
     ld = {
         "@context": "https://schema.org",
         "@graph": [
@@ -393,7 +406,7 @@ def build_detail(c, f, cases):
         no=no, title=esc(c['title']), type_label=esc(c['type_label']), tag_chips=tag_chips,
         overview=esc(d['overview']), issues=issues, assistance=esc(d['assistance']),
         result=esc(d['result']), implications=esc(d['implications']),
-        kind=kind_of(c['badge']), img=img, img_alt=esc(img_alt), related=related,
+        kind=kind_of(c['badge']), img=img, img_alt=esc(img_alt), related=related, extra_figs=extra_figs,
         qa_block=qa_block, guides_row=guides_row,
         blog_chip=('\n                <a href="%s" target="_blank" rel="noopener" class="ktag {} transition">이 사건 블로그 글 보기</a>'.format(f['colors']['tag_hover']) % esc(c['blog_url'])) if c.get('blog_url') else '',
         pillar_url=f['pillar']['url'], pillar_label=f['pillar']['label'],

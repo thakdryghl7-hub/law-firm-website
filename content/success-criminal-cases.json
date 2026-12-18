@@ -1886,7 +1886,19 @@
     "file": "criminal-33.png",
     "path": "https://cheongbyeon.co.kr/criminal-33.png",
     "alt_existing": "인천지방공소청 폭행 기소유예 불기소이유통지서 비식별 발췌"
-   }
+   },
+   "extra_images": [
+    {
+     "file": "criminal-33-2.png",
+     "alt": "인천지방공소청 폭행 기소유예 불기소결정서 비식별 발췌",
+     "caption": "공소청 불기소결정서 — 개인정보는 가렸습니다"
+    },
+    {
+     "file": "criminal-33-3.jpg",
+     "alt": "경찰 특수협박 혐의없음 불송치 수사결과통지서 비식별 발췌",
+     "caption": "경찰 특수협박 불송치 통지서 — 개인정보는 가렸습니다"
+    }
+   ]
   }
  ]
 }
