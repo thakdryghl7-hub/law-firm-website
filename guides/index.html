@@ -7,7 +7,96 @@
     <meta name="description" content="법률사무소 청변 변호사가 직접 작성한 분야별 법률정보 — 경찰조사 대응, 증거보전, 학교폭력, 이혼·재산분할, 상간소송.">
     <link rel="canonical" href="https://cheongbyeon.co.kr/guides/">
     <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="법률정보 | 법률사무소 청변">
+    <meta property="og:description" content="실제 사건 수행 경험을 바탕으로 변호사가 직접 작성한 분야별 법률정보.">
+    <meta property="og:url" content="https://cheongbyeon.co.kr/guides/">
     <link rel="icon" href="/favicon.jpg" type="image/jpeg">
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "CollectionPage",
+            "@id": "https://cheongbyeon.co.kr/guides/#collection",
+            "url": "https://cheongbyeon.co.kr/guides/",
+            "name": "법률정보 | 법률사무소 청변",
+            "inLanguage": "ko",
+            "description": "법률사무소 청변 변호사가 실제 사건 수행 경험을 바탕으로 직접 작성한 분야별 법률정보.",
+            "isPartOf": {
+                "@type": "WebSite",
+                "@id": "https://cheongbyeon.co.kr/#website"
+            },
+            "publisher": {
+                "@type": [
+                    "Organization",
+                    "LegalService"
+                ],
+                "@id": "https://cheongbyeon.co.kr/#office",
+                "name": "법률사무소 청변",
+                "url": "https://cheongbyeon.co.kr/"
+            },
+            "mainEntity": {
+                "@type": "ItemList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "경찰 조사 출석 요구를 받았다면 — 첫 진술이 결과를 좌우합니다",
+                        "url": "https://cheongbyeon.co.kr/guides/police-investigation.html"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "고소 예고를 받았는데 CCTV가 지워질 것 같다면 — 증거보전신청",
+                        "url": "https://cheongbyeon.co.kr/guides/evidence-preservation.html"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "학교폭력 피해학생 부모가 알아야 할 절차와 불복 — 신고부터 집행정지 방어까지",
+                        "url": "https://cheongbyeon.co.kr/guides/school-violence-victim.html"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 4,
+                        "name": "이혼 준비, 무엇부터 해야 할까 — 절차 선택과 재산분할의 핵심",
+                        "url": "https://cheongbyeon.co.kr/guides/divorce-preparation.html"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 5,
+                        "name": "상간 소송 — 위자료는 어떻게 정해지고, 증거는 어떻게 확보해야 하나",
+                        "url": "https://cheongbyeon.co.kr/guides/affair-lawsuit.html"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 6,
+                        "name": "학교폭력 생기부 기록, 집행정지를 신청하면 삭제될까?",
+                        "url": "https://cheongbyeon.co.kr/guides/school-violence-record-stay.html"
+                    }
+                ]
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "홈",
+                    "item": "https://cheongbyeon.co.kr/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "법률정보"
+                }
+            ]
+        }
+    ]
+}
+    </script>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -57,6 +146,17 @@
                     <a href="/success-admin.html">노동 / 행정</a>
                 </div>
             </div>
+            <div class="nav-dropdown">
+                <a href="/guides/" class="py-1 md:py-2 hover:text-blue-900 transition inline-flex items-center gap-1 cursor-pointer">
+                    법률정보 <i class="fas fa-chevron-down text-[10px]"></i>
+                </a>
+                <div class="nav-dropdown-menu">
+                    <a href="/guides/#cat-school">학교폭력</a>
+                    <a href="/guides/#cat-family">이혼 · 가사</a>
+                    <a href="/guides/#cat-criminal">형사</a>
+                    <a href="/guides/#cat-civil">민사 / 부동산</a>
+                </div>
+            </div>
             <a href="/about.html" class="py-1 md:py-2 hover:text-blue-900 transition">청변 변호사 소개</a>
             <a href="https://blog.naver.com/cheong_byeon" target="_blank" class="py-1 md:py-2 hover:text-blue-900 transition">청변 블로그</a>
             <a href="/contact.html" class="py-1.5 px-3 md:py-2 md:px-4 bg-blue-900 text-white rounded-lg hover:bg-navy transition shadow-sm text-xs md:text-base font-bold">상담신청</a>
@@ -71,25 +171,26 @@
     </div>
 </header>
 <main class="max-w-4xl mx-auto px-6 py-14">
-    <div class="grid md:grid-cols-2 gap-5">
-        <a href="/guides/police-investigation.html" class="block border border-slate-200 rounded-2xl p-6 hover:border-blue-700 hover:shadow-md transition">
-            <p class="text-[.7rem] font-extrabold tracking-[.16em] uppercase text-blue-700">Criminal Defense</p>
-            <h2 class="font-extrabold text-lg text-slate-900 mt-2 leading-snug">경찰 조사 출석 요구를 받았다면 — 첫 진술이 결과를 좌우합니다</h2>
-            <p class="text-sm text-slate-500 mt-3 leading-relaxed line-clamp-2">경찰서에서 조사받으러 나오라는 연락을 받았을 때 혼자 가면 안 되는 이유, 초기 진술 번복의 위험, 변호사 동석과 변호인 의견서가 결과를 바꾸는 과정을 실제 사건 경험을 바탕으로 설명합니다.</p>
-            <p class="text-xs text-slate-400 mt-4">작성 김성찬 대표변호사 · 최종 검토 2026-12-13</p>
-        </a>
-        <a href="/guides/evidence-preservation.html" class="block border border-slate-200 rounded-2xl p-6 hover:border-blue-700 hover:shadow-md transition">
-            <p class="text-[.7rem] font-extrabold tracking-[.16em] uppercase text-blue-700">Evidence Preservation</p>
-            <h2 class="font-extrabold text-lg text-slate-900 mt-2 leading-snug">고소 예고를 받았는데 CCTV가 지워질 것 같다면 — 증거보전신청</h2>
-            <p class="text-sm text-slate-500 mt-3 leading-relaxed line-clamp-2">고소 예고만 받은 단계에서는 수사기관을 통한 CCTV 확보가 어렵습니다. 소송 제기 전에도 가능한 민사소송법상 증거보전신청으로 모텔·호텔·학교·시설 CCTV를 법원을 통해 확보하는 절차를 실제 사례로 설명합니다.</p>
-            <p class="text-xs text-slate-400 mt-4">작성 김성찬 대표변호사 · 최종 검토 2026-12-13</p>
-        </a>
+    <section id="cat-school" class="scroll-mt-28 mb-12">
+        <h2 class="text-xl font-extrabold text-slate-900 mb-5 pb-3 border-b border-slate-200">학교폭력</h2>
+        <div class="grid md:grid-cols-2 gap-5">
         <a href="/guides/school-violence-victim.html" class="block border border-slate-200 rounded-2xl p-6 hover:border-blue-700 hover:shadow-md transition">
             <p class="text-[.7rem] font-extrabold tracking-[.16em] uppercase text-blue-700">School Violence</p>
             <h2 class="font-extrabold text-lg text-slate-900 mt-2 leading-snug">학교폭력 피해학생 부모가 알아야 할 절차와 불복 — 신고부터 집행정지 방어까지</h2>
             <p class="text-sm text-slate-500 mt-3 leading-relaxed line-clamp-2">학교폭력 신고 후 24시간·48시간·21일·90일의 법정 기한, 결과를 좌우하는 사전조사 단계, 생활기록부 기재와 보존기간, 처분이 가벼울 때의 불복 절차, 가해학생 집행정지 신청에 대한 보조참가 방어까지 피해학생 측 대응을 정리했습니다.</p>
             <p class="text-xs text-slate-400 mt-4">작성 김성찬 대표변호사 · 최종 검토 2026-12-13</p>
         </a>
+        <a href="/guides/school-violence-record-stay.html" class="block border border-slate-200 rounded-2xl p-6 hover:border-blue-700 hover:shadow-md transition">
+            <p class="text-[.7rem] font-extrabold tracking-[.16em] uppercase text-blue-700">School Violence · Student Records</p>
+            <h2 class="font-extrabold text-lg text-slate-900 mt-2 leading-snug">학교폭력 생기부 기록, 집행정지를 신청하면 삭제될까?</h2>
+            <p class="text-sm text-slate-500 mt-3 leading-relaxed line-clamp-2">학교폭력 처분단계별 생활기록부 기재·삭제 기준과 2027학년도 경희대·서울시립대 수시 모집요강의 합격 취소 규정을 살펴봅니다. 대법원 2025무565 결정과 청변의 실제 집행정지 기각 사례를 바탕으로 효력정지에 따른 기록 삭제와 법원의 판단 기준을 설명합니다.</p>
+            <p class="text-xs text-slate-400 mt-4">작성 김성찬 대표변호사 · 최종 검토 2026-12-13</p>
+        </a>
+        </div>
+    </section>
+    <section id="cat-family" class="scroll-mt-28 mb-12">
+        <h2 class="text-xl font-extrabold text-slate-900 mb-5 pb-3 border-b border-slate-200">이혼 · 가사</h2>
+        <div class="grid md:grid-cols-2 gap-5">
         <a href="/guides/divorce-preparation.html" class="block border border-slate-200 rounded-2xl p-6 hover:border-blue-700 hover:shadow-md transition">
             <p class="text-[.7rem] font-extrabold tracking-[.16em] uppercase text-blue-700">Divorce &amp; Family</p>
             <h2 class="font-extrabold text-lg text-slate-900 mt-2 leading-snug">이혼 준비, 무엇부터 해야 할까 — 절차 선택과 재산분할의 핵심</h2>
@@ -102,13 +203,25 @@
             <p class="text-sm text-slate-500 mt-3 leading-relaxed line-clamp-2">상간 소송 위자료의 통상 범위(1,500만~3,000만 원)와 산정 요소, &#x27;기혼자인 줄 몰랐다&#x27;는 항변의 입증책임(대법원 2022므13504), 그리고 직접 CCTV를 받으면 개인정보보호법 위반으로 처벌되는 이유와 합법적인 증거보전신청 절차를 실제 사례로 설명합니다.</p>
             <p class="text-xs text-slate-400 mt-4">작성 김성찬 대표변호사 · 최종 검토 2026-12-13</p>
         </a>
-        <a href="/guides/school-violence-record-stay.html" class="block border border-slate-200 rounded-2xl p-6 hover:border-blue-700 hover:shadow-md transition">
-            <p class="text-[.7rem] font-extrabold tracking-[.16em] uppercase text-blue-700">School Violence · Student Records</p>
-            <h2 class="font-extrabold text-lg text-slate-900 mt-2 leading-snug">학교폭력 생기부 기록, 집행정지를 신청하면 삭제될까?</h2>
-            <p class="text-sm text-slate-500 mt-3 leading-relaxed line-clamp-2">학교폭력 처분단계별 생활기록부 기재·삭제 기준과 2027학년도 경희대·서울시립대 수시 모집요강의 합격 취소 규정을 살펴봅니다. 대법원 2025무565 결정과 청변의 실제 집행정지 기각 사례를 바탕으로 효력정지에 따른 기록 삭제와 법원의 판단 기준을 설명합니다.</p>
+        </div>
+    </section>
+    <section id="cat-criminal" class="scroll-mt-28 mb-12">
+        <h2 class="text-xl font-extrabold text-slate-900 mb-5 pb-3 border-b border-slate-200">형사</h2>
+        <div class="grid md:grid-cols-2 gap-5">
+        <a href="/guides/police-investigation.html" class="block border border-slate-200 rounded-2xl p-6 hover:border-blue-700 hover:shadow-md transition">
+            <p class="text-[.7rem] font-extrabold tracking-[.16em] uppercase text-blue-700">Criminal Defense</p>
+            <h2 class="font-extrabold text-lg text-slate-900 mt-2 leading-snug">경찰 조사 출석 요구를 받았다면 — 첫 진술이 결과를 좌우합니다</h2>
+            <p class="text-sm text-slate-500 mt-3 leading-relaxed line-clamp-2">경찰서에서 조사받으러 나오라는 연락을 받았을 때 혼자 가면 안 되는 이유, 초기 진술 번복의 위험, 변호사 동석과 변호인 의견서가 결과를 바꾸는 과정을 실제 사건 경험을 바탕으로 설명합니다.</p>
             <p class="text-xs text-slate-400 mt-4">작성 김성찬 대표변호사 · 최종 검토 2026-12-13</p>
         </a>
-    </div>
+        <a href="/guides/evidence-preservation.html" class="block border border-slate-200 rounded-2xl p-6 hover:border-blue-700 hover:shadow-md transition">
+            <p class="text-[.7rem] font-extrabold tracking-[.16em] uppercase text-blue-700">Evidence Preservation</p>
+            <h2 class="font-extrabold text-lg text-slate-900 mt-2 leading-snug">고소 예고를 받았는데 CCTV가 지워질 것 같다면 — 증거보전신청</h2>
+            <p class="text-sm text-slate-500 mt-3 leading-relaxed line-clamp-2">고소 예고만 받은 단계에서는 수사기관을 통한 CCTV 확보가 어렵습니다. 소송 제기 전에도 가능한 민사소송법상 증거보전신청으로 모텔·호텔·학교·시설 CCTV를 법원을 통해 확보하는 절차를 실제 사례로 설명합니다.</p>
+            <p class="text-xs text-slate-400 mt-4">작성 김성찬 대표변호사 · 최종 검토 2026-12-13</p>
+        </a>
+        </div>
+    </section>
 </main>
 <footer class="bg-slate-900 text-slate-500 py-10 px-6 text-center text-sm">
     <p class="text-slate-400">법률사무소 청변 · <a href="/index.html#location" class="hover:text-white transition">인천광역시 서해구 가정로 451, 벨라미센텀시티2차 741호</a></p>

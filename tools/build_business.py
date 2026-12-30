@@ -40,6 +40,8 @@ def person_full(p):
          'alumniOf': [{'@type': 'EducationalOrganization', 'name': s} for s in p['alumniOf']],
          'knowsAbout': p['knowsAbout'],
          'description': p['description']}
+    if p.get('sameAs'):
+        n['sameAs'] = p['sameAs']
     if p.get('memberOf'):
         n['memberOf'] = [{'@type': 'Organization', 'name': m} for m in p['memberOf']]
     return n
@@ -93,9 +95,19 @@ def single(node):
     ordered.update(node)
     return ordered
 
+def website_node(site):
+    if site == 'main':
+        return {'@type': 'WebSite', '@id': BIZ['url'].rstrip('/') + '/#website',
+                'url': BIZ['url'], 'name': BIZ['name'], 'alternateName': BIZ['name_en'],
+                'inLanguage': 'ko', 'publisher': {'@id': BIZ['office_id']}}
+    c = BIZ['centers'][site]
+    return {'@type': 'WebSite', '@id': c['url'].rstrip('/') + '/#website',
+            'url': c['url'], 'name': c['name'],
+            'inLanguage': 'ko', 'publisher': {'@id': BIZ['office_id']}}
+
 def payload_for(kind):
     if kind == 'full':
-        return single(office_full())
+        return graph([office_full(), website_node('main')])
     if kind == 'compact':
         return single(office_compact())
     if kind == 'about':
@@ -104,9 +116,9 @@ def payload_for(kind):
         return graph([person_full(p) for p in BIZ['lawyers']] + [office])
     if kind == 'center-school':
         p = next(x for x in BIZ['lawyers'] if x['name'] == '김성찬')
-        return graph([center_node('school'), person_full(p)])
+        return graph([center_node('school'), person_full(p), website_node('school')])
     if kind == 'center-divorce':
-        return graph([center_node('divorce')])
+        return graph([center_node('divorce'), website_node('divorce')])
     raise ValueError(kind)
 
 def nap_html(site):

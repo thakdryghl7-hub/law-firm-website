@@ -1,7 +1,19 @@
-User-agent: *
+# 법률사무소 청변 — robots.txt
+
+# ─── 검색 색인 ───
+User-agent: Googlebot
 Allow: /
 
-# AI 크롤러 명시 허용
+User-agent: bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+# ─── AI 검색 · 답변 생성 ───
 User-agent: OAI-SearchBot
 Allow: /
 
@@ -14,13 +26,41 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
 User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: meta-externalagent
 Allow: /
 
 User-agent: CCBot
 Allow: /
 
-User-agent: Google-Extended
+User-agent: Amazonbot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+# ─── 그 외 전부 허용 ───
+User-agent: *
 Allow: /
 
 Sitemap: https://cheongbyeon.co.kr/sitemap.xml

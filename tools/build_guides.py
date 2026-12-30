@@ -215,17 +215,44 @@ def build_guide(g, reg_by_url, reg_by_id, nav, foot, navjs, navcss):
     return url, rels
 
 def build_index(guides):
-    cards = ''
-    for g in guides:
-        cards += '''        <a href="/guides/%s.html" class="block border border-slate-200 rounded-2xl p-6 hover:border-blue-700 hover:shadow-md transition">
+    CATS = [('school', '학교폭력'), ('family', '이혼 · 가사'),
+            ('criminal', '형사'), ('civil', '민사 · 부동산')]
+    import json as J
+    sections = ''
+    for key, label in CATS:
+        gs = [g for g in guides if g['category'] == key]
+        if not gs:
+            continue
+        cards = ''
+        for g in gs:
+            cards += '''        <a href="/guides/%s.html" class="block border border-slate-200 rounded-2xl p-6 hover:border-blue-700 hover:shadow-md transition">
             <p class="text-[.7rem] font-extrabold tracking-[.16em] uppercase text-blue-700">%s</p>
             <h2 class="font-extrabold text-lg text-slate-900 mt-2 leading-snug">%s</h2>
             <p class="text-sm text-slate-500 mt-3 leading-relaxed line-clamp-2">%s</p>
             <p class="text-xs text-slate-400 mt-4">작성 %s · 최종 검토 %s</p>
         </a>\n''' % (g['slug'], esc(g['eyebrow']), esc(g['title']), esc(g['seo']['description']),
                      esc(AUTHORS[g['author']]['name'] + ' ' + AUTHORS[g['author']]['title']), g['date_modified'])
+        sections += '''    <section id="cat-%s" class="scroll-mt-28 mb-12">
+        <h2 class="text-xl font-extrabold text-slate-900 mb-5 pb-3 border-b border-slate-200">%s</h2>
+        <div class="grid md:grid-cols-2 gap-5">
+%s        </div>
+    </section>\n''' % (key, esc(label), cards)
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'CollectionPage', '@id': SITE + '/guides/#collection',
+         'url': SITE + '/guides/', 'name': '법률정보 | 법률사무소 청변', 'inLanguage': 'ko',
+         'description': '법률사무소 청변 변호사가 실제 사건 수행 경험을 바탕으로 직접 작성한 분야별 법률정보.',
+         'isPartOf': {'@type': 'WebSite', '@id': SITE + '/#website'},
+         'publisher': {'@type': ['Organization', 'LegalService'], '@id': SITE + '/#office',
+                       'name': '법률사무소 청변', 'url': SITE + '/'},
+         'mainEntity': {'@type': 'ItemList', 'itemListElement': [
+             {'@type': 'ListItem', 'position': i + 1, 'name': g['title'],
+              'url': '%s/guides/%s.html' % (SITE, g['slug'])} for i, g in enumerate(guides)]}},
+        {'@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': '홈', 'item': SITE + '/'},
+            {'@type': 'ListItem', 'position': 2, 'name': '법률정보'}]},
+    ]}
+    ld_tag = '    <script type="application/ld+json">\n%s\n    </script>' % J.dumps(ld, ensure_ascii=False, indent=4)
     nav, foot, navjs, navcss = chrome()
-    page = TMPL  # reuse head pieces minimally: build simple page instead
     idx = '''<!DOCTYPE html>
 <html lang="ko" class="scroll-smooth">
 <head>
@@ -235,7 +262,12 @@ def build_index(guides):
     <meta name="description" content="법률사무소 청변 변호사가 직접 작성한 분야별 법률정보 — 경찰조사 대응, 증거보전, 학교폭력, 이혼·재산분할, 상간소송.">
     <link rel="canonical" href="%s/guides/">
     <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="법률정보 | 법률사무소 청변">
+    <meta property="og:description" content="실제 사건 수행 경험을 바탕으로 변호사가 직접 작성한 분야별 법률정보.">
+    <meta property="og:url" content="%s/guides/">
     <link rel="icon" href="/favicon.jpg" type="image/jpeg">
+%s
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -255,14 +287,12 @@ def build_index(guides):
     </div>
 </header>
 <main class="max-w-4xl mx-auto px-6 py-14">
-    <div class="grid md:grid-cols-2 gap-5">
-%s    </div>
-</main>
+%s</main>
 %s
 %s
 </body>
 </html>
-''' % (SITE, navcss, nav, cards, foot, navjs)
+''' % (SITE, SITE, ld_tag, navcss, nav, sections, foot, navjs)
     io.open(os.path.join(ROOT, 'guides', 'index.html'), 'w', encoding='utf-8').write(idx)
 
 def update_sitemap(guides):
