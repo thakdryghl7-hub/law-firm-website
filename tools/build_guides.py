@@ -81,6 +81,10 @@ TMPL = '''<!DOCTYPE html>
         .gbody strong{{color:#0f172a}}
         .gbody .law{{background:#F8FAFC;border:1px solid #E2E8F0;border-radius:.6rem;padding:1rem 1.2rem;font-size:.9rem;color:#475569;line-height:1.85}}
         .gbody .law b{{color:#0f172a}}
+        .gbody .faq-item{{border:1px solid #E2E8F0;border-radius:.6rem;padding:1.1rem 1.3rem;margin:.8rem 0}}
+        .gbody .faq-item h3{{font-weight:800;color:#0f172a;font-size:1rem;margin:0 0 .5rem}}
+        .gbody .faq-item h3::before{{content:'Q. ';color:#1d4ed8}}
+        .gbody .faq-item p{{margin:0;font-size:.95rem}}
         .relbox{{border-top:2px solid #0f172a;margin-top:3rem;padding-top:1.6rem}}
         .relbox h2{{font-weight:800;color:#0f172a;font-size:1.1rem}}
         .relbox ul{{margin-top:.8rem;display:grid;gap:.5rem}}
@@ -119,7 +123,7 @@ TMPL = '''<!DOCTYPE html>
         }}
       ]
     }}
-    </script>
+    </script>{faq_ld}
 </head>
 <body class="bg-white">
 
@@ -197,6 +201,20 @@ def build_guide(g, reg_by_url, reg_by_id, nav, foot, navjs, navcss):
                       % (c['id'], esc(c['title']), esc(c.get('badge',''))) for c in rels)
         lis += ''.join('<li><a href="%s">%s</a></li>' % (esc(p['url']), esc(p['label'])) for p in g.get('related_pages', []))
         relbox = ('<section class="relbox"><h2>이 쟁점을 다룬 청변의 실제 사례·안내</h2><ul>%s</ul></section>' % lis)
+    # FAQ (선택): g['faq'] = [{'q','a'}] → 본문 섹션 + FAQPage LD
+    faq_ld = ''
+    if g.get('faq'):
+        items = ''.join(
+            '<div class="faq-item"><h3>%s</h3><p>%s</p></div>' % (esc(f['q']), f['a'])
+            for f in g['faq'])
+        secs.append('        <h2 id="faq">자주 묻는 질문</h2>\n        <div class="faqs">%s</div>' % items)
+        node = {'@context': 'https://schema.org', '@type': 'FAQPage',
+                '@id': url + '#faq',
+                'mainEntity': [{'@type': 'Question', 'name': f['q'],
+                                'acceptedAnswer': {'@type': 'Answer',
+                                                   'text': re.sub(r'<[^>]+>', '', f['a'])}}
+                               for f in g['faq']]}
+        faq_ld = '\n    <script type="application/ld+json">\n%s\n    </script>' % json.dumps(node, ensure_ascii=False, indent=4)
     sources = ' · '.join('<a href="%s" target="_blank" rel="noopener">%s</a>' % (esc(s['url']), esc(s['title'])) for s in g['sources'])
     html_out = TMPL.format(
         seo_title=esc(g['seo']['title']), seo_desc=esc(g['seo']['description']), url=url, site=SITE,
@@ -208,7 +226,7 @@ def build_guide(g, reg_by_url, reg_by_id, nav, foot, navjs, navcss):
         nav=nav, foot=foot, navjs=navjs, navcss=navcss,
         crumb=esc(g['crumb']), eyebrow=esc(g['eyebrow']), title=esc(g['title']),
         lead_q=esc(g['lead']['question']), lead_a=esc(g['lead']['answer']),
-        sections='\n'.join(secs), relbox=relbox, sources=sources,
+        sections='\n'.join(secs), relbox=relbox, sources=sources, faq_ld=faq_ld,
     )
     out = os.path.join(ROOT, 'guides', '%s.html' % g['slug'])
     io.open(out, 'w', encoding='utf-8').write(html_out)
