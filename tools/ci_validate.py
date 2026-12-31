@@ -61,6 +61,10 @@ else:
     r = subprocess.run([sys.executable, 'tools/build_topics.py'], cwd=ROOT, capture_output=True, text=True)
     if r.returncode != 0:
         errs.append('검색 인덱스 빌드 실패: ' + (r.stdout + r.stderr)[-400:])
+    # 법률정보 가이드도 sitemap.xml을 갱신하므로 마지막에 함께 재생성해야 커밋본과 순서가 일치함
+    r = subprocess.run([sys.executable, 'tools/build_guides.py'], cwd=ROOT, capture_output=True, text=True)
+    if r.returncode != 0:
+        errs.append('가이드 빌드 실패: ' + (r.stdout + r.stderr)[-400:])
     # --name-only는 -I를 무시하므로 텍스트 diff로 판단(lastmod 날짜 차이는 허용)
     d = subprocess.run(['git', 'diff', '-I', '<lastmod>'], cwd=ROOT, capture_output=True, text=True).stdout
     if d.strip():
