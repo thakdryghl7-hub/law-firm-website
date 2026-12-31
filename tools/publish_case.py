@@ -263,12 +263,17 @@ def cmd_intake(pkg_dir, approve, dry):
         print('✔ 드라이런 전체 통과 — 실제 파일은 변경되지 않았습니다')
     return case_id
 
+def rebuild_all():
+    """sitemap.xml은 빌더마다 자기 구역을 끝으로 옮기므로, CI(ci_validate)와 같은 순서로 전부 재생성."""
+    for f in FIELDS:
+        run([sys.executable, os.path.join(ROOT, 'tools/build_success.py'), f])
+    run([sys.executable, os.path.join(ROOT, 'tools/build_topics.py')])
+    run([sys.executable, os.path.join(ROOT, 'tools/build_guides.py')])
+
 def build_and_verify(field, case_id, case, topics_touched):
-    run([sys.executable, os.path.join(ROOT, 'tools/build_success.py'), field])
+    rebuild_all()
     print('✔ 빌드: 상세 %s + %s 목록 + sitemap' % (case_id, field))
-    if topics_touched:
-        run([sys.executable, os.path.join(ROOT, 'tools/build_topics.py')])
-        print('✔ 빌드: 세부 업무분야 검색 인덱스(success.html)')
+    print('✔ 빌드: 세부 업무분야 검색 인덱스(success.html)·가이드 sitemap')
     verify_output(ROOT, field, case_id, case)
 
 def cmd_approve_id(case_id):
@@ -318,7 +323,7 @@ def cmd_set_blog_url(case_id, url):
         print('✔ 블로그 발행 확인 → 홈페이지 발행 완료: %s — 커밋·푸시하면 배포됩니다' % case_id)
     elif c.get('review_status') in OK_STATUS:
         io.open(jp, 'w', encoding='utf-8').write(json.dumps(doc, ensure_ascii=False, indent=2) + '\n')
-        run([sys.executable, os.path.join(ROOT, 'tools/build_success.py'), field])
+        rebuild_all()
         log_publish({'id': case_id, 'action': 'set_blog_url', 'blog_url': url})
         print('✔ 블로그 링크 갱신: %s ← %s' % (case_id, url))
     else:

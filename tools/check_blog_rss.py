@@ -84,8 +84,8 @@ def sync(posts):
                 changed.append('링크 연결: %s ← %s' % (c['id'], p['link']))
         if dirty_link:
             io.open(jp, 'w', encoding='utf-8').write(json.dumps(doc, ensure_ascii=False, indent=2) + '\n')
-            from publish_case import run as _run
-            _run([sys.executable, os.path.join(ROOT, 'tools/build_success.py'), f])
+            from publish_case import rebuild_all
+            rebuild_all()
             log_publish({'field': f, 'action': 'rss_link_fill'})
     return changed
 
