@@ -480,7 +480,7 @@
   {
    "id": "guide-school-02",
    "slug": "school-accused-response",
-   "status": "pending_review",
+   "status": "approved",
    "category": "school",
    "eyebrow": "School Violence Defense",
    "crumb": "학폭 신고 대응",
@@ -570,7 +570,7 @@
   {
    "id": "guide-school-03",
    "slug": "school-counter-report",
-   "status": "pending_review",
+   "status": "approved",
    "category": "school",
    "eyebrow": "Counter Report",
    "crumb": "맞폭 신고",
@@ -654,7 +654,7 @@
   {
    "id": "guide-school-04",
    "slug": "school-low-disposition",
-   "status": "pending_review",
+   "status": "approved",
    "category": "school",
    "eyebrow": "Victim Appeal",
    "crumb": "조치 불복(피해학생)",
@@ -743,7 +743,7 @@
   {
    "id": "guide-school-05",
    "slug": "school-appeal-vs-lawsuit",
-   "status": "pending_review",
+   "status": "approved",
    "category": "school",
    "eyebrow": "Appeal vs Lawsuit",
    "crumb": "행정심판 vs 행정소송",
@@ -833,7 +833,7 @@
   {
    "id": "guide-family-03",
    "slug": "affair-suit-without-divorce",
-   "status": "pending_review",
+   "status": "approved",
    "category": "family",
    "eyebrow": "Affair Suit Without Divorce",
    "crumb": "이혼 없이 상간소송",
@@ -927,7 +927,7 @@
   {
    "id": "guide-family-04",
    "slug": "spouse-asset-discovery",
-   "status": "pending_review",
+   "status": "approved",
    "category": "family",
    "eyebrow": "Asset Discovery",
    "crumb": "배우자 재산 확인",
