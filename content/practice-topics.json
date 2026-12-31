@@ -1947,7 +1947,8 @@
         "school-11",
         "school-12",
         "school-13",
-        "school-17"
+        "school-17",
+        "school-18"
       ],
       "blog_urls": [
         "https://blog.naver.com/cheong_byeon/224493668033",
@@ -2001,7 +2002,8 @@
       "evidence_status": "case_confirmed",
       "case_ids": [
         "school-04",
-        "school-11"
+        "school-11",
+        "school-18"
       ],
       "blog_urls": [
         "https://blog.naver.com/cheong_byeon/224384763336",
@@ -2089,7 +2091,8 @@
         "school-05",
         "school-06",
         "school-11",
-        "school-17"
+        "school-17",
+        "school-18"
       ],
       "blog_urls": [
         "https://blog.naver.com/cheong_byeon/224384763336",

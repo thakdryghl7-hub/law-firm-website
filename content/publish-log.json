@@ -47,6 +47,15 @@
       "blog_url": "https://blog.naver.com/cheong_byeon/224526584519",
       "center_feature": false,
       "at": "2026-12-22T06:21:05+00:00"
+    },
+    {
+      "id": "school-18",
+      "action": "published",
+      "center_feature": false,
+      "lawyer": "김성찬",
+      "package": "pkg-20261231-school-admit-most-not-violence",
+      "dry_run": false,
+      "at": "2026-12-31T05:00:47+00:00"
     }
   ]
 }
